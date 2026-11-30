@@ -1,976 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/news/articles/ckwyq2509p7xo?at_medium=RSS&at_campaign=rss",
-  "title": "Pope Leo XIV becomes first pontiff to vote in a US election",
-  "tokens": [
-   "becomes",
-   "election",
-   "first",
-   "leo",
-   "pontiff",
-   "pope",
-   "vote",
-   "xiv"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.france24.com/en/technology/20261030-how-the-record-breaking-6-3-billion-heist-in-crypto-history-unfolded",
-  "title": "How the record-breaking $6.3 billion heist in crypto history unfolded",
-  "tokens": [
-   "billion",
-   "breaking",
-   "crypto",
-   "heist",
-   "history",
-   "record",
-   "unfolded"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNFVncVU1VXFVcXp3WmlCZ19iQnpKSUJ0SHByNF9hVkUtZHlOOHBQdGU0ajlrbk5NXzA1QlZLTENGMzJxYkRPZGl6RmhQUmdIc0dlMVhBSHM3SWFvY1k3cTlVZ2hfc2xzRk5CdlpoV3luSHZITW93RzYzYzllUnNpaXJnUFZvTk5nQ0NzRDVEVkFFRHRuTEdEQVVwNTlsN01qd1FsLWZHLVZ1c0RVUmNpVmJIYjJDX0E2dHRZ?oc=5",
-  "title": "Trump escalates legal challenges, scrambles schedule as US midterm elections near - Reuters",
-  "tokens": [
-   "challenges",
-   "elections",
-   "escalates",
-   "legal",
-   "midterm",
-   "near",
-   "reuters",
-   "schedule",
-   "scrambles",
-   "trump"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTlNXWUdBLVdhb1R6TFF1U09KeVhFc0psSEJNM3E1TXZpanhkbDNDV3FXSzljVDJrNm5aWGhIeUROQzBfZFYweEZQWEdYa2cxSXBIY3ZOQktGSHJ4NlhieW1tUEVtUXlWc1N5VXEwVWFITE9EbE50NDg1djRYeG16dy10UkVZSXBnSGxxZThzLUxTd1BXWlhzdnptRlBUcFBoSVpUNUc5Yk1JaHVWSlhoVkZzcWE3QnJTaXhfaVRLcw?oc=5",
-  "title": "King Charles' sorrow over slavery faces test as reparations movement gains ground - Reuters",
-  "tokens": [
-   "charles'",
-   "faces",
-   "gains",
-   "ground",
-   "king",
-   "movement",
-   "reparations",
-   "reuters",
-   "slavery",
-   "sorrow",
-   "test"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRV9TX2dvSzg4YWNtOXhJMDAxa2xObng5REx4dXlXNm0yTVZZQ3oycjlxLU05dnBTTFB3SXhuZVlNTUxBT3l1QXdDbTh5MndYNUpUc3pnZ3VZNDcxUm1CMXNkSWF3Tlota2x4eUVJcXBTVWtYWHdFMV83Uk1UR0pmLXA2b3kySEsxWURMOVlhSnZna3gxcGxZSXR3c00yMjJ2VW0tX0VyVGZSQTAySUowZlhLejByY2pvcjJSa2RxdFBHQQ?oc=5",
-  "title": "Spanish minister refuses to resign over second major train crash on his watch - Reuters",
-  "tokens": [
-   "crash",
-   "major",
-   "minister",
-   "refuses",
-   "resign",
-   "reuters",
-   "second",
-   "spanish",
-   "train",
-   "watch"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3h0ZnhqQXNOaC15cXFDMlJfa0kwa0xKeDloU0hKQVducC1rOERkX2R5bG1rQ1JSUFpYMUVaZ0p5RGw1eDZEMVliNTJ6V2s3elFyaks4UDg4UWNMMklreW9iUHBoZWpVZE5mZmxnY2JybHI3bUI3SWxuVV9lZVFvUDRYREYydzN5dDVHMXV6bXp5T3ZHZTlIXw?oc=5",
-  "title": "BP beats forecasts with record profit, targets early settling of Deepwater Horizon bill - Reuters",
-  "tokens": [
-   "beats",
-   "bill",
-   "deepwater",
-   "early",
-   "forecasts",
-   "horizon",
-   "profit",
-   "record",
-   "reuters",
-   "settling",
-   "targets"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/business/august-2026-gdp-canada-9.7402495?cmp=rss",
-  "title": "Canadian economy stalled in August, points to September decline: StatsCan",
-  "tokens": [
-   "august",
-   "canadian",
-   "decline",
-   "economy",
-   "points",
-   "september",
-   "stalled",
-   "statscan"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/sports/hockey/russia-hockey-worlds-participation-ruling-cas-9.7402448?cmp=rss",
-  "title": "Russia is back in the hockey world championships after sports court ruling",
-  "tokens": [
-   "back",
-   "championships",
-   "court",
-   "hockey",
-   "ruling",
-   "russia",
-   "sports",
-   "world"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/business/binance-north-korea-9.7402446?cmp=rss",
-  "title": "Binance says $6.3B US hacked in what could be largest cryptocurrency theft ever",
-  "tokens": [
-   "binance",
-   "cryptocurrency",
-   "ever",
-   "hacked",
-   "largest",
-   "theft"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://globalnews.ca/news/12127307/us-midterm-early-voting-numbers/",
-  "title": "Early voting jumps as millions more Americans vote ahead of midterms",
-  "tokens": [
-   "ahead",
-   "americans",
-   "early",
-   "jumps",
-   "midterms",
-   "millions",
-   "vote",
-   "voting"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cmewepdr109do?at_medium=RSS&at_campaign=rss",
-  "title": "Prominent Russian newspaper shuts down under pressure from authorities",
-  "tokens": [
-   "authorities",
-   "newspaper",
-   "pressure",
-   "prominent",
-   "russian",
-   "shuts"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.theguardian.com/uk-news/2026/oct/30/iopc-watchdog-investigate-met-police-meghan-warning-letter",
-  "title": "Police watchdog to investigate Met\u2019s handling of Meghan warning letter",
-  "tokens": [
-   "handling",
-   "investigate",
-   "letter",
-   "meghan",
-   "met",
-   "police",
-   "warning",
-   "watchdog"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVzVjLU5wMTJPamU3eWY1Ymo3TEtQMFB1d2JFb3hYT1ZjOVNSQkhNUGczWmYxTVZhQXBaWHBhMDBNVGNRdC1sdHBNX0paNHRqbER3aVo3cFFQZ1Z6ZHl4czZXbGh4WFpxOUtFSWw0SF9oc1B2N0tlU21tZDYyTG9XSXVadDJlMVBJclJYZ2JoVlVyNW5XclhQY2txVnk0Yy03V1R6U2J4SkFLSFlGUTRrcl9ENnNRSVFjemJJWnAwSW0?oc=5",
-  "title": "Kuaishou's Kling AI unit completes a near $3 billion funding round - Reuters",
-  "tokens": [
-   "billion",
-   "completes",
-   "funding",
-   "kling",
-   "kuaishou's",
-   "near",
-   "reuters",
-   "round",
-   "unit"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://techcrunch.com/2026/10/30/theranos-whistleblower-tyler-shultz-warns-that-the-ai-boom-is-a-great-opportunity-to-go-deceive-people/",
-  "title": "Theranos whistleblower Tyler Shultz warns that the AI boom is \u2018a great opportunity to go deceive people\u2019",
-  "tokens": [
-   "boom",
-   "deceive",
-   "great",
-   "opportunity",
-   "people",
-   "shultz",
-   "theranos",
-   "tyler",
-   "warns",
-   "whistleblower"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cnbc.com/2026/10/30/gamble-on-democracy-inside-suspicious-election-contracts-trading-on-prediction-markets-.html",
-  "title": "Gamble on democracy: Inside suspicious election-contracts trading on prediction markets",
-  "tokens": [
-   "contracts",
-   "democracy",
-   "election",
-   "gamble",
-   "inside",
-   "markets",
-   "prediction",
-   "suspicious",
-   "trading"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblVtZktXRjdPbHJBWDM4WWJsV2RyMlhnOVFYRTZPc01udjZNZTVjeHdIN1dVY0w1M1NHbHpxNjV6Vm9jQ3FOUjBIaElyZEdSWWxycmNZdnJwNnBfdTJDc1FBMWVJZ19vR0s3Y1h2Uml2LThWc2NzQ2sxN3NnVzFEeGhvNnpPSElHSFRIQnJreHpCR2c3dnRQbEVYTDlJVjhzVVk3b1gxaFczMFhkb2NDSw?oc=5",
-  "title": "Nasdaq hits near three-month low as Amazon, Intel deepen AI capex concerns - Reuters",
-  "tokens": [
-   "amazon",
-   "capex",
-   "concerns",
-   "deepen",
-   "hits",
-   "intel",
-   "low",
-   "month",
-   "nasdaq",
-   "near",
-   "reuters",
-   "three"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTRZdktaNHNaUkc2SG45TFV3V3hKRlMwdWdFTEhyUVFSRnBodWFIM0gxSHh5NWZDVkp3WnJOX3RTZGFtUDVIN3ZPQnB6NlNOQ01OOXhTRnNhNjkyajZ2ejhEZkRBS1IxMkxjVWJmY3FYa3lqcHUxajVqRXpWdS1UWjdxZFZYTW8tUjBtN2NZTGlLSWFiRlpjTDNKaVlVbHRiLVRCcA?oc=5",
-  "title": "Wall Street ends lower as Alphabet revenue miss revives AI capex jitters - Reuters",
-  "tokens": [
-   "alphabet",
-   "capex",
-   "ends",
-   "jitters",
-   "lower",
-   "miss",
-   "reuters",
-   "revenue",
-   "revives",
-   "street",
-   "wall"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaXJwa3VEMVZBTzlycmloVGNCSVdBTjU3d1RlNlA1OFFDdkpBVXZBNi13S1JOV3MwRDFtUkk2M0t2UzQ5aFUweGl3RGFQQ1I3blJpMHlEV2lhUEEtNkJYdEhXeU5mVGxNWjlXUmpWd2NLejFiUkJyYUxOR0dZWlB6RUtUejhwQWV2ek41cm14V0dfM1I4cVNHQTBVeWpyRzRwQzNjMlNkcjVlZkdrbWd0aGhrbE1EUzlEQXpIWGhERkxmcjA?oc=5",
-  "title": "Nvidia's Huang says dealings with firm in US spy probe were 'normal', Bloomberg News reports - Reuters",
-  "tokens": [
-   "'normal'",
-   "bloomberg",
-   "dealings",
-   "firm",
-   "huang",
-   "nvidia's",
-   "probe",
-   "reuters",
-   "spy"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cm9qzdqpxy48o?at_medium=RSS&at_campaign=rss",
-  "title": "Google value plunges by $500bn as its own AI search hits ad sales",
-  "tokens": [
-   "500bn",
-   "google",
-   "hits",
-   "plunges",
-   "sales",
-   "search",
-   "value"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cnbc.com/2026/10/30/binance-hack-elon-musk-tesla-spacex.html",
-  "title": "'Bad time to troll': Binance cofounder Changpeng Zhao asks Elon Musk for 'respect' after post about bitcoin hack",
-  "tokens": [
-   "'bad",
-   "'respect'",
-   "asks",
-   "binance",
-   "bitcoin",
-   "changpeng",
-   "cofounder",
-   "elon",
-   "hack",
-   "musk",
-   "post",
-   "time",
-   "troll'",
-   "zhao"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTEZ5UV9XWUJPdkJDanlwdEFEY1V5T3A3UExxWHoxZFBHbnY1RjFsS0JwWk92TFhqYWpLVTFmMk9VUUhiRzZDVDZsdERfTERlUUZ0cWdKNm9MeUE4Mm5MNWZuaXpNLXVOM3BVczNXVndOOGlBZk9PLXBqT3hGLXpsRGVkREl6cTk5RXNWRThVVkNrem5BQkp0SVFReWY3aEktdGItd0c5bTNQUFVsRGZwczRYSUJVUFE?oc=5",
-  "title": "EXCLUSIVE: Pentagon tells Europeans to cool their rhetoric on Russia, sources say - Reuters",
-  "tokens": [
-   "cool",
-   "europeans",
-   "exclusive",
-   "pentagon",
-   "reuters",
-   "rhetoric",
-   "russia",
-   "sources",
-   "tells"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c63r529wn2vzo?at_medium=RSS&at_campaign=rss",
-  "title": "Democratic senator blames Egypt press crackdown on US military aid decision",
-  "tokens": [
-   "aid",
-   "blames",
-   "crackdown",
-   "decision",
-   "democratic",
-   "egypt",
-   "military",
-   "press",
-   "senator"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cmwyq2gg1yzzo?at_medium=RSS&at_campaign=rss",
-  "title": "Alaska Senate candidate denies knowing about alleged plot to put two Dan Sullivans on ballot",
-  "tokens": [
-   "alaska",
-   "alleged",
-   "ballot",
-   "candidate",
-   "dan",
-   "denies",
-   "knowing",
-   "plot",
-   "put",
-   "senate",
-   "sullivans",
-   "two"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.theguardian.com/law/2026/oct/31/experts-warn-ai-copyright-changes-could-breach-australian-constitution-and-spark-huge-compensation-rights-case",
-  "title": "Experts warn AI copyright changes could breach Australian constitution and spark huge compensation rights case",
-  "tokens": [
-   "australian",
-   "breach",
-   "case",
-   "changes",
-   "compensation",
-   "constitution",
-   "copyright",
-   "experts",
-   "huge",
-   "rights",
-   "spark",
-   "warn"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNWh2UG80VGRucFJSRy0yaFkwVGdzY1o2aThCVk9xM19ySVJVLTZCNl9ZN2ptQmkzanV4ZHBMTG01cXo5akliQlJSUzZkREtkSG9PcWhndnJGTEpjSk5TYU92bFJ0SWZjdWlGUmdPbUxsUXRaaXVvQ2dta1poalU0UUxkaGhFcDZiWGdxb09KOWFPbWtDX3pLQlduWFBqWDZuY2VMbGVuc2g0QndHR21QOGxfYjdfc3FvdXRN?oc=5",
-  "title": "Canada's economy stalls again in August, likely lost ground in September - Reuters",
-  "tokens": [
-   "august",
-   "canada's",
-   "economy",
-   "ground",
-   "likely",
-   "lost",
-   "reuters",
-   "september",
-   "stalls"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORWU5b29ORTE3WWZYbERuYjMxbkVwRlBVT051WmttWFdfMG1MN0RZSTU1cHB2YTFsT0RHbGFQRklydURTSWlxd1RheEp4VGxlbzlrY0NCUDhoQ0s5VWw1WG5vTjktaWhjZ2VkdFNZcFMtMjRVbDNUcFR1RXpFTC1ncG94OW1pMGJZYkh6ME8wM2dndGJkeGsxYVF1RXJwaDVrdm4yVzhzRk4zN0lxNEIwZHF0MmtsNlQwLW4yaE1uZmZRN1ozc1NHcTloX0ZOTVFQYWM2bmdlbGxQdw?oc=5",
-  "title": "North Korea's Kim urges drone dominance, greater military AI use amid border tensions - Reuters",
-  "tokens": [
-   "border",
-   "dominance",
-   "drone",
-   "greater",
-   "kim",
-   "korea's",
-   "military",
-   "north",
-   "reuters",
-   "tensions",
-   "urges",
-   "use"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeHQtN2dmRFJPcUdMRDBWWkFCdThlanZSTHFsQm9aRmJGUGZXVm1mUjBUdWtJamNaLUNPeXRSdUhvZ3ktYS1FVEVGLWVsc0xrX2VZRWx3R2dpdktNa1RHQXZBcHpwSUk4dU56dnpyYkpFY3RGOFFPZzFocGNWVXU4Yy12dTZQZDRUTGRzdGs1UUVrbjN3MnhZTHRGMW43V2EtQ1Z3NGh2eXVOQXFzUEdYWU1XamNnanJhaGhZ?oc=5",
-  "title": "VW suspends work on electric Golf as retrenchment hits HQ - Reuters",
-  "tokens": [
-   "electric",
-   "golf",
-   "hits",
-   "retrenchment",
-   "reuters",
-   "suspends",
-   "work"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY3Nnem5Na1FORmx1bjdhbkkxdU9mQnFIT1ZGcU5sTDlSWERVMkNsc2VHN3VCVWJpckZJU1VkRWdwYlN1WnBjOHdINDhMdmxKc1pUczBGSTNQLTJSTmxlYkk5THNxZ29qZFBzN2w4Z0xtNmNsMTJna3UzYTlNb2ppTjB3X3lza1dxeWdSaGI3OF9fY2I2WkRJN0NiZVh2R05fNkZDTTB0aHhpdFhp?oc=5",
-  "title": "Rifts over wars in Ukraine, Middle East loom over G20 meeting in US - Reuters",
-  "tokens": [
-   "east",
-   "g20",
-   "loom",
-   "meeting",
-   "middle",
-   "reuters",
-   "rifts",
-   "ukraine",
-   "wars"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXktMDVIVXVCZk5lWFowUzJHRktDQmVFQVhtWFRsM0J4d1YzVFd2ZWhJMThYYXE3bWV5Vng1NWozZ25rOElHMUZrQmhnaWpNWlhlU3pxSUVGMmpsYjVaMWpTXzJKWlFTT0dPNDlOS0NRWjdUYTNoWldMOThrUll3Z1dCM1BtaXA5XzZ1Uk1yRTl6WkQ4UnI1S2tkOG8tLVlkdHUwM2NXZ3YtSGZvSnAtSHNwVTQ3aWs?oc=5",
-  "title": "Salesforce to buy defense tech firm Rune in military business push - Reuters",
-  "tokens": [
-   "business",
-   "buy",
-   "defense",
-   "firm",
-   "military",
-   "push",
-   "reuters",
-   "rune",
-   "salesforce",
-   "tech"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmZsWWgydERjZml4UkdNTHZsZlpSSFJWN2pxaTNtZldxcHVIOFhiNHh1d1NhdUpSMjJqWnVZTmtkSjRhQmUtcmltd1VhNElMWm40SWo2OVJraEU0eXFYeklzVmdLdEpFWFRidU9rVWtXRDZJQnJFaldsUVJfN2JxYWNDbkJvVXFTUTY4ZHZrc2I5Zi1oSk9HcnZTLTM3aHdDa0VlRVZtMlJMTFZpQUNDUHVwenBNZGFUdDhvRHFGRFFyRm5sM0h3?oc=5",
-  "title": "Binance does not need to sell SpaceX shares to cover losses, co-founder says - Reuters",
-  "tokens": [
-   "binance",
-   "cover",
-   "founder",
-   "losses",
-   "need",
-   "reuters",
-   "sell",
-   "shares",
-   "spacex"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/ck62ydn7dj9eo?at_medium=RSS&at_campaign=rss",
-  "title": "US inmate Christa Pike says she woke up 'confused and in pain' after failed execution",
-  "tokens": [
-   "'confused",
-   "christa",
-   "execution",
-   "failed",
-   "inmate",
-   "pain'",
-   "pike",
-   "she",
-   "woke"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c60me298k1yeo?at_medium=RSS&at_campaign=rss",
-  "title": "Ceasefire allows evacuation from devastated Russian-occupied Oleshky",
-  "tokens": [
-   "allows",
-   "ceasefire",
-   "devastated",
-   "evacuation",
-   "occupied",
-   "oleshky",
-   "russian"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c6zxj2e5qlxxo?at_medium=RSS&at_campaign=rss",
-  "title": "Spain transport minister says he won't resign over high-speed rail disaster",
-  "tokens": [
-   "disaster",
-   "high",
-   "minister",
-   "rail",
-   "resign",
-   "spain",
-   "speed",
-   "transport",
-   "won't"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cvwy72e0n72yo?at_medium=RSS&at_campaign=rss",
-  "title": "US tech stocks see sharp falls over AI cost fears",
-  "tokens": [
-   "cost",
-   "falls",
-   "fears",
-   "see",
-   "sharp",
-   "stocks",
-   "tech"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/ck8dz8j5n993o?at_medium=RSS&at_campaign=rss",
-  "title": "Mushroom murderer fails to overturn convictions in Australian court challenge",
-  "tokens": [
-   "australian",
-   "challenge",
-   "convictions",
-   "court",
-   "fails",
-   "murderer",
-   "mushroom",
-   "overturn"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cmn4egvez1yzo?at_medium=RSS&at_campaign=rss",
-  "title": "Syrians struggle with soaring prices as crisis challenges post-Assad recovery",
-  "tokens": [
-   "assad",
-   "challenges",
-   "crisis",
-   "post",
-   "prices",
-   "recovery",
-   "soaring",
-   "struggle",
-   "syrians"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/european-union-canada-associate-member-von-der-leyen-9.7401989?cmp=rss",
-  "title": "Carney says new alliance with EU will help both sides 'withstand shocks together'",
-  "tokens": [
-   "'withstand",
-   "alliance",
-   "both",
-   "carney",
-   "help",
-   "shocks",
-   "sides",
-   "together'"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/world/gellert-global-group-suing-trump-tariffs-9.7402197?cmp=rss",
-  "title": "Facing a potential $40M US tariff bill, this American importer is suing Trump to end some tariffs on Canada",
-  "tokens": [
-   "40m",
-   "american",
-   "bill",
-   "canada",
-   "end",
-   "facing",
-   "importer",
-   "potential",
-   "suing",
-   "tariff",
-   "tariffs",
-   "trump"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/experts-liberal-mp-hope-for-full-ban-on-sports-betting-9.7402075?cmp=rss",
-  "title": "Experts, Liberal MP hope for full ban on sports betting ads as advocates cite mental health decline",
-  "tokens": [
-   "ads",
-   "advocates",
-   "ban",
-   "betting",
-   "cite",
-   "decline",
-   "experts",
-   "full",
-   "health",
-   "hope",
-   "liberal",
-   "mental",
-   "sports"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/missing-boys-in-ontario-lured-drug-trade-across-canada-9.7398832?cmp=rss",
-  "title": "'You can't just get out': How 2 boys were recruited into the drug trade at the age of 12",
-  "tokens": [
-   "'you",
-   "age",
-   "boys",
-   "can't",
-   "drug",
-   "get",
-   "out'",
-   "recruited",
-   "trade"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/business/canada-cohere-ai-investment-9.7401367?cmp=rss",
-  "title": "Canada to invest up to $1.6B in Toronto-based AI company Cohere",
-  "tokens": [
-   "based",
-   "canada",
-   "cohere",
-   "company",
-   "invest",
-   "toronto"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.cbc.ca/news/entertainment/patrick-stewart-performances-jean-luc-picard-9.7402522?cmp=rss",
-  "title": "5 unforgettable Patrick Stewart performances as Jean-Luc Picard",
-  "tokens": [
-   "jean",
-   "luc",
-   "patrick",
-   "performances",
-   "picard",
-   "stewart",
-   "unforgettable"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.theverge.com/gadgets/1022819/google-nest-learning-thermostat-4th-gen-casio-ws-b1000-watch-deal-sale",
-  "title": "Google\u2019s latest Nest Learning Thermostat is $60 off just in time for sweater weather",
-  "tokens": [
-   "google",
-   "latest",
-   "learning",
-   "nest",
-   "off",
-   "sweater",
-   "thermostat",
-   "time",
-   "weather"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://arstechnica.com/cars/2026/10/gm-to-pay-220-million-after-selling-customer-smart-driver-data/",
-  "title": "GM to pay $220 million after selling customer Smart Driver data",
-  "tokens": [
-   "220",
-   "customer",
-   "data",
-   "driver",
-   "million",
-   "pay",
-   "selling",
-   "smart"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai",
-  "title": "Pope Leo calls for the disarmament of AI: \u2018Machines are tools, not persons\u2019",
-  "tokens": [
-   "calls",
-   "disarmament",
-   "leo",
-   "machines",
-   "persons",
-   "pope",
-   "tools"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://techcrunch.com/2026/10/30/north-korean-hackers-blamed-for-stealing-record-6-3b-in-binance-breach/",
-  "title": "North Korean hackers blamed for stealing record $6.3B in Binance breach",
-  "tokens": [
-   "binance",
-   "blamed",
-   "breach",
-   "hackers",
-   "korean",
-   "north",
-   "record",
-   "stealing"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.theverge.com/tech/1023057/arrowmax-arrowspace-s1-electric-screwdriver-ai-camera-kickstarter",
-  "title": "This electric screwdriver uses a camera and AI to figure out what bit you need",
-  "tokens": [
-   "bit",
-   "camera",
-   "electric",
-   "figure",
-   "need",
-   "screwdriver",
-   "uses",
-   "you"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://techcrunch.com/2026/10/30/skip-the-small-talk-make-game-changing-connections-at-techcrunch-founder-summit-with-braindate/",
-  "title": "Skip the small talk: Make game-changing connections at TechCrunch Founder Summit with Braindate",
-  "tokens": [
-   "braindate",
-   "changing",
-   "connections",
-   "founder",
-   "game",
-   "make",
-   "skip",
-   "small",
-   "summit",
-   "talk",
-   "techcrunch"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://sifted.eu/articles/south-korea-is-betting-on-startups-brnd/",
-  "title": "South Korea is betting on startups to secure its future on the global stage",
-  "tokens": [
-   "betting",
-   "future",
-   "global",
-   "korea",
-   "secure",
-   "south",
-   "stage",
-   "startups"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://betakit.com/floats-rob-khazzam-on-how-canadian-companies-should-rethink-ai-spending/",
-  "title": "Float\u2019s Rob Khazzam on how Canadian companies should rethink AI spending",
-  "tokens": [
-   "canadian",
-   "companies",
-   "float",
-   "khazzam",
-   "rethink",
-   "rob",
-   "spending"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://news.crunchbase.com/travel-tourism/travel-tech-startup-venture-funding-low-ai/",
-  "title": "Sector Snapshot: Travel Tech Funding Heads Toward Multiyear Low Despite AI Push",
-  "tokens": [
-   "despite",
-   "funding",
-   "heads",
-   "low",
-   "multiyear",
-   "push",
-   "sector",
-   "snapshot",
-   "tech",
-   "toward",
-   "travel"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://sifted.eu/articles/eqt-doreen-huber-interface-capital-cyber-startups-scary-ai-agents/",
-  "title": "Ex-EQT investor Doreen Huber joins Interface Capital with eye for cyber deals amid \u2018extremely scary\u2019 AI agent boom",
-  "tokens": [
-   "agent",
-   "boom",
-   "capital",
-   "cyber",
-   "deals",
-   "doreen",
-   "eqt",
-   "extremely",
-   "eye",
-   "huber",
-   "interface",
-   "investor",
-   "joins",
-   "scary"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://betakit.com/cohere-deal-wont-be-last-time-feds-take-stake-in-canadian-tech-companies-ai-minister-says/",
-  "title": "Cohere deal won\u2019t be last time feds take stake in Canadian tech companies, AI minister says",
-  "tokens": [
-   "canadian",
-   "cohere",
-   "companies",
-   "deal",
-   "feds",
-   "last",
-   "minister",
-   "stake",
-   "take",
-   "tech",
-   "time",
-   "won"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://sifted.eu/articles/talent-tops-european-ai-startups-concerns-as-funding-pressures-mount/",
-  "title": "Talent tops European AI startups\u2019 concerns as funding pressures mount",
-  "tokens": [
-   "concerns",
-   "european",
-   "funding",
-   "mount",
-   "pressures",
-   "startups",
-   "talent",
-   "tops"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://breakingdefense.com/2026/10/navy-flexes-new-acquisition-muscles-with-totes-269m-lsm-award-to-hanwha/",
-  "title": "Navy flexes new acquisition muscles with TOTE\u2019s $269M LSM award to Hanwha",
-  "tokens": [
-   "269m",
-   "acquisition",
-   "award",
-   "flexes",
-   "hanwha",
-   "lsm",
-   "muscles",
-   "navy",
-   "tote"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.defensenews.com/global/europe/2026/10/30/from-tanks-to-space-norway-and-germany-forge-ahead-with-hansa-defense-pact/",
-  "title": "From tanks to space, Norway and Germany forge ahead with \u2018Hansa\u2019 defense pact",
-  "tokens": [
-   "ahead",
-   "defense",
-   "forge",
-   "germany",
-   "hansa",
-   "norway",
-   "pact",
-   "space",
-   "tanks"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.defenseone.com/threats/2026/10/pentagon-investigates-suspected-cyberattack-behind-military-freezer-failures/416929/",
-  "title": "Six military freezers went bad in August. Was it a cyber attack?",
-  "tokens": [
-   "attack",
-   "august",
-   "bad",
-   "cyber",
-   "freezers",
-   "military",
-   "six",
-   "went"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://breakingdefense.com/2026/10/pentagon-eyes-public-private-partnerships-to-help-fund-fortress-america-homeland-base-plan/",
-  "title": "Pentagon eyes \u2018public-private partnerships\u2019 to help fund FORTRESS America homeland base plan",
-  "tokens": [
-   "america",
-   "base",
-   "eyes",
-   "fortress",
-   "fund",
-   "help",
-   "homeland",
-   "partnerships",
-   "pentagon",
-   "plan",
-   "private",
-   "public"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.defensenews.com/global/europe/2026/10/30/ukraine-completes-work-on-new-missile-defense-system-awaits-european-partner-components/",
-  "title": "Ukraine completes work on new missile defense system, awaits European partner components",
-  "tokens": [
-   "awaits",
-   "completes",
-   "components",
-   "defense",
-   "european",
-   "missile",
-   "partner",
-   "system",
-   "ukraine",
-   "work"
-  ],
-  "date": "2026-10-30"
- },
- {
-  "link": "https://www.defenseone.com/technology/2026/10/army-pilots-are-trying-virtual-reality-stay-more-alert-flight/416915/",
-  "title": "Army pilots are trying virtual reality to stay more alert in flight",
-  "tokens": [
-   "alert",
-   "army",
-   "flight",
-   "pilots",
-   "reality",
-   "stay",
-   "trying",
-   "virtual"
-  ],
-  "date": "2026-10-30"
- },
- {
   "link": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
   "title": "US approves sale of 500 Patriot missiles to Ukraine",
   "tokens": [
@@ -27626,5 +26655,938 @@
    "waymo"
   ],
   "date": "2026-11-29"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss",
+  "title": "U.S. judge temporaily halts firing squad execution of Fort Hood shooter Nidal Hasan",
+  "tokens": [
+   "execution",
+   "firing",
+   "fort",
+   "halts",
+   "hasan",
+   "hood",
+   "judge",
+   "nidal",
+   "shooter",
+   "squad",
+   "temporaily"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+  "title": "Kim Jong Un to visit China, says state media",
+  "tokens": [
+   "china",
+   "jong",
+   "kim",
+   "media",
+   "state",
+   "visit"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkFJUXpwRDBWSmw1UHFPTTAtMEFPdjhNeUhIT3hvb3MyVTB6YTIzdm81Z1Q4VE10Ui1ZeHlVWkM5dzgxRjJ5ZXRfZVhGVXdLNkhwWDNFOWZfQlFVczNQR3RtT21WSkVWc2tNV3NiV3pqZ1FYZXVFX3did190QmV5MmdYa09jMkpmMkJabXhEbThlQktGMnAxMjhjMnFJMHhOU1oycnhtWFE5amR1dnhIcTZXZw?oc=5",
+  "title": "EXCLUSIVE: Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge - Reuters",
+  "tokens": [
+   "attacks",
+   "away",
+   "cyber",
+   "exclusive",
+   "firms",
+   "hack",
+   "overwhelmed",
+   "powered",
+   "reuters",
+   "surge",
+   "turn",
+   "victims"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0Q4RENlakh5dFNadjdPREdqWUlNdUVqekh0eGc5bVZmemZ3SkNuMXFjeFhGUmhGcjZ3Q1dZSzJMcXpDN2R6UklRblEzSUp4RmJXbzZDT0dvdlhpejVoQVRVaUVZOTRyQWtxY0tDUzFma0t1OVZrWTBKeGlvRVYzU2tHM1h4czZ6SFJhUlpNRFk1WmpxcnpNX2VZQ0F5N2hrb0tVVTFGVHVyQQ?oc=5",
+  "title": "Global defence bank launched as other nations given extra time to join - Reuters",
+  "tokens": [
+   "bank",
+   "defence",
+   "extra",
+   "given",
+   "global",
+   "join",
+   "launched",
+   "nations",
+   "reuters",
+   "time"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+  "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns - Reuters",
+  "tokens": [
+   "ceo",
+   "chief",
+   "compliance",
+   "concerns",
+   "governance",
+   "huang",
+   "nvidia",
+   "puts",
+   "raising",
+   "reuters"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+  "title": "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
+  "tokens": [
+   "announcement",
+   "anthropic",
+   "around",
+   "encryption",
+   "exclusive",
+   "plans",
+   "post",
+   "quantum",
+   "reuters",
+   "security",
+   "sources"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/bill-c-39-report-debate-third-reading-9.7442244?cmp=rss",
+  "title": "Liberals limit debate on controversial major projects legislation",
+  "tokens": [
+   "controversial",
+   "debate",
+   "legislation",
+   "liberals",
+   "limit",
+   "major",
+   "projects"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/carney-government-climate-plan-9.7442324?cmp=rss",
+  "title": "Environment minister outlines 'building blocks' of climate plan",
+  "tokens": [
+   "'building",
+   "blocks'",
+   "climate",
+   "environment",
+   "minister",
+   "outlines",
+   "plan"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/trump-energy-canada-hodgson-9.7442142?cmp=rss",
+  "title": "Energy minister pitches Trump administration on Canada's abundance of resources",
+  "tokens": [
+   "abundance",
+   "administration",
+   "canada's",
+   "energy",
+   "minister",
+   "pitches",
+   "resources",
+   "trump"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/surveillance-pricing-air-canada-amazon-ticketmaster-walmart-9.7442275?cmp=rss",
+  "title": "Air Canada, Amazon, Ticketmaster and Walmart all say they're not using surveillance pricing",
+  "tokens": [
+   "air",
+   "all",
+   "amazon",
+   "canada",
+   "pricing",
+   "surveillance",
+   "they're",
+   "ticketmaster",
+   "using",
+   "walmart"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFJHc292a0ExNlJpUTBINW8wZW5lTXF4SXZiLVN4TDU2Qk1XTld3LVJKeVBEeXA1SmFsQWU2aG0xOC1lcTVrOFRDM2NkMzJpY3ZIczZadVhVZmh0cHgxM2phNVotbWlhdFk1Q0ViMmJEOUFXNEM1OGhhTjdyVDlhXzFwQlN5QVdsN1BZclZQTmpCblZIQXphUEROT2xlY294Z3loNUxFWWxxRlBYbDNzUDBoR3VrU2FQdUFyblc2clM5SGliXzdwMVJlSzlHZw?oc=5",
+  "title": "Chip startup Nuvacore raises more than $200 million at $2.2 billion valuation to build new CPU - Reuters",
+  "tokens": [
+   "200",
+   "billion",
+   "build",
+   "chip",
+   "cpu",
+   "million",
+   "nuvacore",
+   "raises",
+   "reuters",
+   "startup",
+   "valuation"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155?cmp=rss",
+  "title": "Star Wars: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed",
+  "tokens": [
+   "features",
+   "gosling",
+   "plenty",
+   "ryan",
+   "sabers",
+   "ships",
+   "speed",
+   "star",
+   "starfighter",
+   "trailer",
+   "wars"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+  "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+  "tokens": [
+   "'heightened",
+   "businesses",
+   "chinese",
+   "pose",
+   "risks'",
+   "rules",
+   "warns"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says",
+  "title": "RFK Jr. raised vaccine concerns in Samoa, but that wasn't why he visited, former leader says",
+  "tokens": [
+   "concerns",
+   "former",
+   "leader",
+   "raised",
+   "rfk",
+   "samoa",
+   "vaccine",
+   "visited",
+   "wasn't"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/",
+  "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+  "tokens": [
+   "15b",
+   "donald",
+   "get",
+   "historic",
+   "loan",
+   "pentagon",
+   "startup",
+   "tied",
+   "trump"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+  "title": "The best Cyber Monday deals we\u2019ve found so far",
+  "tokens": [
+   "best",
+   "cyber",
+   "deals",
+   "far",
+   "found",
+   "monday"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+  "title": "Italian court fines Netflix over movie joke about Michelangelo\u2019s David\u2019s penis",
+  "tokens": [
+   "court",
+   "david",
+   "fines",
+   "italian",
+   "joke",
+   "michelangelo",
+   "movie",
+   "netflix",
+   "penis"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNclpaeHhIcGFWS2dKV3J6WW1YT3JVNDR4TjlXam9VN0hIdUdLZWtoVjJLYV9qSWRZbF9hampjSUZVblRRSk9aT045Nzl5UDJ2c19JZ2tCS1Jud0ZKR0NPQm1sUTk4c3o3WWhhSm9HQW10bmxRcUx3bVNuYTNnZ0RNRWxKMy1sWktKZGUwZFFDQ2RSY3g5b2p6WUJxZGxyODBiMHFjM3ZmV0tBV0hC?oc=5",
+  "title": "Meta makes it easier to report illegal content, avoids EU tech fine - Reuters",
+  "tokens": [
+   "avoids",
+   "content",
+   "easier",
+   "fine",
+   "illegal",
+   "makes",
+   "meta",
+   "reuters",
+   "tech"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+  "title": "Netflix taps seasoned WBD execs for new film label",
+  "tokens": [
+   "execs",
+   "film",
+   "label",
+   "netflix",
+   "seasoned",
+   "taps",
+   "wbd"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+  "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+  "tokens": [
+   "investors",
+   "key",
+   "merger",
+   "questions",
+   "spacex",
+   "talks",
+   "tesla"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
+  "title": "Van Hollen says he wants to reform \u2018anti-democratic\u2019 filibuster as Senate Democrats prepare to elect majority leader \u2013 live",
+  "tokens": [
+   "anti",
+   "democratic",
+   "democrats",
+   "elect",
+   "filibuster",
+   "hollen",
+   "leader",
+   "live",
+   "majority",
+   "prepare",
+   "reform",
+   "senate",
+   "van",
+   "wants"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.defensenews.com/opinion/2026/11/30/congress-and-the-pentagon-must-rebuild-trust-our-common-defense-depends-on-it/",
+  "title": "\u2018Congress and the Pentagon must rebuild trust. Our common defense depends on it.\u2019",
+  "tokens": [
+   "common",
+   "congress",
+   "defense",
+   "depends",
+   "must",
+   "pentagon",
+   "rebuild",
+   "trust"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/",
+  "title": "Rheinmetall finishes first F-35 mid-section at high-tech plant in rural Germany",
+  "tokens": [
+   "finishes",
+   "first",
+   "germany",
+   "high",
+   "mid",
+   "plant",
+   "rheinmetall",
+   "rural",
+   "section",
+   "tech"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare/",
+  "title": "Italy assessing the M-346F light fighter for drone warfare",
+  "tokens": [
+   "346f",
+   "assessing",
+   "drone",
+   "fighter",
+   "italy",
+   "light",
+   "warfare"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzEwUjNTWWZPVS0zd3VidlRrbWxjNHBadWRORVh4bzFOeG9zQUNUWG9BdnNFdlV0aE0zaXFLY2ZXdVFLTjZCMjQwQWNfb2YwUF9PR3ZuN0MtSndJeTdYVUZkakp4Mk00SEkwN0duZkdhalNheE9BZnpmb1FPT1RtZXVHTDdoOUlFMW1XQkdISzJIeXhZVnVRUUtTRWE5M3A4R0I0SnN3NnB2RW1CelNUbGVVdldwX1RDMDNpREpB?oc=5",
+  "title": "Canada's third quarter GDP grows 2.2% led by government, business spending - Reuters",
+  "tokens": [
+   "business",
+   "canada's",
+   "gdp",
+   "government",
+   "grows",
+   "led",
+   "quarter",
+   "reuters",
+   "spending",
+   "third"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1oxOW1qcE14WjZVWi1ONjN2ak9Ldk0yNXpvYlR1S08wYVZ1b0RwaE1DUVpkUnl4Z1FhWDd4clJkaFI3aHY4VTdLdFFLRWZlcG5wUXh3TnFwYUNnT1RSZTFiRFAzYzVOWTFFTGotTlR3eERremxDQXpJVGVnRnl0U0p5YTZqTHlkbmVxa0U1MjdQd2hwV2pSbGVvaS1RNVlQY3ZGb0hnMmNlRV9TR0J0aGxMRlNpbE9fbGxYeVJmYlhRVkUycWk5SQ?oc=5",
+  "title": "Sweden's PM stays in power, relying again on far right - Reuters",
+  "tokens": [
+   "far",
+   "power",
+   "relying",
+   "reuters",
+   "right",
+   "stays",
+   "sweden's"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZXZMVThOUTBuendHSFM0TFluR29YdU5Zb18tZThvakVhZjlrX1AwMTF1Qmtoc09EbXFqSHNsOENNLU1SV0w1TzVGY0cyRzVJRzJha0gxOFhzVmM0NFRnaVV0bHIyRC1ERW5DR1NNSjFfRExwcWtYT1VQVzVqMEw2U0V0WExJdEtkS3V5bEZSVmxxRWdlMkhVOFlndWhlSFlPUi1Bcg?oc=5",
+  "title": "Wanted: Nvidia compliance officer willing to stand up to the boss - Reuters",
+  "tokens": [
+   "boss",
+   "compliance",
+   "nvidia",
+   "officer",
+   "reuters",
+   "stand",
+   "wanted",
+   "willing"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
+  "title": "Taiwan's Gigabyte traces banned Nvidia chips reportedly in China to Malaysian customer - Reuters",
+  "tokens": [
+   "banned",
+   "china",
+   "chips",
+   "customer",
+   "gigabyte",
+   "malaysian",
+   "nvidia",
+   "reportedly",
+   "reuters",
+   "taiwan's",
+   "traces"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeWhxMmNsbWJWSEh3UWZEWHFFckt6Vk55b3NmbzRsT21oZmFTMHdJeXFOSXlYVmJzaWYwcEdxUzNxMFg1T0U0ZGxTSDExQWhPTHR4Rm9ZRWVlZEpoSk9hTlU3QklNSVc1ckdwZmpjWjlNYTRVakcxSVUwaWlxVkM4dm9JLVloLXE2azlkNkFsN1FRdjRYSzliNkJWN0hIeWZLZnd1ZlNmTkdzcFJBbDdSajVYX2tPckR0TWtaTEx2aTZrZFFBWURVTENNNF8tT3M4UEE?oc=5",
+  "title": "Cyber Monday sales to top $15 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
+  "tokens": [
+   "billion",
+   "buoyed",
+   "cyber",
+   "despite",
+   "gadgets",
+   "inflation",
+   "monday",
+   "reuters",
+   "sales",
+   "top",
+   "woes"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSU1DNGdoWnBSSnJBcGltSWNnbFB3RmY5am5XZkZGV2NmSXNjcnZnbFpKMllIbTRZc0R6cldlWXpNRXpLaXRiYTFtdjdWQ2ZyRmxlZ0tfSDBabmh5cnBnaGV1WE9OR21rV1BUX3YtdFY5Y3ZSWThkSEgxU0F4d2xpX2JBdFpXTnRnNndhaVhzV2NnV2FpeTBhYjF3NTJhREZQcGJvcGQ0SlktMWtTamdQV1ZB?oc=5",
+  "title": "Two Albanian men 'sorry' for burglary at Prince William and wife Kate's country home - Reuters",
+  "tokens": [
+   "'sorry'",
+   "albanian",
+   "burglary",
+   "country",
+   "home",
+   "kate's",
+   "men",
+   "prince",
+   "reuters",
+   "two",
+   "wife",
+   "william"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+  "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+  "tokens": [
+   "coalition",
+   "election",
+   "leader",
+   "loss",
+   "party",
+   "resigns",
+   "right",
+   "seeks",
+   "spain's",
+   "wing"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+  "title": "What Spain's election means for Europe",
+  "tokens": [
+   "election",
+   "europe",
+   "means",
+   "spain's"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+  "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+  "tokens": [
+   "against",
+   "crimes",
+   "duterte",
+   "guilty",
+   "humanity",
+   "opens",
+   "pleads",
+   "president",
+   "trial"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+  "title": "Estonia's border shutdown with Russia poses dilemma for families",
+  "tokens": [
+   "border",
+   "dilemma",
+   "estonia's",
+   "families",
+   "poses",
+   "russia",
+   "shutdown"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+  "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+  "tokens": [
+   "bbc",
+   "chief",
+   "government",
+   "israeli",
+   "opportunity",
+   "reset",
+   "tells",
+   "unrwa"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+  "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
+  "tokens": [
+   "appeal",
+   "campaign",
+   "case",
+   "court",
+   "financing",
+   "libya",
+   "rejects",
+   "sarkozy"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555?cmp=rss",
+  "title": "Unexpected GDP strength bolsters bets for a Bank of Canada rate hike in December",
+  "tokens": [
+   "bank",
+   "bets",
+   "bolsters",
+   "canada",
+   "december",
+   "gdp",
+   "hike",
+   "rate",
+   "strength",
+   "unexpected"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/windsor/canadian-vitamins-supplements-jamieson-windsor-wellness-japan-kirin-9.7442017?cmp=rss",
+  "title": "Canadian vitamin maker Jamieson Wellness sold to Tokyo-based global conglomerate",
+  "tokens": [
+   "based",
+   "canadian",
+   "conglomerate",
+   "global",
+   "jamieson",
+   "maker",
+   "sold",
+   "tokyo",
+   "vitamin",
+   "wellness"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/montreal/livestory/oath-to-king-quebec-appeal-court-national-assembly-mnas-9.7439998?cmp=rss",
+  "title": "Quebec Court of Appeal rules MNAs can begin session without swearing oath to King",
+  "tokens": [
+   "appeal",
+   "begin",
+   "court",
+   "king",
+   "mnas",
+   "oath",
+   "quebec",
+   "rules",
+   "session",
+   "swearing",
+   "without"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/radio/asithappens/lego-octopus-9.7442349?cmp=rss",
+  "title": "Swimmer finds 'holy grail' Lego octopus 3 decades after cargo ship spill",
+  "tokens": [
+   "'holy",
+   "cargo",
+   "decades",
+   "finds",
+   "grail'",
+   "lego",
+   "octopus",
+   "ship",
+   "spill",
+   "swimmer"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/public-registry-seconded-conservatives-mpo-9.7441978?cmp=rss",
+  "title": "Conservatives want public registry of private-sector employees working for feds",
+  "tokens": [
+   "conservatives",
+   "employees",
+   "feds",
+   "private",
+   "public",
+   "registry",
+   "sector",
+   "want",
+   "working"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/nova-scotia/navy-veterans-family-furious-about-mice-at-camp-hill-9.7439265?cmp=rss",
+  "title": "As this navy veteran died, his family says mice were crawling around his hospital room",
+  "tokens": [
+   "around",
+   "crawling",
+   "died",
+   "family",
+   "hospital",
+   "mice",
+   "navy",
+   "room",
+   "veteran"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+  "title": "Nine European gadgets worth gifting this holiday season",
+  "tokens": [
+   "european",
+   "gadgets",
+   "gifting",
+   "holiday",
+   "nine",
+   "season",
+   "worth"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+  "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+  "tokens": [
+   "canceled",
+   "february's",
+   "fest",
+   "next",
+   "slop",
+   "steam",
+   "swamped",
+   "valve"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+  "title": "China\u2019s new export rules may block US access to robotics hardware",
+  "tokens": [
+   "access",
+   "block",
+   "china",
+   "export",
+   "hardware",
+   "robotics",
+   "rules"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
+  "title": "Ugreen\u2019s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16",
+  "tokens": [
+   "240w",
+   "bargain",
+   "built",
+   "cable",
+   "cyber",
+   "monday",
+   "screen",
+   "ugreen",
+   "usb"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+  "title": "OpenAI echoes Anthropic\u2019s call to pace AI, minus the details",
+  "tokens": [
+   "anthropic",
+   "call",
+   "details",
+   "echoes",
+   "minus",
+   "openai",
+   "pace"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+  "title": "Apple launches its first (RED) products in three years",
+  "tokens": [
+   "apple",
+   "first",
+   "launches",
+   "products",
+   "red",
+   "three",
+   "years"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://betakit.com/atlantic-canada-startup-news-publication-entrevestor-finds-new-owner/",
+  "title": "Atlantic Canada startup news publication Entrevestor finds new owner",
+  "tokens": [
+   "atlantic",
+   "canada",
+   "entrevestor",
+   "finds",
+   "owner",
+   "publication",
+   "startup"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://news.crunchbase.com/ai/enterprise-ai-roi-pilots-spending-predictions-madrona-matt-mcilwain/",
+  "title": "A Venture Investor On What It Takes For AI To Earn More Enterprise Spending",
+  "tokens": [
+   "earn",
+   "enterprise",
+   "investor",
+   "spending",
+   "takes",
+   "venture"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://sifted.eu/articles/exclusive-aria-legal-battle/",
+  "title": "Exclusive: ARIA contractor in court over 24,000 downloaded files",
+  "tokens": [
+   "000",
+   "aria",
+   "contractor",
+   "court",
+   "downloaded",
+   "exclusive",
+   "files"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://betakit.com/how-vaughans-industrial-leaders-are-shaping-startup-growth/",
+  "title": "How Vaughan\u2019s industrial leaders are shaping startup growth",
+  "tokens": [
+   "growth",
+   "industrial",
+   "leaders",
+   "shaping",
+   "startup",
+   "vaughan"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://sifted.eu/articles/riverlane-series-d-nvidia-amd/",
+  "title": "Nvidia and AMD back quantum startup Riverlane in $140m Series D",
+  "tokens": [
+   "140m",
+   "amd",
+   "back",
+   "nvidia",
+   "quantum",
+   "riverlane",
+   "series",
+   "startup"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://betakit.com/who-will-fund-canadas-sovereign-space-and-defence-ambitions/",
+  "title": "Who will fund Canada\u2019s sovereign space and defence ambitions?",
+  "tokens": [
+   "ambitions",
+   "canada",
+   "defence",
+   "fund",
+   "sovereign",
+   "space"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
+  "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
+  "tokens": [
+   "directories",
+   "finds",
+   "inaccurate",
+   "listings",
+   "majority",
+   "provider",
+   "tricare",
+   "watchdog"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/11/navies-shouldnt-watch-the-sea-with-their-warships-alone/",
+  "title": "Navies shouldn\u2019t watch the sea with their warships alone",
+  "tokens": [
+   "alone",
+   "navies",
+   "sea",
+   "shouldn",
+   "warships",
+   "watch"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+  "title": "US blows up Iranian drone in struggle against magnetic mines",
+  "tokens": [
+   "against",
+   "blows",
+   "drone",
+   "iranian",
+   "magnetic",
+   "mines",
+   "struggle"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+  "title": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+  "tokens": [
+   "ajax",
+   "clears",
+   "extra",
+   "hiding",
+   "leaders",
+   "problems",
+   "program",
+   "pumps",
+   "safety",
+   "troubled"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/",
+  "title": "UAE\u2019s EDGE Group unveils Shaheen drone interceptor",
+  "tokens": [
+   "drone",
+   "edge",
+   "group",
+   "interceptor",
+   "shaheen",
+   "uae",
+   "unveils"
+  ],
+  "date": "2026-11-30"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/",
+  "title": "Pakistan to send troops to Saudi Arabia as Riyadh fends off Houthi attacks",
+  "tokens": [
+   "arabia",
+   "attacks",
+   "fends",
+   "houthi",
+   "off",
+   "pakistan",
+   "riyadh",
+   "saudi",
+   "send",
+   "troops"
+  ],
+  "date": "2026-11-30"
  }
 ]
