@@ -1,8 +1,4 @@
 {
- "https://arstechnica.com/tech-policy/2026/10/amazons-1b-plan-to-combat-data-center-backlash-draws-more-backlash/": {
-  "seen": "2026-10-03",
-  "src": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/GettyImages-2292181016.jpg"
- },
  "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/": {
   "seen": "2026-11-27",
   "src": "https://cdn.arstechnica.net/wp-content/uploads/2025/08/intel-card-1536x864-1-1152x648.jpg"
@@ -27,10 +23,6 @@
   "seen": "2026-10-27",
   "src": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/9886665-e1793032024680-1024x578.jpg"
  },
- "https://breakingdefense.com/2026/10/long-range-radar-deal-puts-ireland-on-course-to-shrink-capability-gap/": {
-  "seen": "2026-10-03",
-  "src": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/GM400-1024x576.png"
- },
  "https://breakingdefense.com/2026/10/navy-shield-ai-pour-big-bucks-into-x-bat-drone-development/": {
   "seen": "2026-10-08",
   "src": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/04/19691231-SAS-Navy-League-2026-DSC04174-e1776794076958-1024x576.jpg"
@@ -38,10 +30,6 @@
  "https://breakingdefense.com/2026/10/northrop-logs-first-flight-for-self-funded-drone-wingman/": {
   "seen": "2026-10-05",
   "src": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/northrop-talon-blue-scaled-e1791217272797-1024x577.jpg"
- },
- "https://breakingdefense.com/2026/10/pentagon-partners-with-cias-in-q-tel-for-technology-scouting/": {
-  "seen": "2026-10-03",
-  "src": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/10/261002_cia_seal_floor_GettyImages-635268902-e1790959020409.jpg"
  },
  "https://breakingdefense.com/2026/10/pentagon-reveals-fy26-intelligence-budget-at-30-9-billion/": {
   "seen": "2026-10-31",
@@ -390,6 +378,11 @@
  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSFFhcl9qcUZ1SGk4eFlwa0ZMZ1ZsbC1scnpKT0hVMDdZOWpsX0JudFE0REhVUU4ySGhBZ0VaSWxMOXA0N2lyN0FYVmJFMjBfMks4OERreGNOYWtzZnNCemx6blNJcmhRNEF0aFdmWHVSTDQ4NE1YNTN1ZTJKdlVGWld4b20xTzczWDRyZW1DMGhIcEs0NHE5clRNOEtMcXJCSDNRMDhLYnMxd2JfYWJ6amxldE9IUDF4Zl9rZjY5eHhiNklGZ3IxS1I2ZmlCZnYzNVVnMjdR?oc=5": {
   "seen": "2026-10-21",
   "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "wiki": true
+ },
+ "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcEhabll6WE9VbW8xZEpkTDItZzc0THBNdjBnUkQxc0FYZHB3OVlobktFQmFoU0UydkpKWjRjcjh0Q0NpUDdLMGlMVC1jUkdsWlRQM0hxM1VuV1d6eHI2dmJQWngwaDNNR3VOLXpwckFIZEtScVd2a0JaRm1HYnV0Z1RuVGkwQWJiel84VEo4MXdKaWhvblQ1djExa0FBTXZLOVJKNG9ZbDJ3WmpkdzQtVXVwUU9MS0IxOTFnTDdmVlA5c0VTc3duNlhzT1I3OU1CZmE4MVdR?oc=5": {
+  "seen": "2026-12-03",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Barracuda_laban.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdmxXd1NfTG9yQmRhOEhTQ3FqcE9pRjVMNmF3bjBRSjJnLVgzWTlVOGo1SjVUMGQ4NjVoMDkwZENLb0pQUmlmYjZ2NVJIQkZ2dGVON2N4SUt0MlhPVHpaVl82SFU3QVJ4aVJ3bWNtdE5zcEdzVkZYWDdnblg1YXVRdnZGTkw5X0lQbmYwYjFteklUZ1dKR3RDbndXSEJVX24yVmFlVk9WOU1GVlBvT0sxRlJGSlZiS3MyS1J5cHRFN1ZXbmdIcFEyYU9LUHo4MDNGSGdZbGVn?oc=5": {
@@ -1207,6 +1200,11 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/2026_United_Nations_Climate_Change_Conference.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZHI3WEtkU2N6VkQtRlUwbHNfSG5UUTZXWlMydW1XVXlrYkJudmhfNE5ZR29MdDAwaUNtQTQtLTNnRm9lNkNJeHJvR1BwNEx5THBKUFBDUHNEaUZuMElLQ0pXX0xQRWNVWmxZd1VjenVOcW8zd2hxenJCSmpmNmViSGFFZ2pNbFczQlJuTFY5Vi1NZ0hOTEo0YWhYS1hZSzFSZlpQNVYtUUpfN3lTLVlz?oc=5": {
+  "seen": "2026-12-03",
+  "src": null,
+  "wiki": true
+ },
  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOckJYSDVUWDh1cTJPb3ptd2pLZmxuNXBtSEJkN0F0WWFucUZuWDgtQ0dZbzZITDBWY3dhSWZqcjcyZl9FdGpHdHJsX1dkbVowTkZ3OWRKd3pwN2NIMnBGZ1AtbDFkMkl6Vm1RZFNsZ2VDOU1nLUVmY2d4UHV2U01ER1pJTmdlSGFDdmsyM2ZhbXlXYVdEb01ERlNybGxWY0RsYlo4QlNxa0NCaUNpQjQw?oc=5": {
   "seen": "2026-11-14",
   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Assorted_United_States_coins.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
@@ -1317,11 +1315,6 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Jensen_huang_stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
- "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeThwY0hWTUxnSXhjMF9ycHZFLVJ2aXlJRWNFODdMRzMxUkxqVmxFRm5sWVFYeU9UbVdHbWg5VnZfSjJTS1FpUHRmanZ6Q2JrNFFWV2FmU0VUYXVMWjEyVG85M2lKVktjbFhETW1HUkN1SEZCZW9VbGZuLUFMXzBhMDZZcUM0SkU2ZnN3cnIwaU15UFlHdzJDSjdtY1JfWmNjVjBJZ0JzSzk4NnNlSElsOTNB?oc=5": {
-  "seen": "2026-10-03",
-  "src": null,
-  "wiki": true
- },
  "https://news.google.com/rss/articles/CBMisgFBVV95cUxONUF6bm1SdVF6MDNJX3VvZXF3d0pzLVVoQXJxUTJEZ1ZqaGszRTNTOWNPaXRrOXhFcEhJeGJfT2V6dkVocUxyQVZaXzlQOXFtOVJZMER1WmxMbTN5VXFqMXJfbkhabFNtd1VTbnJ6dGVVSlJua2EwSGRYUHk5QmhtaXhaWV9NQWFSalhRZU5takkwWkNzeGV1TWpFRVBtWmJvbEFMLUhpZEJDRXl2Y3FveFZn?oc=5": {
   "seen": "2026-11-19",
   "src": null,
@@ -1360,11 +1353,6 @@
  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFBQUUZob254UUQxOGhmLUd6Vm1xNThSU2RNTXVib3Rja0R3OVdMbkR4MjR0UDY4ZWRUMkZab1JaZmVaZmllSW96SkR1WmVFb1dXblU4dDg1Y05mUDlPUmlpTlI3VjBxcFpFbVIweUNhRlNxeE5ZLU93VDJzVmE4Y3c5VTByV1poaVFfRG5CUy0wNWlFeUZ6bnA3bmZhek1VOENqdWFyQ0poUzIxU016SUN3?oc=5": {
   "seen": "2026-11-07",
   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Donald_Harrison%2C_Jr..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "wiki": true
- },
- "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNms5cTdHRjlXODJ0MXpMNUZXM3lmUzl5YlNmNHBRaTcwcXRjeEg5bXB0VFZhcktpaGFBcXpfNFhxVnp0MXEzLUVITzItc2NtSC1qLWhxUjN1ajJzWEFYczhmb1E5a2E3dFF3YjlWVDFocjdEelFxcENUR3Ftd29lejNvbWpsY3NsZU5zNk9feXhVdXFxcGotV1BUVVlJN0t5YUVkZzJiekpvM0t3Mk9DWlFR?oc=5": {
-  "seen": "2026-10-03",
-  "src": null,
   "wiki": true
  },
  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTUdzOFQyYUtJakVpMkdrdkU0NHE1RElBN3Ytc3d4NFJsYlN3WXVFZDR4YVRaME5qSll4aEdmWXhya19Wd21aX2Z3NjFGWmxqWGZiLXQ1YTdlVk5jQmdzclpFOGEtS2plWl9LVm1ZRFJKcnAwRmwxTXRfNXh5cmt6bUg3cW1PZ3Vvb1U2bGR2WEZ1dWdlbzdZUU9fbXZfS3V0Y3hkUGsyeU0td3ZxRU0waG53?oc=5": {
@@ -1657,11 +1645,6 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/8/89/Pedro_S%C3%A1nchez_2026_Portrait_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
- "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc1lRUU9NNzVFRk5EbFFHVnJPa25fVVZIMTFVWl9uYUpheXM5d01fWURkazFTU0RHVFc5a3otcFZHazJDQXBSNkNEemdpMVVjOXk1MHZURndvSTU4YTVPdW5sN0ZfNGJLbDBmOWQwX3NfZWktS0tBNEFOUE9hZ2JHMHhoWEhWUmt5dnFkeGQzWEhLQUJMTWNFVzd1UHRxZHJaOHctaFdZand1MnlYMGEzMDYtZFpCakM4?oc=5": {
-  "seen": "2026-10-03",
-  "src": "https://upload.wikimedia.org/wikipedia/commons/4/4b/La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques%2C_Paris_ao%C3%BBt_2014_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "wiki": true
- },
  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdkFHQnE4ZWppRXAxMGVYOUZXa1F1YnhLeUdVbVNlWTNQZjNyWnJCX05YbVVrT3AtNUxaVGUyYW1hVUNHanBNc2Q5ZmpnOXo0Y2lmeHBXOVRVQ3Fna21VWi1ScEQ5WGlmTEoyZ2Q5cGlobEMtQzhQclEwLWtJVzZvS1NXYU9GaFlHeFVhaW1Zc1RaRGlkSC1qZXowTXljV0Via1Y3V25wQkliTmN0bHpqZHdNQU1BV2tZ?oc=5": {
   "seen": "2026-11-13",
   "src": null,
@@ -1697,11 +1680,6 @@
   "src": null,
   "wiki": true
  },
- "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnBVS2VSS3MzMXA2S3h6c0NZZjRkTUZaNXhFRUxpUXIta19QQXJILVFVaUl1WTNOYTNYNkhuRWQ1TGE5R2lHRjMwYVo5TmVYZW5NbHNCX040R2lzeFFYUmVUVk15Q0lMSzFQRDdkVGNIUVpVeUNOQ1lSWEhSM0JMYmRnd3JXZXI3UUNOX0dfbzlpc2lMR2l5VXlFeWFHWW1nRlZ5NE5teEdFYmhIU3N6X25KQW9QQmNC?oc=5": {
-  "seen": "2026-10-03",
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "wiki": true
- },
  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMElybkJjbnJVcng0S3ZMdGFraU9qazdTRS1sU05ScEU3YWpHTlJYRS1TTVVRa0FvR3Q5aFNjeG1TRWJPQU00clFvbmtSYlVMMEhrcE1MRUxXcG5Uamo4emRadjI5LTU1eENCX1Z4MnRPd2ZJYlJPVzZNSnNzQ1lLRGJiaUxxbVRucWNjdXUxWTlmcDEtM0VMazROblJvLXJGTXZmcG01RkxRaXRuUEVHdlBVOEJMMndJYVE?oc=5": {
   "seen": "2026-10-22",
   "src": null,
@@ -1710,6 +1688,11 @@
  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMUdMa3BVSk45alRMRFZoSmM0ZllsLVVMcEdKaDZpbzh5UW5EeGR2WHVmYTh5aE1KRnlleEIwMEVyc1o0VVVael9pMHVaa25BSmpZYUpENWxCZ09aOW1VRlJqZkhMcjVSWnlXcFNBaGFzSUkwbG85SlpZZF9jYlltMHkzRC1fSUxVSFNRQ2hfVEdUMzdXSHc4TzBzZnFFZFhtSU1fNjJVcFppZ1Z2REp6bFdDV0NGbGlRVHc?oc=5": {
   "seen": "2026-11-14",
   "src": "https://upload.wikimedia.org/wikipedia/commons/c/cb/2026_United_Nations_Climate_Change_Conference.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "wiki": true
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5": {
+  "seen": "2026-12-03",
+  "src": null,
   "wiki": true
  },
  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkRSdklpUUw5TWMwRC1JeG1YVHFnY0RXSTZwQmQ1MlJQRUhBb05zV2JUSUtiZnJKMktZRHJvdnNMT0l4NDFUaFBTUW1rZmp3ZVhHTkMwWnZNdDJURnpQZ1h1dEU0QkQ0enNEblk0Sjc2T3VXTWJlOW01SXdQY2RwMk5UTTd1RHcwVHlfdDVqd0ptVEdqSUl5ejVvbTZzcU9aUVhVR2FEU21DYWZTZGFzMlNQU1QyeldHTWc?oc=5": {
@@ -1889,11 +1872,6 @@
  },
  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVTFxbDBEOEdFZFEwX29PZzd0QTNuYm11VXE5ekQ1bUgtQjVGeU1lbHdjVG9BR21DcENBLU5BeWFCeERYd2Y4bWp4OHFEclBuWlRUQ3ltUkduNFlQOXNwSTV6ZHJ4Qi02ZGQyakE1a0lfNldTM2RBQ3dVbEJHcWpSWE96b3FKUWstUjh6aExqcTdPMmdhMkRpbEhjcEtpak5YMmFfOThiTmh4ZGd5Z2lGMk1Ucjh0U2lDQjlRZQ?oc=5": {
   "seen": "2026-10-25",
-  "src": null,
-  "wiki": true
- },
- "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQkwwSHdfcWgwQXhkaVAtN3pKekZZeDF2VlhpVjhqWGM3dTVSUkRUaVAwT2hvaDBYOE5qcDNRSHNNX1ptemdoOFhYTlhtb3J1bkRpTnBsY1lPdlloUTJnNVd2cklKS1NkV3hReHo0U0xrMU1QTDk5SkZabzQtOUFocWRSQVJ4LXd1a0FycEdFZ0E5b3U0ZWRiOG1IX2twMGdUeWhQSk54TlhySUw4X2xLdUh3Y20zZUJRQmtYRQ?oc=5": {
-  "seen": "2026-10-03",
   "src": null,
   "wiki": true
  },
@@ -2107,6 +2085,11 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_%28ombros%29_denoise_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
+ "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbnpjUGF5SWNBLTM2bF9QbE5ObVpQNmJPYXBudGJZV0FsaU5IT0VERHl0NERVMkU1M1NnUFJlVEdEWlpKYUhkNVZEU1gxUVBIMlNGN0J2V0RvUG9nWldRT1hfSTEzcXd2ZUphMlRXRlA2ejU4ZGdnNDdQQXNPbGJBZXNkRmVSWnk1QS1KSXRBclJ4SUdrZEVLNTlGenZQc2R5ajNnZVB6SDNSeWVFcDNlNEUyZkFRTFg1RV9DR3NjRjc?oc=5": {
+  "seen": "2026-12-03",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Dan_Clancy_by_Gage_Skidmore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "wiki": true
+ },
  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZGdqaVVvSlBBRy1SNFNKMWlkR0pGUloyc2xxVnV4dWIySWhMWHZadVJjeVItS2xvQWpVbnpsVFR0Ny0xOTU5dXJhYUprdmxHS1RvMktvQm8tdXpIQTMtaGNJOHlhWU92cV80S01sZTNVM2hVSEhXY1NJWUlCUF8tNFhlWG9DeEpNYnhEdUx0UDBxcFhidVJUQ3lsNUY1eXM1MDNpS3B0WEFIbW5jc0pObl83Z0drU3k0eTBuOEJpa3I?oc=5": {
   "seen": "2026-12-02",
   "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Michelangelo%27s_David_-_right_view_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
@@ -2235,6 +2218,11 @@
  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHg5eDd4SHlldjU0OVlpTEVOaHB0QVpIOGhaTm9CSVN2WmE2RUtobThWUkpGM1NrMFVxeVFKMnctbEF4aV9JQnZIT0RjaXlWVHBhb3Noam5HemZnd0ZRTy1TSEJjUFljMl9md29ESGFUeVFha29xaWd0a050VjVjV2pFRS1qUWVJVm04SDJJUjRGcXBQUzE3TzhDaV9SWHR6TndZaGhMRUlib0NSekZFenBpUUtuTnZZSy1JekRHaDZoLTA?oc=5": {
   "seen": "2026-10-09",
   "src": null,
+  "wiki": true
+ },
+ "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVhkT3MzV01jQ1JYbjgxY1lCVU5RMDBvak9vS2pLRXdPNVMwcjYwWGJSMUxVa2NGVXozOVh5MVZldzJ3SlRVc0RoYUJBc0ZlZmtSSmljNXo2Snk0dVpvc01yOHhYckV2cXZtc00wbmwwSTFNZWFjeG1RaDMzYkN3S2h4UVlLZS1yVE9MMEM4MzRGRm8ydENTMTRsOG1vZUM3N2gteTVQbzVGVnQ1MUlFT3R3MWxJNGFWSmJPRjJnQzAyYmM?oc=5": {
+  "seen": "2026-12-03",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa1hhSE9qcjBnV05nbUJKNmwxbmFFUmM4MG5QdEVCaUoteHJQNVFwaXJUemg3RU5yWVMtWnh4U19tLW14Znl6dWZIUDRZdm5rcENwaUZVOEUyQlR6azA1bGRMX00ydXJ5UU1fRE14SE1nQTVxdUt5bkNDTV8tMmE0Z0JYdEtQdnBUbXhOSU9JMFpzdnltMjRjNVBFX1E3YmpIbXpPdU5OM3BvU0tkMmN2LWk3NHkzZFI4eE51eGE3Q29LekU?oc=5": {
@@ -2407,6 +2395,11 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
+ "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5": {
+  "seen": "2026-12-03",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "wiki": true
+ },
  "https://news.google.com/rss/articles/CBMixwFBVV95cUxONkZkRVdESVU1UERiQmhZWmp5cl9Vel9VQlJOOWtLM3ZfVjFVVU5rYUZVWk5UVF8xU0t3SU0ybEF4UDNBOWFNeVI3RjlGMzZVdUhMbnV4UU9JQXpqM1FxZk1reHJGbFM5Qm1VcTMwTl81SEtvWVRYNjJRa0JPZ2xkamZfR3I2elFGWnhlNUFsMWNYMW5MeWJYR3o4SFg5NWhxa0tjYzJtMVpaelVhMUREQnZJa0huN1pzSlUzdTBHWm9ackd6Q0w4?oc=5": {
   "seen": "2026-11-18",
   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
@@ -2557,11 +2550,6 @@
   "src": null,
   "wiki": true
  },
- "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSzRTNFR3cXdZcnJ1NTZWcTl0RXZRZFpRS09tQW5lQ0lDZDdoSGdtcXdGRGJyaV9QR1VnZnJJNFlRZzU5R25MTUl5Z1IzRU5abFZHQlRlWGREQ1YtMDNrR0F6NzNiQUlXUVVpMHRkWDI0TkNZTld2WmVfY0ptQjF0cGJzclBFV3hTMVhqQTRMRmNuZTJfOEg1Y0kxSEVPb2xacXM2dHZnQmhLdkUyT29ETGlFeTBqSDBTdUtxdlktU19UTW9pcUpvMGRhazZGdw?oc=5": {
-  "seen": "2026-10-03",
-  "src": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
-  "wiki": true
- },
  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaEUxTmVJV21VVlFHZUE0QjJvb2FJbEpLajROa2ZKWFdSRndqamNONEVnYUctTHJnMGRaWlNtMklQTVFRN0hDcWNvdWhDWU0zNTdKbEVtZ3h5cGpiSXl6MVY0WVI2NlBTWWlqbWtHS3NkRlFwY0JmcHVZX0FxalhQNFd3NXdOazNyLWdNZmZvUmVGdUNhX2VuV1lQbEhpeVRNT0UtdXFaZXRyWC1nTDF1ZVZFRDhPdV9rZ3ptZmtBbmFnQ2RQMlJTdXNxeGlFZw?oc=5": {
   "seen": "2026-12-02",
   "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/2788-2888_San_Tomas_Expwy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
@@ -2627,6 +2615,11 @@
   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/MEP_Jordan_Bardella.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
   "wiki": true
  },
+ "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVW1yczFBT1AwUzRQaEkzTkVQOUREeW8tZnJlamhEaG14RkVDVkVvSTIwSGRab2lfdThiaFFBS0hhbzl6cnpoMXBJMXM4c21KNXZyVzhKMTFZYzA0bTlCdVJOdTRfYmRhM056cWstZDB2dUFpdmNnNzhSWWFWaFdTTFlDWHllVkFKMW90alNRS1JKaHVYa19NZzJNdEZhRGxjTWtNRDJjQ1Z6UTJkZnNkNm1RV1gzM292MWc5ZmhMVmRxTlUzaS03VnRlaE4tUjA?oc=5": {
+  "seen": "2026-12-03",
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+  "wiki": true
+ },
  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX25Kck55T1o2eEtVLW5rSlBkRzM0MnR4OWpYTGNYcHFJc0I4dW1UaTc5VEtJUzZGT1EtVGdSd2FQdm1iNEl4YzE0eFRDc1VPUFR4NmR6RjR1cW1veHpEZVowQlFMV1JpWGRpZUdOaTBiQ0R6MEdUQW1HdEZtWFhWdHBaZGlvaHZJRlZOLXFHWUU0aUkxQ01rdkwwN3JiZGgxNWZiZG9pTmM3eDRjQkhJYkhwQkw2VFdseG82U0tsWlNQQnVCaEg3eWdGYTJ5Ync?oc=5": {
   "seen": "2026-11-14",
   "src": null,
@@ -2654,10 +2647,6 @@
  "https://techcrunch.com/2026/10/03/amazon-responds-to-data-center-backlash-says-it-no-longer-uses-ndas/": {
   "seen": "2026-10-04",
   "src": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2283113936-maller.jpg?w=1024"
- },
- "https://techcrunch.com/2026/10/03/spotify-billionaires-body-scan-startup-has-come-to-america/": {
-  "seen": "2026-10-03",
-  "src": "https://techcrunch.com/wp-content/uploads/2024/09/Neko-Health-Marylebone-3.jpg?resize=1200,900"
  },
  "https://techcrunch.com/2026/10/05/5-startups-that-caught-vcs-attention-at-the-latest-pearx-demo-day/": {
   "seen": "2026-10-05",
@@ -2963,6 +2952,10 @@
   "seen": "2026-12-02",
   "src": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686"
  },
+ "https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/": {
+  "seen": "2026-12-03",
+  "src": "https://techcrunch.com/wp-content/uploads/2024/05/GettyImages-1452392871.jpeg?resize=1200,800"
+ },
  "https://thehill.com/homenews/administration/6161958-trump-on-remarks-about-gop-senators-a-this-guys-a-monster/": {
   "seen": "2026-10-21",
   "src": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26294062645522-e1792585808259.jpg?w=900"
@@ -3079,6 +3072,10 @@
   "seen": "2026-11-09",
   "src": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af2090e7f-1794246926.jpg?resize=1920%2C1440"
  },
+ "https://www.aljazeera.com/news/2026/12/3/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal?traffic_source=rss": {
+  "seen": "2026-12-03",
+  "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0ed703cdcd9-1796134659.jpg?resize=1920%2C1440"
+ },
  "https://www.aljazeera.com/news/liveblog/2026/10/25/brazil-election-2026-live-lula-and-bolsonaro-in-tight-race?traffic_source=rss": {
   "seen": "2026-10-25",
   "src": "https://www.aljazeera.com/wp-content/uploads/2026/10/AP26298435230288-1792930841.jpg?resize=1920%2C1440"
@@ -3118,10 +3115,6 @@
  "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss": {
   "seen": "2026-12-02",
   "src": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796180689.jpg?resize=1920%2C1080&quality=80"
- },
- "https://www.axios.com/2026/10/02/brazil-election-lula-flavio-bolsonaro-trump-amazon": {
-  "seen": "2026-10-03",
-  "src": "https://images.axios.com/cB4Emjrl-7zSK4CmKcTYoO0t1BA=/0x93:4040x2365/1366x768/2026/10/01/1790880797356.jpeg"
  },
  "https://www.axios.com/2026/10/04/reflection-open-weight-ai": {
   "seen": "2026-10-04",
@@ -3199,10 +3192,6 @@
   "seen": "2026-11-26",
   "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cbd/live/babaff60-e9ac-11f1-a094-5fdc692f3e33.png"
  },
- "https://www.bbc.co.uk/news/articles/c3kgqw7zvz47o?at_medium=RSS&at_campaign=rss": {
-  "seen": "2026-10-03",
-  "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b22/live/55676b60-be9d-11f1-ad04-23a70b53c1a5.jpg"
- },
  "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss": {
   "seen": "2026-10-31",
   "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea75/live/f93e2820-d4b7-11f1-a701-fddedf244c16.jpg"
@@ -3214,10 +3203,6 @@
  "https://www.bbc.co.uk/news/articles/c5n4exg1kkmyo?at_medium=RSS&at_campaign=rss": {
   "seen": "2026-11-16",
   "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4ce/live/59eafa00-e1c3-11f1-8a52-0b287ff76f43.jpg"
- },
- "https://www.bbc.co.uk/news/articles/c61wv7lgex13o?at_medium=RSS&at_campaign=rss": {
-  "seen": "2026-10-03",
-  "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2448/live/1043b780-befe-11f1-bc2e-018d645d8d21.jpg"
  },
  "https://www.bbc.co.uk/news/articles/c623j4ln97x7o?at_medium=RSS&at_campaign=rss": {
   "seen": "2026-11-19",
@@ -3326,6 +3311,10 @@
  "https://www.bbc.co.uk/news/articles/cked326llddgo?at_medium=RSS&at_campaign=rss": {
   "seen": "2026-10-15",
   "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c260/live/a3e37d00-c880-11f1-a2e8-f71844f8002e.jpg"
+ },
+ "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss": {
+  "seen": "2026-12-03",
+  "src": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f701/live/9f60ef70-eefe-11f1-a094-5fdc692f3e33.jpg"
  },
  "https://www.bbc.co.uk/news/articles/ckvg2ezvpe08o?at_medium=RSS&at_campaign=rss": {
   "seen": "2026-11-15",
@@ -3651,6 +3640,10 @@
   "seen": "2026-11-02",
   "src": "https://i.cbc.ca/ais/d530df1c-2434-4226-9ed9-286dd7ecf016,1793639685326/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5500%2C3093%29%3B"
  },
+ "https://www.cbc.ca/news/business/food-prices-2027-outlook-report-9.7445732?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/313e3770-16cc-47bc-a89a-cad75599f759,1789143885870/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4276%2C2405%29%3B"
+ },
  "https://www.cbc.ca/news/business/france-fridge-hack-smart-devices-food-system-9.7379613?cmp=rss": {
   "seen": "2026-10-14",
   "src": "https://i.cbc.ca/ais/efeeeac2-0ae0-4de8-9f37-6d7ef572df16,1791930798301/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C375%2C4240%2C2385%29%3B"
@@ -3771,6 +3764,10 @@
   "seen": "2026-11-08",
   "src": "https://i.cbc.ca/ais/65787af8-5398-4f85-8794-f8a81254a29f,1794151669051/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C72%2C1379%2C775%29%3B"
  },
+ "https://www.cbc.ca/news/canada/british-columbia/larry-campbell-downtown-eastside-contract-cancelled-9.7445871?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/28144163-95ca-4a5f-b8f9-09bcf9c27351,1796260564183/full/max/0/default.jpg?im=Crop%2Crect%3D%28733%2C1647%2C6925%2C3895%29%3B"
+ },
  "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-next-premier-5-reasons-9.7395150?cmp=rss": {
   "seen": "2026-10-25",
   "src": "https://i.cbc.ca/ais/1779510d-082a-432c-90d0-c6f0589e1535,1792912796478/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7136%2C4014%29%3B"
@@ -3790,14 +3787,6 @@
  "https://www.cbc.ca/news/canada/calgary/economic-frustration-alberta-separation-9.7374925?cmp=rss": {
   "seen": "2026-10-12",
   "src": "https://i.cbc.ca/ais/8a842838-8ddd-4fb4-9521-82c379c03d8a,1791563449742/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5712%2C3213%29%3B"
- },
- "https://www.cbc.ca/news/canada/calgary/stephen-harper-alberta-separatism-9.7367419?cmp=rss": {
-  "seen": "2026-10-03",
-  "src": "https://i.cbc.ca/ais/605b17f4-67c7-480b-8a6a-0e5791a87fd7,1790979200695/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C187%2C7950%2C4471%29%3B"
- },
- "https://www.cbc.ca/news/canada/canada-ev-battery-investments-9.7362430?cmp=rss": {
-  "seen": "2026-10-03",
-  "src": "https://i.cbc.ca/ais/b33c1c45-2119-4537-8c13-2ad6d5988dfe,1790704606438/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C4096%2C2304%29%3B"
  },
  "https://www.cbc.ca/news/canada/canadian-nato-intern-spy-suspect-electronic-monitoring-9.7435716?cmp=rss": {
   "seen": "2026-11-25",
@@ -3823,10 +3812,6 @@
   "seen": "2026-10-15",
   "src": "https://i.cbc.ca/ais/5bc64e40-957f-4e9c-808d-649de40439dd,1792040930031/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C85%2C1616%2C909%29%3B"
  },
- "https://www.cbc.ca/news/canada/edmonton/west-coast-pipeline-oil-boom-9.7367465?cmp=rss": {
-  "seen": "2026-10-03",
-  "src": "https://i.cbc.ca/ais/c4b5279e-0a1f-4cea-88f6-fefa7895af91,1790971272496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C581%2C6584%2C3703%29%3B"
- },
  "https://www.cbc.ca/news/canada/edmonton/west-of-centre-ucp-municipal-issues-9.7438681?cmp=rss": {
   "seen": "2026-11-28",
   "src": "https://i.cbc.ca/ais/7491223a-63a4-4729-9be7-8cfd44419a0f,1795804259659/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B"
@@ -3846,10 +3831,6 @@
  "https://www.cbc.ca/news/canada/hamilton/cleveland-cliffs-stelco-strongest-quarter-9.7387277?cmp=rss": {
   "seen": "2026-10-20",
   "src": "https://i.cbc.ca/ais/1.7389238,1732199044000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C3377%2C1899%29%3B"
- },
- "https://www.cbc.ca/news/canada/hamilton/hamilton-air-ambulance-missing-us-coast-guard-search-9.7368182?cmp=rss": {
-  "seen": "2026-10-03",
-  "src": "https://i.cbc.ca/ais/733e61bd-da6f-4fd6-9e5a-7d6d01ef145b,1784333033131/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1180%2C663%29%3B"
  },
  "https://www.cbc.ca/news/canada/hamilton/nationalize-stelco-union-workers-9.7382495?cmp=rss": {
   "seen": "2026-10-16",
@@ -4179,10 +4160,6 @@
   "seen": "2026-11-30",
   "src": "https://i.cbc.ca/ais/61413a74-38f5-47c0-a2fc-5fb2baf9a404,1796073765813/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C197%2C8305%2C4671%29%3B"
  },
- "https://www.cbc.ca/news/politics/carney-national-council-ai-9.7367475?cmp=rss": {
-  "seen": "2026-10-03",
-  "src": "https://i.cbc.ca/ais/89914c85-ba19-423c-bb90-d78ac0c791b3,1790970323776/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C5000%2C2812%29%3B"
- },
  "https://www.cbc.ca/news/politics/carney-trade-defence-turkey-human-rights-9.7389188?cmp=rss": {
   "seen": "2026-10-21",
   "src": "https://i.cbc.ca/ais/52646575-e894-4caf-b2ed-b3b6a6823e68,1792544446297/full/max/0/default.jpg?im=Crop%2Crect%3D%28819%2C483%2C4095%2C2303%29%3B"
@@ -4250,6 +4227,10 @@
  "https://www.cbc.ca/news/politics/green-party-of-canada-mike-morrice-9.7419567?cmp=rss": {
   "seen": "2026-11-14",
   "src": "https://i.cbc.ca/ais/ce870e57-4d25-4bcb-b670-fc79850dc32b,1794510495936/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C270%2C5184%2C2916%29%3B"
+ },
+ "https://www.cbc.ca/news/politics/hack-arms-exports-canada-russia-ukraine-9.7445468?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/b81f5dcd-fa73-4db2-9801-5b155c33bd7a,1796253876107/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C445%2C5976%2C3361%29%3B"
  },
  "https://www.cbc.ca/news/politics/harper-carney-finance-minister-memoir-9.7408491?cmp=rss": {
   "seen": "2026-11-04",
@@ -4439,6 +4420,10 @@
   "seen": "2026-10-05",
   "src": "https://i.cbc.ca/ais/5f0ab70e-7e8a-4e75-8e01-a501c5c84f45,1791203513657/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C585%2C5616%2C3159%29%3B"
  },
+ "https://www.cbc.ca/news/world/ford-recall-bronco-sport-escape-suv-exhaust-leak-deaths-9.7445531?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/df6d23c2-6da0-4683-a5dc-4f137c074b99,1796248571156/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C470%2C5499%2C3093%29%3B"
+ },
  "https://www.cbc.ca/news/world/france-cost-of-living-protests-police-9.7394594?cmp=rss": {
   "seen": "2026-10-24",
   "src": "https://i.cbc.ca/ais/28789743-a60e-4423-8fd0-c6123e7f5d34,1792842122792/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B"
@@ -4506,6 +4491,10 @@
  "https://www.cbc.ca/news/world/missing-teen-found-australia-9.7418731?cmp=rss": {
   "seen": "2026-11-12",
   "src": "https://i.cbc.ca/ais/2d673017-a046-48e2-969d-e243f260bfbb,1794471217169/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C177%2C2057%2C1157%29%3B"
+ },
+ "https://www.cbc.ca/news/world/nepal-death-certificates-9.7446057?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/692f4973-0590-4695-b06b-5721ac08b0c5,1796287461623/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C450%2C8640%2C4860%29%3B"
  },
  "https://www.cbc.ca/news/world/new-orleans-tanker-cruise-ship-chinese-ownership-sue-9.7422329?cmp=rss": {
   "seen": "2026-11-15",
@@ -4623,6 +4612,10 @@
   "seen": "2026-10-07",
   "src": "https://i.cbc.ca/ais/2fe50c63-1a92-4b6f-a028-7174dafc744f,1791373093203/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C325%2C6240%2C3510%29%3B"
  },
+ "https://www.cbc.ca/news/world/us-ai-tech-cryptography-joint-warning-9.7446062?cmp=rss": {
+  "seen": "2026-12-03",
+  "src": "https://i.cbc.ca/ais/2f119f23-1dce-4365-8d82-88ed11b2031d,1796294421612/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C86%2C5515%2C3102%29%3B"
+ },
  "https://www.cbc.ca/news/world/us-democrats-house-leader-jeffries-9.7426505?cmp=rss": {
   "seen": "2026-11-18",
   "src": "https://i.cbc.ca/ais/c534111c-4328-4bc7-937b-9ca76eee3654,1795023050121/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C483%2C6384%2C3591%29%3B"
@@ -4702,10 +4695,6 @@
  "https://www.cbc.ca/sports/national-sport-funding-federal-announcement-9.7391349?cmp=rss": {
   "seen": "2026-10-22",
   "src": "https://i.cbc.ca/ais/d6f5ef9b-63a5-41e3-879f-26df3ddb44ff,1792673118669/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C768%2C5150%2C2896%29%3B"
- },
- "https://www.cnbc.com/2026/10/02/cerebras-stock-hits-post-ipo-low-on-nvidia-pressure-lockup-expiration.html": {
-  "seen": "2026-10-03",
-  "src": "https://image.cnbcfm.com/api/v1/image/108307043-1778771977693-gettyimages-2275640099-CEREBRAS_IPO.jpeg?v=1778771994&w=1920&h=1080"
  },
  "https://www.cnbc.com/2026/10/04/ai-wearables-oura-ipo-privacy.html": {
   "seen": "2026-10-04",
@@ -5135,6 +5124,22 @@
   "seen": "2026-11-30",
   "src": "https://image.cnbcfm.com/api/v1/image/108522628-1793842915678-gettyimages-2276184284-aw1a5970_r6lydbm8.jpeg?v=1793842950&w=1920&h=1080"
  },
+ "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html": {
+  "seen": "2026-12-03",
+  "src": "https://image.cnbcfm.com/api/v1/image/108363592-1789562853937-gettyimages-2294958190-train0827.jpeg?v=1796241874&w=1920&h=1080"
+ },
+ "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html": {
+  "seen": "2026-12-03",
+  "src": "https://image.cnbcfm.com/api/v1/image/108563228-1796290958565-gettyimages-2266338217-oha_2499_vsec62g6.jpeg?v=1796290970&w=1920&h=1080"
+ },
+ "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html": {
+  "seen": "2026-12-03",
+  "src": "https://image.cnbcfm.com/api/v1/image/108560981-1796067719950-gettyimages-2249132831-nvidia_BC_056_120325JPG.jpeg?v=1796067771&w=1920&h=1080"
+ },
+ "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html": {
+  "seen": "2026-12-03",
+  "src": "https://image.cnbcfm.com/api/v1/image/107043116-1649316280502-gettyimages-1235681064-RAFAPRESS_03102021-1184.jpeg?v=1649316558&w=1920&h=1080"
+ },
  "https://www.cnbc.com/investingclub/2026/10/12/microsoft-micron-and-meta-make-news-what-it-all-means-for-our-stakes.html": {
   "seen": "2026-10-12",
   "src": "https://image.cnbcfm.com/api/v1/image/108374361-1791402786453-gettyimages-2298479306-MICROSOFT_NVIDIA.jpeg?v=1791402821&w=1920&h=1080"
@@ -5182,6 +5187,10 @@
  "https://www.defensenews.com/global/europe/2026/11/30/rheinmetall-finishes-first-f-35-mid-section-at-high-tech-plant-in-rural-germany/": {
   "seen": "2026-11-30",
   "src": "https://one.sightlinemg.com/wp-content/uploads/2026/11/GettyImages-2307525857.jpg"
+ },
+ "https://www.defensenews.com/global/europe/2026/12/03/us-army-european-allies-weaving-nation-to-nation-kill-web-on-natos-eastern-flank/": {
+  "seen": "2026-12-03",
+  "src": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2274808682.jpg"
  },
  "https://www.defensenews.com/global/mideast-africa/2026/11/18/as-unifil-winds-down-israeli-presence-in-lebanon-complicates-handover-process/": {
   "seen": "2026-11-18",
@@ -5290,10 +5299,6 @@
  "https://www.france24.com/en/are-we-too-reliant-on-technology-questions-arise-after-microsoft-s-widespread-outages": {
   "seen": "2026-11-15",
   "src": "https://s.france24.com/media/display/ce0cd38e-e0e9-11f1-9f1d-5f54d898a954/w:1024/p:16x9/2026-11-13T173221Z-378621988-RC25NOA5EH6J-RTRMADP-3-MICROSOFT-OUTAGES.jpg"
- },
- "https://www.france24.com/en/asia-pacific/20261003-north-korea-fires-ballistic-missile-after-seoul-s-apology-demand": {
-  "seen": "2026-10-03",
-  "src": "https://s.france24.com/media/display/d3d5e108-bed3-11f1-8d0c-13420ab900a2/w:1024/p:16x9/33573f643956faa9ed06abffc2ea828d225eaae2.jpg"
  },
  "https://www.france24.com/en/banking-scandal-topples-paraguay-leader": {
   "seen": "2026-11-07",
@@ -5407,14 +5412,6 @@
   "seen": "2026-11-15",
   "src": "https://s.france24.com/media/display/a2d6cf0e-e0ed-11f1-b351-29048b396e03/w:1024/p:16x9/EN-20261115-100632-100811-CS.jpg"
  },
- "https://www.npr.org/2026/10/03/nx-s1-5983443/war-hbo-divorce-dominic-west-sienna-miller": {
-  "seen": "2026-10-03",
-  "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1209+0+0/resize/1920x1209!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F74%2F47%2Fd122ddd94efaa3cc64d5b835aab1%2Fsienna-miller-dominic-west.jpg"
- },
- "https://www.npr.org/2026/10/03/nx-s1-5989716/philadelphia-academy-natural-sciences-museum-closure": {
-  "seen": "2026-10-03",
-  "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4080x3060+0+0/resize/4080x3060!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fae%2F63%2Fd4ea684b40f88cfb28c1fe8b05f7%2Fstaff-talking-dino-in-back.jpg"
- },
  "https://www.npr.org/2026/10/06/g-s1-146622/nobel-prize-physics": {
   "seen": "2026-10-06",
   "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5276x3522+0+0/resize/5276x3522!/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F68%2F60%2Fb88a79434709af3e60e9407e2d96%2Fap26276547774483.jpg"
@@ -5491,6 +5488,10 @@
   "seen": "2026-11-29",
   "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F3d%2F77f490a148a6b4f305f449794ccc%2Fap26321816304261.jpg"
  },
+ "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food": {
+  "seen": "2026-12-03",
+  "src": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x4340+0+0/resize/7716x4340!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2F1a%2Fa69f25be460aba4c65b1d9ee4ca8%2Fap26336807366852.jpg"
+ },
  "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups": {
   "seen": "2026-10-09",
   "src": "https://feeds.npr.org/1001/undefined"
@@ -5555,10 +5556,6 @@
   "seen": "2026-10-04",
   "src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-09-30T153713Z_750999260_RC2RTNA5DVMV_RTRMADP_3_ISRAEL-GULF-FLIGHT-1024x683.jpg"
  },
- "https://www.pbs.org/newshour/world/hegseth-creates-a-pentagon-office-of-religious-affairs-that-reports-directly-to-him": {
-  "seen": "2026-10-03",
-  "src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/10/2026-09-30T200138Z_1911973392_RC2WTNA39QTM_RTRMADP_3_USA-DEFENSE-1024x683.jpg"
- },
  "https://www.pbs.org/newshour/world/kushner-says-russia-is-comfortable-with-nato-like-security-guarantees-for-ukraine-to-end-war-after-trump-talks-with-putin": {
   "seen": "2026-11-19",
   "src": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2026-11-19T153851Z_1492565359_RC22ROA8791Q_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1024x683.jpg"
@@ -5606,6 +5603,10 @@
  "https://www.theguardian.com/australia-news/2026/oct/21/david-pocock-big-ambitions-first-speech-to-national-press-club-ntwnfb": {
   "seen": "2026-10-21",
   "src": "https://i.guim.co.uk/img/media/1976c964d94e371c31ef0001e0ba1f1ee6e2d4b7/402_0_4021_3217/master/4021.jpg?width=140&quality=85&auto=format&fit=max&s=a80b75c6178e67bf02c93bd4de6cd7aa"
+ },
+ "https://www.theguardian.com/business/2026/dec/03/vinted-app-valuation-fundraising-ebay-facebook-marketplace": {
+  "seen": "2026-12-03",
+  "src": "https://i.guim.co.uk/img/media/6d4b25cc5607708ecd711a05467709a1a4ba3725/702_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=2ab9c354c9a7900819275c813310eac4"
  },
  "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off": {
   "seen": "2026-11-20",
@@ -5670,6 +5671,10 @@
  "https://www.theguardian.com/politics/live/2026/oct/19/andy-burnham-labour-children-welfare-neets-kemi-badenoch-conservatives-nigel-farage-reform-latest-news-updates": {
   "seen": "2026-10-19",
   "src": "https://i.guim.co.uk/img/media/980ecfaaf74456927e0f8d295853ce135c1b14cf/691_0_3939_3153/master/3939.jpg?width=140&quality=85&auto=format&fit=max&s=6c17f1bec99455ccd73b30a382846267"
+ },
+ "https://www.theguardian.com/society/2026/dec/03/muslim-peer-decries-decision-to-hide-women-behind-screens-at-university-islamic-society-talk": {
+  "seen": "2026-12-03",
+  "src": "https://i.guim.co.uk/img/media/969c5743e27f4109e87272508338e8f0ae6beea0/1900_132_4779_3826/master/4779.jpg?width=140&quality=85&auto=format&fit=max&s=bb211bfa67c06bbfb1e9937f8a64015b"
  },
  "https://www.theguardian.com/society/2026/nov/05/beware-cosmetic-surgery-tourism-packages-experts-advise": {
   "seen": "2026-11-05",
@@ -5914,10 +5919,6 @@
  "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke": {
   "seen": "2026-11-30",
   "src": "https://i.guim.co.uk/img/media/9707875537a020371e4dcc30e347a4e46ba13c14/643_0_6402_5125/master/6402.jpg?width=140&quality=85&auto=format&fit=max&s=01f4a665f929c6dddfe7765215584f4e"
- },
- "https://www.theguardian.com/world/2026/oct/03/north-korea-launches-ballistic-missile-after-seoul-demands-apology-over-wounded-soldiers": {
-  "seen": "2026-10-03",
-  "src": "https://i.guim.co.uk/img/media/9ba691b79ce886213316c0877262c106a43521f1/356_0_3778_3022/master/3778.jpg?width=140&quality=85&auto=format&fit=max&s=b9b687250c993d2cbb08d3581cb24418"
  },
  "https://www.theguardian.com/world/2026/oct/05/iran-oil-minister-resigns-economic-crisis": {
   "seen": "2026-10-05",
