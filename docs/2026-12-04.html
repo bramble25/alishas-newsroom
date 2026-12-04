@@ -1,0 +1,431 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link href='https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+<title>Brief, 4 December 2026</title>
+<style>
+:root{
+  --paper:#F2F3F4; --ink:#101112; --ink-mid:#5B5F63; --ink-quiet:#8D9296;
+  --rule:#D6D8DA; --placeholder:#E2E4E6; --accent:#C8102E;
+  --col:3;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--paper); color:var(--ink);
+  font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.45; -webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:1280px; margin:0 auto; padding:36px 28px 96px}
+
+/* masthead ---------------------------------------------------------------- */
+.mast{display:flex; align-items:flex-start; justify-content:space-between;
+  gap:24px; margin-bottom:44px}
+.mark{font-size:44px; font-weight:800; letter-spacing:-.03em; line-height:.95;
+  margin:0; color:var(--ink)}
+.mast-right{text-align:right; padding-top:6px}
+.mast-date{font-size:11px; font-weight:500; letter-spacing:.06em;
+  color:var(--ink-quiet); margin:0 0 2px}
+.mast-tally{font-size:11px; font-weight:400; color:var(--ink-quiet); margin:0 0 8px}
+nav{display:flex; justify-content:flex-end; align-items:baseline; gap:14px;
+  font-size:11px; font-weight:500; letter-spacing:.06em}
+nav a{color:var(--ink-mid); border-bottom:1px solid var(--rule); padding-bottom:1px}
+nav a:hover{color:var(--ink); border-bottom-color:var(--ink)}
+nav .sp{width:2px}
+
+/* section header ---------------------------------------------------------- */
+.sec{margin-bottom:52px}
+.sec-head{display:flex; align-items:center; gap:12px; margin:0 0 14px}
+.sec-badge{flex:0 0 auto; width:28px; height:28px; border-radius:50%;
+  background:var(--ink); color:var(--paper); display:flex; align-items:center;
+  justify-content:center; font-size:12px; font-weight:700; text-transform:uppercase}
+.sec-title{font-size:34px; font-weight:700; letter-spacing:-.02em; line-height:1;
+  margin:0; text-transform:uppercase}
+.sec-rule{height:1px; background:var(--rule); margin:0 0 0}
+.sec-gist{font-size:12px; color:var(--ink-mid); margin:12px 0 0; max-width:62ch}
+
+/* card grid --------------------------------------------------------------- */
+.grid{display:grid; grid-template-columns:repeat(var(--col),1fr); margin-top:0}
+.card{display:flex; flex-direction:column; padding:22px 20px 24px;
+  border-right:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  min-width:0}
+.card:nth-child(3n){border-right:none}
+.card-hl{font-size:14px; font-weight:600; line-height:1.25; letter-spacing:-.005em;
+  margin:0 0 8px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical;
+  overflow:hidden; border-bottom:1px solid transparent}
+.card-hl:hover{border-bottom-color:var(--ink)}
+.card-sum{font-size:12px; font-weight:400; line-height:1.4; color:var(--ink-mid);
+  margin:0 0 18px; display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden}
+.card-meta{display:flex; align-items:flex-end; justify-content:space-between;
+  gap:10px; margin-top:auto; margin-bottom:12px}
+.tags{display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0;
+  font-size:10px; font-weight:500; letter-spacing:.05em; color:var(--ink-quiet);
+  padding-bottom:5px}
+.dot{flex:0 0 auto; width:14px; height:14px; border-radius:50%; background:var(--ink);
+  color:var(--paper); display:flex; align-items:center; justify-content:center;
+  font-size:8px; font-weight:700; text-transform:uppercase}
+.tags .run{color:var(--ink-mid)}
+.tags .gate{color:var(--ink-mid)}
+.card-n{flex:0 0 auto; font-size:32px; font-weight:500; line-height:1;
+  letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--ink-quiet)}
+.card-n.mid{color:var(--ink)}
+.card-n.hot{color:var(--accent)}
+.card-media{position:relative; width:100%; aspect-ratio:4/3;
+  background:var(--placeholder); overflow:hidden}
+.card-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+
+/* by outlet --------------------------------------------------------------- */
+.cols{display:grid; grid-template-columns:repeat(var(--col),1fr)}
+.col{padding:22px 20px 24px; border-right:1px solid var(--rule);
+  border-bottom:1px solid var(--rule); min-width:0}
+.col:nth-child(3n){border-right:none}
+.col h3{font-size:12px; font-weight:700; letter-spacing:.06em; margin:0 0 4px;
+  text-transform:uppercase}
+.col .lede{font-size:11px; color:var(--ink-quiet); margin:0 0 12px; line-height:1.35}
+.col ul{list-style:none; margin:0; padding:0}
+.col li{margin-bottom:10px; font-size:13px; font-weight:500; line-height:1.3}
+.col li a{border-bottom:1px solid transparent}
+.col li a:hover{border-bottom-color:var(--ink)}
+
+/* occasional section ------------------------------------------------------ */
+/* Inverted on purpose. It appears only when a research publisher posts, so it
+   should be impossible to miss and impossible to confuse with a daily block. */
+.sec.occ{background:var(--ink); color:var(--paper); padding:26px 24px 10px;
+  margin-left:-24px; margin-right:-24px}
+.sec.occ .sec-badge{background:var(--paper); color:var(--ink)}
+.sec.occ .sec-title{color:var(--paper)}
+.sec.occ .sec-rule{background:#3A3D40}
+.sec.occ .sec-gist{color:#A8ACB0}
+.occ-list{margin-top:18px}
+.occ-item{display:flex; gap:18px; padding:18px 0; border-bottom:1px solid #3A3D40}
+.occ-item:last-child{border-bottom:none}
+.occ-media{flex:0 0 172px; aspect-ratio:3/2; background:#2A2D30;
+  position:relative; overflow:hidden}
+.occ-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+.occ-body{flex:1; min-width:0}
+.occ-hl{display:block; font-size:17px; font-weight:600; line-height:1.25;
+  letter-spacing:-.01em; margin:0 0 6px; color:var(--paper);
+  border-bottom:1px solid transparent}
+.occ-hl:hover{border-bottom-color:var(--paper)}
+.occ-sum{font-size:13px; line-height:1.45; color:#A8ACB0; margin:0 0 8px;
+  max-width:64ch}
+.occ-meta{font-size:10px; font-weight:500; letter-spacing:.05em; color:#8A8E92;
+  margin:0; display:flex; align-items:center; flex-wrap:wrap}
+.occ-meta .sep{display:inline-block; width:3px; height:3px; border-radius:50%;
+  background:#5A5E62; margin:0 8px}
+.sec.occ a:focus-visible{outline-color:var(--paper)}
+
+footer{margin-top:56px; padding-top:16px; border-top:1px solid var(--rule);
+  font-size:11px; color:var(--ink-quiet); max-width:72ch; line-height:1.5}
+
+a:focus-visible,.card-hl:focus-visible{outline:2px solid var(--accent);
+  outline-offset:2px; border-bottom-color:transparent}
+
+@media (max-width:1023px){
+  :root{--col:2}
+  .card:nth-child(3n),.col:nth-child(3n){border-right:1px solid var(--rule)}
+  .card:nth-child(2n),.col:nth-child(2n){border-right:none}
+  .mark{font-size:36px}
+  .sec-title{font-size:28px}
+}
+@media (max-width:767px){
+  :root{--col:1}
+  .wrap{padding:24px 16px 72px}
+  .mast{flex-direction:column; gap:14px}
+  .mast-right{text-align:left; padding-top:0}
+  nav{justify-content:flex-start}
+  .mark{font-size:34px}
+  .sec-title{font-size:24px}
+  .sec-badge{width:24px; height:24px; font-size:11px}
+  .sec.occ{margin-left:-16px; margin-right:-16px; padding:22px 16px 8px}
+  .occ-item{flex-direction:column; gap:12px}
+  .occ-media{flex:0 0 auto; width:100%; aspect-ratio:16/9}
+  .occ-hl{font-size:16px}
+  .card,.col{padding:20px 0 22px; border-right:none}
+  .card:nth-child(3n),.card:nth-child(2n),
+  .col:nth-child(3n),.col:nth-child(2n){border-right:none}
+  .card-n{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important; animation:none!important;
+    scroll-behavior:auto!important}
+}
+</style></head><body><div class='wrap'>
+<header class='mast'>
+<h1 class='mark'>Alisha&#x27;s newsroom</h1>
+<div class='mast-right'>
+<p class='mast-date'>Friday, 4 December 2026</p>
+<p class='mast-tally'>438 stories in, 24 shown</p>
+<nav><a href='2026-12-03.html'>previous</a><span class='sp'></span><a href='archive.html'>archive</a></nav>
+</div></header>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>T</span><h2 class='sec-title'>Top stories</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/us-news/2026/dec/04/john-bolton-sentence'>John Bolton sentenced to six months in prison for mishandling classified information</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span></span>
+<span class='card-n ' title='3 outlets covering this: Al Jazeera, PBS NewsHour, The Guardian'>3</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/b386d977c504dc6a8e226f4006eb4d40deaf73c1/0_52_2155_1722/master/2155.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=92ce5f486b519161faf70d4ca97c03bc' alt='John Bolton sentenced to six months in prison for mishandling classified information' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss'>Five killed in explosion at Russian nuclear centre, officials say</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: BBC News, The Guardian'>2</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg' alt='Five killed in explosion at Russian nuclear centre, officials say' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5'>Trump backs Nvidia&#x27;s Jensen Huang despite bipartisan grilling - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 26</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/6/66/Jensen_Huang_testifying_before_the_COMMITTEE_ON_BANKING%2C_HOUSING%2C_AND_URBAN_AFFAIRS_%283_December_2026%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Trump backs Nvidia&#x27;s Jensen Huang despite bipartisan grilling - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMivwFBVV95cUxNMTFfektONkhHS0wzX3pDejBBRDFfSC1heG1ITXo0TURZZFRaOE5IQ0xITVVFVHJwVkwwVHZiYjc2Qy0zcWgzMjhmSDNCTzVFaXkxTGtDZm1pU1BQcUlCSXhmVXdsVHlHb18zc0hmTjBxMmgtaldlU2dURGNUVG00VjV5WnNzdm9Ccm9fV0R4RGlvaXdOcnczZlFXQXFpWnBYMy1CM05lVGhsTEFQREtodUxQa05kblg0dnZtNXZDdw?oc=5'>Volkswagen deal unrealistic this year, union says, as strikes near - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMitAFBVV95cUxPRDc5d19TR3QtWXhMNE1PcnAxMUQtYmQtQm8zRkg3MnNSX1pobElQNXF0anNlaDQwa210QkdUekVua1RqT3RXVFY0RURjLS1NYXNXYXRnTU5UZVNXTnRfUmNyc0IzSTNoclJwWFdIT0dDLTd4U3dvQV96RHhWRkdsZWh6UHpEWGlXbEg3VjRaUTMtZUdocFlJOW5fMS1RVjk5WFI0VkJIZEoxYTNHdjdlTUxNYnI?oc=5'>Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/3/36/Treasury_Casino_Brisbane.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWXhEVk81TXpSMFVpX09YX29jM0xuRHlHeENad0FRWF94TVNnanozZTlTMTV3bnRyeHRVR1VHUWJ4QUVyUzFCOVhzRnBNeW10QmlzQy1paU5NMmJPWDFiMFY3eUdnYWM2cno2UmRjbXVpT2xxcG4xa2J0VEx5LUQyaFVDS0N6VWNPbnZsaUNqTXp3TGxNNnljNk1la1IzR0R4b2NYY0VSQTBVX05yZDc5QmhQZFdiaUFYdFYzUWFTb2c?oc=5'>Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Axios, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/f/f7/John_R._Bolton_official_photo.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Trump adviser-turned-critic John Bolton gets six months in prison in classified documents case - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>C</span><h2 class='sec-title'>Canada</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/business/canada-jobs-unemployment-november-9.7447796?cmp=rss'>Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC Business, CBC News, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/87fe2ee6-cddc-47d1-a9b7-afffbbed71da,1796395593978/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1280%2C720%29%3B' alt='Unemployment rate falls to 6.4% as Canadian economy adds 24,000 jobs in November' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/politics/rebate-electric-vehicle-rebates-preserved-9.7448113?cmp=rss'>Federal government keeps $5,000 EV and $2,500 plug-in hybrid rebates for another year</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC Business, CBC News, CBC Politics'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/10435e23-f7c6-493c-88dc-86bf16878c83,1796399341160/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C390%2C8325%2C4682%29%3B' alt='Federal government keeps $5,000 EV and $2,500 plug-in hybrid rebates for another year' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/politics/india-s-modi-to-visit-canada-dec-11-12-as-countries-look-to-ink-free-trade-deal-9.7448191?cmp=rss'>India&#x27;s Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, CBC Politics'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/d9e95dab-a16e-45a9-a3a5-5c972e8f5532,1796400507491/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C295%2C5675%2C3192%29%3B' alt='India&#x27;s Modi to visit Canada Dec. 11-12 as countries look to ink free trade deal' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss'>Innu child services report makes 56 recommendations, calls on N.L., Canadian governments to apologize</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, CBC Politics'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/e12137c3-7026-415a-aaaa-084fabaacaec,1796397634928/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='Innu child services report makes 56 recommendations, calls on N.L., Canadian governments to apologize' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>S</span><h2 class='sec-title'>Startups and venture</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html'>Government shutdown threat could derail holiday travel</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1795535042&amp;w=1920&amp;h=1080' alt='Government shutdown threat could derail holiday travel' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/'>Data centers and startups face big changes with new permitting bill</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>TechCrunch</span></span>
+<span class='card-n ' title='1 outlets covering this: TechCrunch'>1</span>
+</div>
+<div class='card-media'><img src='https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861' alt='Data centers and startups face big changes with new permitting bill' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html'>Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108563929-1796324336904-gettyimages-2259543836-privatejet_1681.jpeg?v=1796332438&amp;w=1920&amp;h=1080' alt='Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html'>World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&amp;w=1920&amp;h=1080' alt='World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests?traffic_source=rss'>Grenade attack injures three soldiers in Lebanon amid Hezbollah protests</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>A</span><span>Al Jazeera</span></span>
+<span class='card-n ' title='1 outlets covering this: Al Jazeera'>1</span>
+</div>
+<div class='card-media'><img src='https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b129f1108bf-1796382481.jpg?resize=1920%2C1440' alt='Grenade attack injures three soldiers in Lebanon amid Hezbollah protests' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>Big tech</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTJfZzZlcHJGa1NPUFNGZWxmTHRrRzhKaUU4bkFJbVpmeGVoTjh3ZmRFSWVzb0VCbXN5VTh6bF9HY3dTWmI4MEx2WlpxV05Vdng2UUlTeTZJbmhVbG5leWRTaXQ1SzNLMTZrd0hzMmZBVUJFY1NCSmppWTJhN0dZMlIxaU95dVEyb0ZlNUJqMjZ2TUFkY1pydHVNRnZDbmVwZ2h4RWFzbzJHNlFV?oc=5'>Tesla, SpaceX yet to agree on mega merger - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/8/89/NextGenTeslaRoadster_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Tesla, SpaceX yet to agree on mega merger - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/media/2026/dec/04/ms-now-reaches-deal-avoiding-employee-strike-zohran-mamdani'>Cable channel MS Now reaches last-minute labor deal, avoiding potential strike</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span></span>
+<span class='card-n ' title='1 outlets covering this: The Guardian'>1</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/9a4597406602d1ac2348669ea203fe6718bb30aa/620_943_3301_2641/master/3301.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c04fcc8a4a881acc8f0eabc73c37d6f2' alt='Cable channel MS Now reaches last-minute labor deal, avoiding potential strike' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war'>Senators call for subpoenas of Nvidia&#x27;s board. And, Gulf war could expand after recent strikes</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>N</span><span>NPR</span></span>
+<span class='card-n ' title='1 outlets covering this: NPR'>1</span>
+</div>
+<div class='card-media'><img src='https://feeds.npr.org/1001/undefined' alt='Senators call for subpoenas of Nvidia&#x27;s board. And, Gulf war could expand after recent strikes' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny'>WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>P</span><span>PBS NewsHour</span></span>
+<span class='card-n ' title='1 outlets covering this: PBS NewsHour'>1</span>
+</div>
+<div class='card-media'><img src='https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-04T141224Z_1451362569_RC211PAR1CT5_RTRMADP_3_USA-TRUMP-1024x683.jpg' alt='WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/'>No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>TechCrunch</span></span>
+<span class='card-n ' title='1 outlets covering this: TechCrunch'>1</span>
+</div>
+<div class='card-media'><img src='https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800' alt='No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>D</span><h2 class='sec-title'>Defense</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5'>Takeaways from Nvidia CEO Jensen Huang&#x27;s grilling by US senators - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 12</span></span>
+<span class='card-n ' title='3 outlets covering this: PBS NewsHour, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Takeaways from Nvidia CEO Jensen Huang&#x27;s grilling by US senators - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5'>Wall Street ends mixed after US senators grill Nvidia CEO - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 5</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/a/a7/Wall_Street_%2855314253740%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Wall Street ends mixed after US senators grill Nvidia CEO - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5'>EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html'>Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108564529-1796392536354-108564529-17963912532026-12-04t132831z_588947940_rc211pag09e1_rtrmadp_0_usa-trump.jpg?v=1796392548&amp;w=1920&amp;h=1080' alt='Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>By outlet</h2></div><div class='sec-rule'></div><p class='sec-gist'>What each newsroom is running that did not make a block above.</p>
+<div class='cols'>
+<div class='col'><h3>Reuters</h3>
+<ul>
+<li><a href='https://news.google.com/rss/articles/CBMingFBVV95cUxNM1hHREx4Sjg5OVU4RXZiWm83SWFHSGFnSFZIUUIyUlFPM2F6ejVwbEhBSFNRNHh1MlQ3MkU3OUp4Szk5d2I5dWFrc2Jod2xaX0ZpaTBQWmlyYWZaWHdwem11VnZnc2hkVVRLcWtLX2VfT25RLTlXbnlta09GN2lnWXpmS2JwZVM5UG8xVWFRcTRHTldVTjNvSkNYR0ozUQ?oc=5'>Canada&#x27;s Ivey PMI falls to four-month low in November - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMisAFBVV95cUxOZm44UEtkN3l4XzFacm1rUkdObm9zVWNWWnMtNkRZdldreUZ4ZUw3WFN6MUlva3EzQjEzUWc1aEVzN0VsZlhnTnhWVDVTNnowdnM0eE11aE5KcndSSUJiVTYyX09CeG1vRkp5bmQtbG9GWFRsOWwtdm54N2pzbENCY1dWSGVkNlF4cDZUSFg1TWdPLWJvNW1wWnk0bU9xTG1Pbm44Wkx0Q183N1VZZ0ctUw?oc=5'>India&#x27;s JSW launches own-brand car leveraging Chinese technology - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5'>EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5'>Nvidia likely to delay its quarterly financial report, Semafor reports - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMisAFBVV95cUxObk1uM2NEZm9JYzR2cVVPVEt0YkxOLXdqc2ZmdzRoZ1RHOHRabHhDSTJQS29UdllkeWdhcGllLVNhbkRQd0lYNHFmLWd1Q01zakZNekZmcDgxaU81bURhSDJacFBDYUlDcFUtRzNyaU01Snp4NXItVU9yQlNzdTliOTVJdHU3MUJ6QjZsSEw3ZWstQjl6a1JjY0wzU3M1NTdYY0FuTVpnMEhLUnE4U2xESw?oc=5'>Britain urges firms to take action on AI encryption threat - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlVsLTVmbXJjU2NKYUtWc21MZndoYkxiLWM5MTB6ajIwQzZvWDZrc042bHQ5ZUNMak5hX1VDZFdIR3YzT1pEMlk4S2hKZmp2bko5ekVFUlB6bGNLdDY5WnZoZlFhMF9IVVhoUUJCYlBpM04yNzkwa0tmT3Rhc3RfbDFnaDN1YkpZLUdDUmswRlR2WGdoakRlcDBXamdGd1FFMmhFTVUyNA?oc=5'>Under fire in Washington, Nvidia&#x27;s Huang finds sympathy in China - Reuters</a></li>
+</ul></div>
+<div class='col'><h3>BBC</h3>
+<ul>
+<li><a href='https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&amp;at_campaign=rss'>Trump defends Jensen Huang day after Nvidia CEO&#x27;s grilling in Congress</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&amp;at_campaign=rss'>Ex-Trump adviser John Bolton jailed for mishandling classified material</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss'>Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&amp;at_campaign=rss'>Russia&#x27;s claims of Burnham-Macron call &#x27;a new low&#x27;, say UK and France</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&amp;at_campaign=rss'>Nvidia shares tumble and US markets slide on ongoing AI concerns</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&amp;at_campaign=rss'>Botswana Star diamond set for world tour before it is cut up and auctioned</a></li>
+</ul></div>
+<div class='col'><h3>CBC</h3>
+<ul>
+<li><a href='https://www.cbc.ca/news/canada/calgary/bakx-cpkc-hydrogen-ballard-bilton-csx-alberta-9.7446999?cmp=rss'>CPKC doubles down on hydrogen locomotives with manufacturing growth in Alberta</a></li>
+<li><a href='https://www.cbc.ca/news/canada/hamilton/matthew-mayich-notice-of-claim-9.7448162?cmp=rss'>Family of NHL prospect Matthew Mayich files claim notice seeking $44.5M US in Arizona school workout collapse</a></li>
+<li><a href='https://www.cbc.ca/news/business/bombardier-union-reject-deal-9.7448318?cmp=rss'>Bombardier workers reject tentative deal as union says it will use &#x27;pressure tactics&#x27;</a></li>
+<li><a href='https://www.cbc.ca/news/politics/army-reserves-defence-budget-cuts-9.7447317?cmp=rss'>Hundreds of reservists could lose jobs as Canada ramps up defence spending: sources</a></li>
+<li><a href='https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240?cmp=rss'>Cuban government denounces flyover of plane dropping pamphlets calling for freedom</a></li>
+<li><a href='https://www.cbc.ca/news/politics/cbsa-border-agency-workplace-complaints-report-9.7446898?cmp=rss'>CBSA needs to change how it treats harassment, discrimination: workplace review</a></li>
+</ul></div>
+<div class='col'><h3>TechCrunch</h3>
+<ul>
+<li><a href='https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth'>Trump is flip-flopping on Jensen Huang, or is he?</a></li>
+<li><a href='https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/'>The European Space Agency is seeking its own human spaceflight program</a></li>
+<li><a href='https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale'>Apple’s latest entry-level AirPods are on sale for just $99 today</a></li>
+<li><a href='https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/'>Robot dogs and drones win DARPA&#x27;s disaster triage challenge</a></li>
+<li><a href='https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/'>Research roundup: 6 cool science stories we almost missed</a></li>
+<li><a href='https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets'>Sonos adds iPhone home screen widgets to its iOS app</a></li>
+</ul></div>
+<div class='col'><h3>Venture</h3>
+<ul>
+<li><a href='https://betakit.com/mysa-secures-21-million-after-surpassing-one-million-smart-thermostats-sold/'>Mysa secures $21 million after surpassing one million smart thermostats sold</a></li>
+<li><a href='https://sifted.eu/articles/dawn-capital-scraps-next-fund-departures/'>Exclusive: VC firm Dawn Capital scraps plans for next fund</a></li>
+<li><a href='https://betakit.com/open-letter-calls-for-canada-to-allow-startups-to-crowdfund-up-to-5-million/'>Open letter calls for Canada to allow startups to crowdfund up to $5 million</a></li>
+<li><a href='https://sifted.eu/articles/ai-neolabs-benevolent-capital-podcast/'>Can the market sustain the neolabs? Benevolent Capital’s Chris Corbishley on Europe’s billion-dollar AI seed rounds</a></li>
+<li><a href='https://betakit.com/need-for-quantum-safe-encryption-isnt-new-tech-leaders-say-but-ai-adds-new-urgency/'>Need for quantum-safe encryption isn’t new, tech leaders say, but AI adds new urgency</a></li>
+<li><a href='https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/'>AI rollup Aries Global eyes US acquisitions after $500m raise</a></li>
+</ul></div>
+<div class='col'><h3>Defense</h3>
+<ul>
+<li><a href='https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing/'>Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing</a></li>
+<li><a href='https://www.defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months/'>Austria to extend compulsory military service to 9 months</a></li>
+<li><a href='https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/'>Nvidia CEO says he never reported affair that raised Chinese spying concerns</a></li>
+<li><a href='https://breakingdefense.com/2026/12/diu-space-force-launch-project-hydra-to-link-siloed-space-ground-systems/'>DIU, Space Force launch ‘Project Hydra’ to link ‘siloed’ space ground systems</a></li>
+<li><a href='https://www.defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show/'>China to display wide array of weapons at air show</a></li>
+<li><a href='https://breakingdefense.com/2026/12/lockheed-eyes-european-partners-for-low-cost-ground-launched-jassm-cruise-missile-exec/'>Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec</a></li>
+</ul></div>
+</div></section>
+<footer>The number on each card is how many independent outlets are covering that story. Nothing is ranked by clicks, because no one publishes those.</footer></div></body></html>
