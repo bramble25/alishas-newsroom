@@ -1,961 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkd4VkhRcVY0dE13MF9ubTc3bEJvYWJZaWp5aFo4ZUtfWGxQYzl1T1VvZlZWZURDTWN3LV9Dc0lNQ010UHdrS25zZXp6X3A0dElLQUs3Y0hEejFHLUVVeVdSR1ZKWXVXbXlFeWtGQ09BaklHbnhQQXhBdzdUWEVTUER3NTRNUGFCaXdXNWZtM2tuOFdqY293WlNwNk5BeXk1TkZBZA?oc=5",
-  "title": "Prince Harry's wife Meghan makes first public appearance since father charged - Reuters",
-  "tokens": [
-   "appearance",
-   "charged",
-   "father",
-   "first",
-   "harry's",
-   "makes",
-   "meghan",
-   "prince",
-   "public",
-   "reuters",
-   "since",
-   "wife"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQXd4VVJNMEEySzFKd1VoUXRnTWhfZ0RIaTVWd0NqTVdWTHQ0eGJaSDhZMG1VM29hWEFROVJ5YXh3cDVZVWwxRHYxRVNpZDk0UmNseXdkX3ktZjI3cFp0NkFTZ0RGR3gwYXlDSThVeklpZ21IRU5sYnhkWkgtck1RTnA0S0VicDMtdkVzeUdMeXZVZkpWNFNQdDFSZ0RfNDhwZDVrMkZ4Ymk?oc=5",
-  "title": "Pope Leo draws 650,000 in another strong Argentine turnout - Reuters",
-  "tokens": [
-   "000",
-   "650",
-   "another",
-   "argentine",
-   "draws",
-   "leo",
-   "pope",
-   "reuters",
-   "strong",
-   "turnout"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWZQSk5PbzdVdVhLaVFuakFlTy16TkhEdzcyaDJ6dmQyeDh1UFpBWFk3VjNrT24yZDgtNVU3cUZZODZyTFNxS3JScWdYWmxzcGFLOHNvVEJWSlBVckZHelJDcENpb0t1QkVyRkNON2hXX2hjcWRHN3piNFJxVWRDSEN3VHRWNVJZdHVRUHlhbFVUQ242emtCUXl5cmV4RVlnSWNjeEU1UklHZ3pBWGNCNUo5clRaWkVjRjNJUnVMbmlhUQ?oc=5",
-  "title": "Nvidia heads for $470 billion two-day wipeout as CEO affair fallout deepens - Reuters",
-  "tokens": [
-   "470",
-   "affair",
-   "billion",
-   "ceo",
-   "day",
-   "deepens",
-   "fallout",
-   "heads",
-   "nvidia",
-   "reuters",
-   "two",
-   "wipeout"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzd5Z2JCbEZwZWtzVERIdVpCMHZSa1lZdW5OdXVwbHozbW1rM3ByUTRyZFNyTThTOXFLUnViZWtDbHllZWFUYVZXeXhUd1E2YWdSeTZVakNuV3ozbHJqdkJkN2RNeVhvRW5XRXRSWUhmdUx0RVFsLUNXdmFoMUtzOENaMS1UbzYtY1A3SXJmNFUtWHZQOVdDVC1DWENfbUVEaUF4ZGhBTVR1NEplSTBTRnU5bDBibDlnaWhjTERn?oc=5",
-  "title": "Most Americans want new Democratic Congress to end Trump's Iran war, Reuters/Ipsos poll finds - Reuters",
-  "tokens": [
-   "americans",
-   "congress",
-   "democratic",
-   "end",
-   "finds",
-   "ipsos",
-   "iran",
-   "poll",
-   "reuters",
-   "trump's",
-   "want",
-   "war"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2NMbXZsZWM1TUpORFVzUVhKMFIyS3VPSk5SRHZkQ1VCcjhJU3JReEI3N3NSbW9vRGc0R3Z4WTZWWllUbEU0ODRJWkxxOXVLNy1uQTBCbWNtWlNYY0ZRUWstcWU4dlhUaVgtU2pqMW9wWkltVDBYUGxNblFDZU1aSmd5eXgzYzZfcy1TWDRNOEc1WlJIZ2IwVDJR?oc=5",
-  "title": "What are the impeachment articles facing Pete Hegseth? - Reuters",
-  "tokens": [
-   "articles",
-   "facing",
-   "hegseth",
-   "impeachment",
-   "pete",
-   "reuters"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM2VZUVMydl92bkxzMDB3ZmhlekdHT1Z2MEo2THhyMWl4VkFsZXJBaVFnTTB0dF9JaXdtNndhallDd2RFbkZqM3p4UzBjNnFLd1RJT21sUWszZVNpTzNXX1BrYS1uOVhLSTZrT0J6enltQ0FwSEE1TDNZUHlhYklaOTNISVJTcHRjckh2YTJFbkFhMHJaSEtlYWxfeHBtc1oyU3lNTWRLNkZGWXQw?oc=5",
-  "title": "Sinner positive on Australian Open prospects, but won't rush return - Reuters",
-  "tokens": [
-   "australian",
-   "open",
-   "positive",
-   "prospects",
-   "return",
-   "reuters",
-   "rush",
-   "sinner",
-   "won't"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/canada-iran-nuclear-commitments-9.7416081?cmp=rss",
-  "title": "Canada reimposes sanctions on Iran for violating nuclear non-proliferation commitments",
-  "tokens": [
-   "canada",
-   "commitments",
-   "iran",
-   "non",
-   "nuclear",
-   "proliferation",
-   "reimposes",
-   "sanctions",
-   "violating"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theguardian.com/us-news/2026/nov/10/msc-seascape-homicide-cruise-ship",
-  "title": "Texas man charged with murder of woman aboard MSC cruise ship",
-  "tokens": [
-   "aboard",
-   "charged",
-   "cruise",
-   "man",
-   "msc",
-   "murder",
-   "ship",
-   "texas",
-   "woman"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/stellantis-poilievre-joly-job-fire-9.7416427?cmp=rss",
-  "title": "Poilievre demands Carney fire his industry minister over Brampton, Ont., auto plant closure",
-  "tokens": [
-   "auto",
-   "brampton",
-   "carney",
-   "closure",
-   "demands",
-   "fire",
-   "industry",
-   "minister",
-   "ont",
-   "plant",
-   "poilievre"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/world/talks-between-russia-and-ukraine-begin-in-abu-dhabi-9.7416014?cmp=rss",
-  "title": "Russia, Ukraine engage in 4-hour session on first day of U.S.-mediated talks in Abu Dhabi",
-  "tokens": [
-   "abu",
-   "day",
-   "dhabi",
-   "engage",
-   "first",
-   "hour",
-   "mediated",
-   "russia",
-   "session",
-   "talks",
-   "ukraine"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdFhkbjhRMXZSeWtPVkREc0pEYm9vZFkxblZRWnJxRTktd2l6LVFmQlpXTTFha0JoeGo2R1dPQmRJeUV2RmVaOGpSbkdiVjVKbnFEQ3FPS3d4MVdrMF9TbU9BSm43eExZdWc5UWh4bmNCWlJHbHNILTlUUGJWeWpySVg1N28yRFdFQk80UjNac2pyT2pKRVRoVk1R?oc=5",
-  "title": "Honda raises full-year profit outlook, books $3 billion in EV-linked costs in Q2 - Reuters",
-  "tokens": [
-   "billion",
-   "books",
-   "costs",
-   "full",
-   "honda",
-   "linked",
-   "outlook",
-   "profit",
-   "raises",
-   "reuters",
-   "year"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theguardian.com/politics/live/2026/nov/10/badenoch-conservative-welfare-cuts-disability-benefits-burnham-politics-latest-news-updates",
-  "title": "Planned Tory welfare cuts \u2018a charter for human misery,\u2019 says Labour \u2013 as it happened",
-  "tokens": [
-   "charter",
-   "cuts",
-   "happened",
-   "human",
-   "labour",
-   "misery",
-   "planned",
-   "tory",
-   "welfare"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakRyVVFaNHJEdFVOdTVHYUtNSWN3MEw4SkZXNFFXZFRtM21LLTZmWGtHRU9RcU9QM0dSUENscUhOZWV0WkFBZ1hQQV9vcHBFMzZxRlNrTjZvZFZwZzFZeDR2eGo2U2Q5b3VEcExyek9GY0JxQ0o4SkZYZmRTR21GaDhLTmE2b3J3MzJrRGZORXd0akdkVm41V0gzRGJYVTlvZ1hnZ0VUZ3RSa1RqckxUYUMyQ291NjVVQkdZa3NB?oc=5",
-  "title": "AI training startup Mercor valued at $20 billion in latest funding round - Reuters",
-  "tokens": [
-   "billion",
-   "funding",
-   "latest",
-   "mercor",
-   "reuters",
-   "round",
-   "startup",
-   "training",
-   "valued"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR1FUM21STWZfakdFdy1yUEE3dHhGTUtoazJLcHAtZ3hlVXRvbEV5LVA0YXAwRlVGQ05qQ0Z1azV5Wk5wTWFVVXdKZ0FjSy04bkxlcDc5N2xsMFp2eUs5RzF6endfbXA0Ymt3WGo2UllEYzB1aWZmT0I2Smd1MVFBaHBtZzFWZC1pci1icms2cFJFZWxOTVg0aWpyaDU?oc=5",
-  "title": "Israeli AI security startup Bay raises $50 million - Reuters",
-  "tokens": [
-   "bay",
-   "israeli",
-   "million",
-   "raises",
-   "reuters",
-   "security",
-   "startup"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-  "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-  "tokens": [
-   "anthropic",
-   "claude",
-   "discussions",
-   "launches",
-   "meetings",
-   "plans",
-   "tasks",
-   "turn",
-   "workplace"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUtnS210c1pKNVpEZXJ1V1JpdUdyZ0h5OGh2SzVCXzJaVGRwaDZnb0NQZUxFS0ZFWmxwbU53ZlJtdlBkOWplZHdaNkloU0xwV3hvdlpjNnh0R1FISXdMOExfc09JckJqTWxjSWlZSjZpN0RWR1kyRUF6YUlXN0dqSm5XQU5TUmFmbWpFbGlzT3FZRllaMGU4cld0cDlsaFVYY0IzV2ZNYmwxYW0yd1FDaw?oc=5",
-  "title": "EXCLUSIVE: Anthropic eyes $1.4 trillion IPO valuation in test of Wall Street's AI fervor - Reuters",
-  "tokens": [
-   "anthropic",
-   "exclusive",
-   "eyes",
-   "fervor",
-   "ipo",
-   "reuters",
-   "street's",
-   "test",
-   "trillion",
-   "valuation",
-   "wall"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVBfNG04eWF0OFp6WHJFRFh3YjdHTHlhdU9xTkZiU3h1Qk9OdXpmM0FaZS1vcXJkdFdHRmE2a0ROLWRWYzNWUXhtcGpmVjREYjBJUC1nYzVSZkxPaHA5dVNNSlhpZzVlX2FOVElnZWNPZ0VuVS1sWEQ5cVNQYXYtT3MtUGppSTIzQ25YX0Q1UnFDbzZxc1RITGRRT1ZNeUFKQTZxWlJxc0E5Z0JjdVVEaXIxbmlqdGRZYzVsLWtRWTBuUlJsb3BTZVAwN1RYWlk?oc=5",
-  "title": "EXCLUSIVE: Microsoft presses Trump to scuttle expected ban on Chinese data center technology - Reuters",
-  "tokens": [
-   "ban",
-   "center",
-   "chinese",
-   "data",
-   "exclusive",
-   "expected",
-   "microsoft",
-   "presses",
-   "reuters",
-   "scuttle",
-   "technology",
-   "trump"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theguardian.com/technology/2026/nov/10/anthropic-valuation-stock-market-flotation-ipo-wall-street-ai",
-  "title": "Anthropic targets valuation of up to $1.4tn in stock market flotation",
-  "tokens": [
-   "4tn",
-   "anthropic",
-   "flotation",
-   "market",
-   "stock",
-   "targets",
-   "valuation"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/business/anthropic-ipo-9.7416077?cmp=rss",
-  "title": "Anthropic eyes $1 trillion US valuation in hotly anticipated IPO that's a key test for AI market",
-  "tokens": [
-   "anthropic",
-   "anticipated",
-   "eyes",
-   "hotly",
-   "ipo",
-   "key",
-   "market",
-   "test",
-   "that's",
-   "trillion",
-   "valuation"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CeC1RN1hvWlBLQ0hHeVpIRS1lOU14N1J6a1pDc1FPRG84VnZ0Zi1fZEo0VUZoVWJyemFNaFQzcmd4djB5TlJNS3JITXBlMWxfYnZ4dDJUS1FhZS1jVjhQMEpReXFuMlZOU3lURE5pcWtoTHlLbk8xWEEtMWNMZ0U?oc=5",
-  "title": "Morning Bid: Anthropic IPO - Please try again - Reuters",
-  "tokens": [
-   "anthropic",
-   "bid",
-   "ipo",
-   "morning",
-   "please",
-   "reuters",
-   "try"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/military-canada-defence-budget-cuts-9.7415731?cmp=rss",
-  "title": "Military budget squeeze limits paid Remembrance Day participation in Ontario",
-  "tokens": [
-   "budget",
-   "day",
-   "limits",
-   "military",
-   "ontario",
-   "paid",
-   "participation",
-   "remembrance",
-   "squeeze"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.axios.com/2026/11/10/hegseth-impeachment-iran-jd-vance",
-  "title": "Vance says Hegseth impeachment vote \"isn't about Iran\"",
-  "tokens": [
-   "hegseth",
-   "impeachment",
-   "iran",
-   "isn't",
-   "vance",
-   "vote"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.axios.com/2026/11/09/thune-senate-republican-leadership-elections",
-  "title": "Pressure builds on Thune ahead of GOP leadership elections",
-  "tokens": [
-   "ahead",
-   "builds",
-   "elections",
-   "gop",
-   "leadership",
-   "pressure",
-   "thune"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.defensenews.com/pentagon/2026/11/10/pentagon-cant-track-millions-of-f-35-spare-parts-watchdog-finds/",
-  "title": "Pentagon can\u2019t track millions of F-35 spare parts, watchdog finds",
-  "tokens": [
-   "finds",
-   "millions",
-   "parts",
-   "pentagon",
-   "spare",
-   "track",
-   "watchdog"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU1g4bkg3aWltVnpoMlRzcGs2YzJVY1lYVzd0VGwxRklfR1RCZDRwdUhwVVYxdmV6a05LYXJyNGdpMmVFeHZmX1FKeXJ3VEdJaUlMTnEyZ2lzY2I2MGoxMWgxci1DSGJZZ0pLeDYxQUx5Qi1pTWxyeUZ5T3dvdU5odnAtb2E0bmhxR3BickZ0QnFLTFJvZEFMZmdtRFA4ZGJWMF9aNDczWmx5NG5XWDI3NTk5Rlppa01zYmNPRC0zS3dFWmdWVkRVSw?oc=5",
-  "title": "Polish gunman visited websites about Norwegian mass killer Breivik, minister says - Reuters",
-  "tokens": [
-   "breivik",
-   "gunman",
-   "killer",
-   "mass",
-   "minister",
-   "norwegian",
-   "polish",
-   "reuters",
-   "visited",
-   "websites"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWNwN3AyR0VFQTBqeUREa3A0M25yWkktTGFNX082dE5xSzl1NXk5ajRhajRXb0tOdUVYT1FXQm11WHduOGR1Z09YQlByZklSNE96UTlySkhYM0F4TmZNWHluNFpuTDM2dHNfZG9za1U5bHM0Qjh6Z2hwTWd6TmV2OFE2dll3RlZ0YlM2azc1UmdxN0RnVzAzQkpjaFN0UFhWNFNVZzEwRDlWLWFjbkM5UXNLNmI?oc=5",
-  "title": "China seeks high-tech upper hand in industry carrying 80% of global trade - Reuters",
-  "tokens": [
-   "carrying",
-   "china",
-   "global",
-   "hand",
-   "high",
-   "industry",
-   "reuters",
-   "seeks",
-   "tech",
-   "trade",
-   "upper"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWVYzWDBta01TMjlxWmxCY2hUMFlwY2VrQmw3SjhQYzFTNm5NcEd5R19nNHZSTUU2OU00ZU9vV0JGak5ONEZuMXZDQ0NpRjRJMkI4Q2ZHcVpOZ3dRZUdOakt2dmJSSVRRN2VXR0dLWW9fakt4NkZCODZFcHZqM1FLc0ZrVU9tRGRvVktFMTZzeU5KTG1ka3IyUVdsTDZVSVdLczhxdnk5NnBKSjFOZmxsSFkzcUZmRUx1ZzJienNQTVI?oc=5",
-  "title": "British police say assessing further reports about Russell Brand - Reuters",
-  "tokens": [
-   "assessing",
-   "brand",
-   "british",
-   "further",
-   "police",
-   "reuters",
-   "russell"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLW8wVzFqUF92NDVlYl8tVUZMYWFDYkUwaWFESmYwaTlIVkFqNUNFcTdLdnZKZFUzVkJEdGREMC01Qjl6TDJmN1BqN3FXbWN0NWxOd2loaDVOWjBEVHpUNVpQaFJ6al9vZ2FiNHNONUtsQ2w0QU1lc28yNjY3c1FTcDdRbVZVUjJiU3Y2cXZoZG94eFlQZXNDdWtCRmxXZw?oc=5",
-  "title": "Trump Media swings to quarterly profit; Truth API boosts revenue - Reuters",
-  "tokens": [
-   "api",
-   "boosts",
-   "media",
-   "profit",
-   "quarterly",
-   "reuters",
-   "revenue",
-   "swings",
-   "trump",
-   "truth"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3RjbDlfcXFBbHp0SVRSeHIzZHFTTnY5bjBuWGszTTMzUmxLUXNzRTFid29sbXV1emJSZWMwTEo4V2dWYjJ3TGlESmRlRzdFcDdQU3RxWi1QVEZrRlNBU0N3NG50WUNBWVdXbnZFS0RuVDNyRVdGWm1aRjFjWGRlRFRoTFhlbFMwQ1NjbTZMd2x0cnlHR0F4d2JNV3dKcHFOOE5TRFVsSlc5ekxoQ0E?oc=5",
-  "title": "Fed's Waller plans to support at least a quarter-point rate hike in December - Reuters",
-  "tokens": [
-   "december",
-   "fed's",
-   "hike",
-   "least",
-   "plans",
-   "point",
-   "quarter",
-   "rate",
-   "reuters",
-   "support",
-   "waller"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXU4SmFUNm5wajhKdnZobGVhU3NOOGxWMGdwYkFFTGJseXg1VlJRZ2Z3RDllbjhjallVd3pQUUtic1AwZ1FpUnByYm4tN0JKSE4zMUczeGlKSVBiYkl2WDh3RkF1OVBDLXUtWXhpSzhJcm16STUyT0liZXZjbWZOaHkza3RfTDltT1NzTm5wYy1WREpqdlBYRGUwRnA?oc=5",
-  "title": "Nvidia's clubby board faces a sticky 'honey pot' test - Reuters",
-  "tokens": [
-   "'honey",
-   "board",
-   "clubby",
-   "faces",
-   "nvidia's",
-   "pot'",
-   "reuters",
-   "sticky",
-   "test"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o?at_medium=RSS&at_campaign=rss",
-  "title": "First day of Ukraine peace talks constructive, Zelensky says",
-  "tokens": [
-   "constructive",
-   "day",
-   "first",
-   "peace",
-   "talks",
-   "ukraine",
-   "zelensky"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/ck1wvwyrd4ywo?at_medium=RSS&at_campaign=rss",
-  "title": "Arrests made in Mohamed Al Fayed probe in France, police say",
-  "tokens": [
-   "arrests",
-   "fayed",
-   "france",
-   "made",
-   "mohamed",
-   "police",
-   "probe"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/crd939lpzjp9o?at_medium=RSS&at_campaign=rss",
-  "title": "Israel's new parliament sworn in as leaders compete to form government",
-  "tokens": [
-   "compete",
-   "form",
-   "government",
-   "israel's",
-   "leaders",
-   "parliament",
-   "sworn"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/ckx2q2velpjjo?at_medium=RSS&at_campaign=rss",
-  "title": "Twelve dead after motorway pile-ups in Bulgaria fog",
-  "tokens": [
-   "bulgaria",
-   "dead",
-   "fog",
-   "motorway",
-   "pile",
-   "twelve",
-   "ups"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cwm262pzezy0o?at_medium=RSS&at_campaign=rss",
-  "title": "Police officer dies and another injured after backpack explosion in northern Spain",
-  "tokens": [
-   "another",
-   "backpack",
-   "dies",
-   "explosion",
-   "injured",
-   "northern",
-   "officer",
-   "police",
-   "spain"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cjdx3x7wg941o?at_medium=RSS&at_campaign=rss",
-  "title": "French wartime resistance heroine Solange Alexandre dies aged 104",
-  "tokens": [
-   "104",
-   "aged",
-   "alexandre",
-   "dies",
-   "french",
-   "heroine",
-   "resistance",
-   "solange",
-   "wartime"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/manitoba/connor-hellebuyck-return-to-winnipeg-9.7416133?cmp=rss",
-  "title": "Connor Hellebuyck speaks to media in 1st return to Winnipeg since forcing trade from Jets",
-  "tokens": [
-   "1st",
-   "connor",
-   "forcing",
-   "hellebuyck",
-   "jets",
-   "media",
-   "return",
-   "since",
-   "speaks",
-   "trade",
-   "winnipeg"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/business/nvidia-jensen-huang-lawsuit-spying-9.7416186?cmp=rss",
-  "title": "Nvidia and CEO Jensen Huang face lawsuit over handling of ties to alleged Chinese spy",
-  "tokens": [
-   "alleged",
-   "ceo",
-   "chinese",
-   "face",
-   "handling",
-   "huang",
-   "jensen",
-   "lawsuit",
-   "nvidia",
-   "spy",
-   "ties"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/tiananmen-square-candle-beijing-embassy-9.7415257?cmp=rss",
-  "title": "Chinese authorities blocked Canada's Tiananmen Square tribute with trees, cherry picker: documents",
-  "tokens": [
-   "authorities",
-   "blocked",
-   "canada's",
-   "cherry",
-   "chinese",
-   "documents",
-   "picker",
-   "square",
-   "tiananmen",
-   "trees",
-   "tribute"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/manitoba/headstones-war-veterans-last-post-fund-9.7410497?cmp=rss",
-  "title": "Manitoba volunteers search for unmarked veterans' graves to make sure all get proper headstones",
-  "tokens": [
-   "all",
-   "get",
-   "graves",
-   "headstones",
-   "make",
-   "manitoba",
-   "proper",
-   "search",
-   "sure",
-   "unmarked",
-   "veterans'",
-   "volunteers"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/calgary/oilsands-oilpatch-danielle-smith-royalty-incentive-9.7415489?cmp=rss",
-  "title": "Why Danielle Smith wants to give a subsidy to the oilpatch despite near-record profits",
-  "tokens": [
-   "danielle",
-   "despite",
-   "give",
-   "near",
-   "oilpatch",
-   "profits",
-   "record",
-   "smith",
-   "subsidy",
-   "wants"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/calgary/oilsands-oilpatch-danielle-smith-royalty-incentive-9.7415489?cmp=rss",
-  "title": "Amid sky-high oilpatch profits, Alberta's premier wants to offer oil companies a new subsidy. Here's why",
-  "tokens": [
-   "alberta's",
-   "companies",
-   "here's",
-   "high",
-   "offer",
-   "oil",
-   "oilpatch",
-   "premier",
-   "profits",
-   "sky",
-   "subsidy",
-   "wants"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai",
-  "title": "The indie game community is in disarray over AI and Big Walk",
-  "tokens": [
-   "big",
-   "community",
-   "disarray",
-   "game",
-   "indie",
-   "walk"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://arstechnica.com/science/2026/11/carbon-emissions-are-down-this-year-but-that-probably-wont-last/",
-  "title": "High oil prices have led to a dip in global carbon emissions",
-  "tokens": [
-   "carbon",
-   "dip",
-   "emissions",
-   "global",
-   "high",
-   "led",
-   "oil",
-   "prices"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theverge.com/tech/1030979/google-fi-automatic-network-switching-pixel",
-  "title": "Google Fi is bringing back multiple cell network support for better coverage",
-  "tokens": [
-   "back",
-   "better",
-   "bringing",
-   "cell",
-   "coverage",
-   "google",
-   "multiple",
-   "network",
-   "support"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-  "title": "Nvidia CEO Jensen Huang\u2019s affair with alleged Chinese spy: a timeline",
-  "tokens": [
-   "affair",
-   "alleged",
-   "ceo",
-   "chinese",
-   "huang",
-   "jensen",
-   "nvidia",
-   "spy",
-   "timeline"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://arstechnica.com/space/2026/11/one-space-station-company-sues-another-for-copying-its-work/",
-  "title": "One space station company sues another for copying its work",
-  "tokens": [
-   "another",
-   "company",
-   "copying",
-   "one",
-   "space",
-   "station",
-   "sues",
-   "work"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now",
-  "title": "Anthropic has its own AI-powered office suite now",
-  "tokens": [
-   "anthropic",
-   "office",
-   "powered",
-   "suite"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://sifted.eu/articles/mistral-copyright-law-proposal/",
-  "title": "Mistral pushes back on new AI copyright proposals, sparking outcry from creatives",
-  "tokens": [
-   "back",
-   "copyright",
-   "creatives",
-   "mistral",
-   "outcry",
-   "proposals",
-   "pushes",
-   "sparking"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://betakit.com/float-appoints-former-bdc-capital-partner-jack-fraser-as-fintechs-first-cfo/",
-  "title": "Float appoints former BDC Capital partner Jack Fraser as FinTech\u2019s first CFO",
-  "tokens": [
-   "appoints",
-   "bdc",
-   "capital",
-   "cfo",
-   "fintech",
-   "first",
-   "float",
-   "former",
-   "fraser",
-   "jack",
-   "partner"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.crunchbase.com/venture/october-2026-unicorn-board-gains-34-tops-1900-ai-defense/",
-  "title": "The Crunchbase Unicorn Board Tops 1,900 Companies In October, With 34 Companies Joining \u2014 Half Under 4 Years Old",
-  "tokens": [
-   "900",
-   "board",
-   "companies",
-   "crunchbase",
-   "half",
-   "joining",
-   "october",
-   "old",
-   "tops",
-   "unicorn",
-   "years"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://betakit.com/ai-tax-research-platform-blue-j-raises-176-million-usd-series-e/",
-  "title": "AI tax research platform Blue J raises $176-million USD Series E",
-  "tokens": [
-   "176",
-   "blue",
-   "million",
-   "platform",
-   "raises",
-   "research",
-   "series",
-   "tax",
-   "usd"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://sifted.eu/articles/jensen-huang-pulls-out-of-elevenlabs-summit-amid-controversy/",
-  "title": "Jensen Huang pulls out of ElevenLabs Summit amid controversy",
-  "tokens": [
-   "controversy",
-   "elevenlabs",
-   "huang",
-   "jensen",
-   "pulls",
-   "summit"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://news.crunchbase.com/ai/startup-founder-diy-patents-legal-liabiity-drapkin-mutter-landfall/",
-  "title": "Startup Founders Are Using AI To File Patents. Here\u2019s Where DIY Becomes A Liability.",
-  "tokens": [
-   "becomes",
-   "diy",
-   "file",
-   "founders",
-   "liability",
-   "patents",
-   "startup",
-   "using"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.defensenews.com/video/2026/11/10/hegseth-says-impeachment-filing-against-him-is-sabotage-and-political-farce/",
-  "title": "Hegseth says impeachment filing against him is \u2018sabotage\u2019 and political \u2018farce\u2019",
-  "tokens": [
-   "against",
-   "farce",
-   "filing",
-   "hegseth",
-   "him",
-   "impeachment",
-   "political",
-   "sabotage"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/why-britain-needs-a-maritime-first-defense-strategy/",
-  "title": "Why Britain needs a maritime-first defense strategy",
-  "tokens": [
-   "britain",
-   "defense",
-   "first",
-   "maritime",
-   "needs",
-   "strategy"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.defenseone.com/threats/2026/11/hegseth-returns-pentagon-briefing-room-defend-himself-against-impeachment-charges/417148/",
-  "title": "Hegseth denounces impeachment charges in rare press briefing",
-  "tokens": [
-   "briefing",
-   "charges",
-   "denounces",
-   "hegseth",
-   "impeachment",
-   "press",
-   "rare"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/a-pentagon-impeachment-showdown-plus-defense-funding-in-limbo/",
-  "title": "A Pentagon impeachment showdown, plus defense funding in limbo",
-  "tokens": [
-   "defense",
-   "funding",
-   "impeachment",
-   "limbo",
-   "pentagon",
-   "plus",
-   "showdown"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.defenseone.com/business/2026/11/trump-nominates-palantir-security-chief-michael-losapio-lead-cisa/417144/",
-  "title": "Trump nominates Palantir security chief Michael LoSapio to lead CISA",
-  "tokens": [
-   "chief",
-   "cisa",
-   "lead",
-   "losapio",
-   "michael",
-   "nominates",
-   "palantir",
-   "security",
-   "trump"
-  ],
-  "date": "2026-11-10"
- },
- {
-  "link": "https://www.defensenews.com/global/mideast-africa/2026/11/10/report-russian-ships-are-pumping-tanks-mraps-and-rocket-launchers-into-africa/",
-  "title": "Report: Russian ships are pumping tanks, MRAPs and rocket launchers into Africa",
-  "tokens": [
-   "africa",
-   "launchers",
-   "mraps",
-   "pumping",
-   "rocket",
-   "russian",
-   "ships",
-   "tanks"
-  ],
-  "date": "2026-11-10"
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVZoWU1fQUd2Y1M2Qnl1T2JaMTkwaXBkaDIwWjVHejZoQmdDUnVzUVlSWDVsWW1pVDRVcXQ2ZTdrRTRiMDdMNWJDS3Atem91bUpDMnFLUkZ6NjhjaTliYWV1ODRLMnk0Slh3Wk5wNGtHTDhvaEZpTFIyUlVpQ2tNdTUyb2ZLbEZGOHlTZWRJNzVScUpIS3V5a1FacGwzby00RURBa2htZFFqZmw3Z2pRS2NDWQ?oc=5",
   "title": "S&P 500, Nasdaq rise over 1% as CoreWeave results calm AI spending jitters - Reuters",
   "tokens": [
@@ -25946,5 +24990,956 @@
    "war"
   ],
   "date": "2026-12-09"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
+  "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings - Reuters",
+  "tokens": [
+   "business",
+   "chinese",
+   "dealings",
+   "disavowed",
+   "exclusive",
+   "exec",
+   "indicted",
+   "megaspeed",
+   "records",
+   "reuters",
+   "show"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5",
+  "title": "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters",
+  "tokens": [
+   "air",
+   "chinese",
+   "code",
+   "delivery",
+   "discovery",
+   "exclusive",
+   "force",
+   "platform",
+   "restricts",
+   "reuters",
+   "software",
+   "sources"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/fbi-hack-scope-revealed-9.7456440?cmp=rss",
+  "title": "FBI hack compromised personal info of at least 100,000 people: lawmaker",
+  "tokens": [
+   "000",
+   "100",
+   "compromised",
+   "fbi",
+   "hack",
+   "info",
+   "lawmaker",
+   "least",
+   "people",
+   "personal"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
+  "title": "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
+  "tokens": [
+   "board",
+   "doesn't",
+   "fed's",
+   "reuters",
+   "take",
+   "trump",
+   "want",
+   "warsh"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUEQyQUVYcUowVk5BQTg2dDFtd1Bpd0tWa2FrNS1qV244ZG9rdUtwVThxSTFNUGRqRUpyT1VrLWhwRWdWMjZuYm1SSktfUEN4ZXpxZ2syNlNwd3NGZ3JRc0p6VUk4MUJRX2p3T0h5SnppVjdaQUtnVjhRMUZCcmFtZWFBS2VzczN1Z3pRUnB6TmdqUFpVaTRWSkhnNVJ4SzRZUXhBdW5BOFc0ZmxZTVZOS0lZeG5rYkNE?oc=5",
+  "title": "Mangione's state murder case may proceed despite federal plea, judge rules - Reuters",
+  "tokens": [
+   "case",
+   "despite",
+   "federal",
+   "judge",
+   "mangione's",
+   "murder",
+   "plea",
+   "proceed",
+   "reuters",
+   "rules",
+   "state"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+  "title": "Stocks slide on AI financing worries; bonds and dollar gain - Reuters",
+  "tokens": [
+   "bonds",
+   "dollar",
+   "financing",
+   "gain",
+   "reuters",
+   "slide",
+   "stocks",
+   "worries"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/toronto/brampton-stellantis-plant-deal-ottawa-ontario-9.7456942?cmp=rss",
+  "title": "Federal, Ontario governments working on deal to prevent sale of Stellantis assembly plant",
+  "tokens": [
+   "assembly",
+   "deal",
+   "federal",
+   "governments",
+   "ontario",
+   "plant",
+   "prevent",
+   "sale",
+   "stellantis",
+   "working"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/entertainment/don-mclean-dead-american-pie-9.7456512?cmp=rss",
+  "title": "Singer-songwriter Don McLean, best known for American Pie, dead at 81",
+  "tokens": [
+   "american",
+   "best",
+   "dead",
+   "don",
+   "known",
+   "mclean",
+   "pie",
+   "singer",
+   "songwriter"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683?cmp=rss",
+  "title": "Israeli Prime Minister Benjamin Netanyahu ousted from power by Gadi Eisenkot",
+  "tokens": [
+   "benjamin",
+   "eisenkot",
+   "gadi",
+   "israeli",
+   "minister",
+   "netanyahu",
+   "ousted",
+   "power",
+   "prime"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/canada-foreign-intelligence-service-9.7455312?cmp=rss",
+  "title": "Canada enters the foreign spy game with secret overseas service",
+  "tokens": [
+   "canada",
+   "enters",
+   "foreign",
+   "game",
+   "overseas",
+   "secret",
+   "service",
+   "spy"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
+  "title": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say - Reuters",
+  "tokens": [
+   "250",
+   "billion",
+   "deepseek",
+   "early",
+   "exclusive",
+   "february",
+   "filing",
+   "ipo",
+   "reuters",
+   "sources",
+   "valuation",
+   "weighs"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+  "title": "Canada launches first foreign spy agency \u2018to determine own destiny\u2019",
+  "tokens": [
+   "agency",
+   "canada",
+   "destiny",
+   "determine",
+   "first",
+   "foreign",
+   "launches",
+   "spy"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+  "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+  "tokens": [
+   "90m",
+   "iconiq",
+   "mustafa",
+   "nabs",
+   "nadella",
+   "runlayer",
+   "satya",
+   "suleyman"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+  "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+  "tokens": [
+   "75b",
+   "fintech",
+   "hits",
+   "last",
+   "mega",
+   "months",
+   "raise",
+   "rogo",
+   "valuation"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/",
+  "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
+  "tokens": [
+   "20m",
+   "centers",
+   "data",
+   "evs",
+   "power",
+   "raise",
+   "robotaxis",
+   "supercharging",
+   "tesla",
+   "veterans"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/jensen-huang-security-apology-9.7456335?cmp=rss",
+  "title": "Nvidia's Jensen Huang apologizes for security 'mistakes' in classified U.S. hearing",
+  "tokens": [
+   "'mistakes'",
+   "apologizes",
+   "classified",
+   "hearing",
+   "huang",
+   "jensen",
+   "nvidia's",
+   "security"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+  "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+  "tokens": [
+   "anthropic",
+   "backed",
+   "center",
+   "crunch",
+   "data",
+   "funding",
+   "halts",
+   "nscale",
+   "nvidia",
+   "reuters",
+   "work"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.pbs.org/newshour/politics/trumps-plan-to-fund-dc-projects-with-tiktok-settlement-leaves-national-parks-behind-advocates-say",
+  "title": "Trump's plan to fund DC projects with TikTok settlement leaves national parks behind, advocates say",
+  "tokens": [
+   "advocates",
+   "behind",
+   "fund",
+   "leaves",
+   "national",
+   "parks",
+   "plan",
+   "projects",
+   "settlement",
+   "tiktok",
+   "trump's"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.pbs.org/newshour/show/this-is-torture-mississippi-residents-describe-toll-of-living-near-xai-data-center",
+  "title": "'This is torture': Mississippi residents describe toll of living near xAI data center",
+  "tokens": [
+   "'this",
+   "center",
+   "data",
+   "describe",
+   "living",
+   "mississippi",
+   "near",
+   "residents",
+   "toll",
+   "torture'",
+   "xai"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+  "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
+  "tokens": [
+   "advance",
+   "authorization",
+   "bills",
+   "chip",
+   "control",
+   "defense",
+   "export",
+   "fails",
+   "house",
+   "measure",
+   "peril"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+  "title": "Cost of Palantir\u2019s NHS data contract triples to \u00a3570m",
+  "tokens": [
+   "570m",
+   "contract",
+   "cost",
+   "data",
+   "nhs",
+   "palantir",
+   "triples"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOWtvQThfelVKMFVnTnlMTzg5cVRrTm1xLUU4ek1SMjhNaHltTFBrZ1Z6NEtBZ1VoQXFrMVNiVGprdHE3bVIyMlVKYXkxcHA1dEZWSGlQU3E5NldqaUpWNzJhN3A3ZHhIeXM4dXBUcGVwTWk5N1hxQXB6T19VMmZOQzBWQV9JMHU5dV9NN3l3T09SY3kyWWkwaUJsMVVVZnlFQlFNZkI0bkl2aUE?oc=5",
+  "title": "Missile defence coalition to meet in Paris on Wednesday, Macron says - Reuters",
+  "tokens": [
+   "coalition",
+   "defence",
+   "macron",
+   "meet",
+   "missile",
+   "paris",
+   "reuters",
+   "wednesday"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
+  "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+  "tokens": [
+   "13bn",
+   "announces",
+   "battery",
+   "budget",
+   "chalmers",
+   "cuts",
+   "home",
+   "infrastructure",
+   "jim",
+   "myefo",
+   "ndis",
+   "part",
+   "programs",
+   "savings"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/hegseth-trump-canada-defence-senate-hearing-9.7456266?cmp=rss",
+  "title": "U.S. senators question Pentagon's posture against Canada",
+  "tokens": [
+   "against",
+   "canada",
+   "pentagon's",
+   "posture",
+   "question",
+   "senators"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa2pLdXBvNnFLYVNEbmFQZDZCbDg4eks0a09iaFZXejFoTmNUSEI5TmkwMFhEeFhmTEZWTncyYmRoWjBDN1JXeEpqRmltTHkxcjZ4bUczeFBQcHlKS0YyRE50WDJrZ3hrM1p6aHpPbTdDTWJUNDV3N1F3Z2FJRTU4emR2Y0pZUDJBTGRNTXpkY01XVVh3ZllidXZrUENYN0VFWVdfNUJWMm1FRHFkX2k1NmVXSUtGLU5wbERnWklSWQ?oc=5",
+  "title": "Canada pitches stretched version of Airbus A220 jet, as key customer conserves cash - Reuters",
+  "tokens": [
+   "a220",
+   "airbus",
+   "canada",
+   "cash",
+   "conserves",
+   "customer",
+   "jet",
+   "key",
+   "pitches",
+   "reuters",
+   "stretched",
+   "version"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRU1tVEpPUXRJdUV1NU1kc1d5WWN6dlozYUdXcnNxblJ5X2ozLTJ3R0xmbXJoWHdnWWJVNGVVR1gyNUtqQ01wWmhTd043Q2kwU3VFb3loa3dSYVUyVVphaW40WnpWRDQ3QmVjc3JOWGlxakNBTXY4TGZiSnNYUHZZanJITGItTWJyZWc?oc=5",
+  "title": "Huang to lead Nvidia for nominal $1 salary, loses $189 million in unvested equity - Reuters",
+  "tokens": [
+   "189",
+   "equity",
+   "huang",
+   "lead",
+   "loses",
+   "million",
+   "nominal",
+   "nvidia",
+   "reuters",
+   "salary",
+   "unvested"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXBwbW1IT3Z0c0UxZkxJUXlWaVNMajhabnVTanBFREo3dGlCV09CLWZXam1EVEtDRjRxV09jWkxycGdrcF84aDFSdHJ5SDMyUEwwbHJxb2lhb0RjVi1rUDF3aWJJMkFWU0wyaTEwWFh1SUZjOHVfeVJWNjJkd0doakpmWkZJdnBRTFNn?oc=5",
+  "title": "Don McLean, who sang folk-rock epic 'American Pie', dies at 81 - Reuters",
+  "tokens": [
+   "'american",
+   "dies",
+   "don",
+   "epic",
+   "folk",
+   "mclean",
+   "pie'",
+   "reuters",
+   "rock",
+   "sang"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeFB6amRLN2RGWFVBTXY3X1F2N3V0R09SZ1FhU3gydVdyOHJoN3J6bXEyemRZSWpsLWxVNWpERW5oMjdxR0htUEtLdTV5QnpfeUwtWTJKMGRtYW9paFpIYVY2YWFGUVZKdUN4Wm9lNzhVMHFfc21KcXA1WDZTNXQ3V2JHWFpWeGlfVzJwR3BpSUZKaDZ3c1ZEVTBjdExpTE1uTHRvNEFfb2Fqb19qSGFMRjZ3Tjc1WDRpaTFz?oc=5",
+  "title": "DeSantis bucks Republicans on AI, carving out a potential 2028 advantage - Reuters",
+  "tokens": [
+   "2028",
+   "advantage",
+   "bucks",
+   "carving",
+   "desantis",
+   "potential",
+   "republicans",
+   "reuters"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZnB0RVpjUXpxbnJPQzQtYkxXaC1fWmhMb3M3bVpVQUdVVGEycl9DRTkyWVlDZjZFaDVkdG9DZDNUVkVlcjJaMFpVSnh2WHktVDNTOWladVFEX2gtM0FySkp0bW01M25ORlg0ckhIdE1aTjg2cmc3VHhwWm92c0txQlV1dVluVEJiSHlhN25hZmxZT2ZrOERMWGVLSUhNV3RsQ3lEYTVsYw?oc=5",
+  "title": "Trump says he spoke to Xi about killing of Chinese immigrant chef - Reuters",
+  "tokens": [
+   "chef",
+   "chinese",
+   "immigrant",
+   "killing",
+   "reuters",
+   "spoke",
+   "trump"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeFl3WHliVlh0VTdSSmFhQmdRMHlFWEVtR2Z0OVJoZ2xiOGhMY2hlVWN4M0xBNXMySnNiME5DUWJKWFNGX2R6SUZwN2FmWTh2Rnpid3NXV2x6emVOSzBESXdQZVBFLU5TMl9LR0t3VHAtbVR4Yk1BMnBiVXpkMnlEaXQ2WGR3UzQ2MGZmdTk0blhJNWtvb1d2MUIwZU9ENXp6OFJUVmpZRi02dktxSF9xa2dMcVM0UUoxeWVnQ2NtVTV4ODdf?oc=5",
+  "title": "Romania's Nuclearelectrica drops US NuScale from SMR nuclear power plant project - Reuters",
+  "tokens": [
+   "drops",
+   "nuclear",
+   "nuclearelectrica",
+   "nuscale",
+   "plant",
+   "power",
+   "project",
+   "reuters",
+   "romania's",
+   "smr"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+  "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+  "tokens": [
+   "confidence",
+   "eisenkot",
+   "gadi",
+   "israel's",
+   "netanyahu",
+   "ousted",
+   "vote",
+   "wins"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+  "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?",
+  "tokens": [
+   "change",
+   "country",
+   "eisenkot",
+   "gadi",
+   "israel's"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+  "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+  "tokens": [
+   "'revenge",
+   "buyer",
+   "diana's",
+   "dress'",
+   "princess",
+   "revealed"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+  "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+  "tokens": [
+   "authorities",
+   "city",
+   "kills",
+   "russian",
+   "strike",
+   "taganrog",
+   "ukrainian"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+  "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+  "tokens": [
+   "artists",
+   "australia",
+   "change",
+   "copyright",
+   "crying",
+   "firms",
+   "foul",
+   "laws",
+   "want"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+  "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+  "tokens": [
+   "'we",
+   "celebrities",
+   "chef",
+   "china",
+   "condemn",
+   "cowardly",
+   "don't",
+   "figures'",
+   "killing",
+   "need",
+   "public",
+   "urged",
+   "york"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/geely-e5-canada-2027-9.7455373?cmp=rss",
+  "title": "Chinese EV maker Geely says E5 SUV will be its first model in Canada",
+  "tokens": [
+   "canada",
+   "chinese",
+   "first",
+   "geely",
+   "maker",
+   "model",
+   "suv"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/calgary/coalhurst-fatal-collision-children-9.7456099?cmp=rss",
+  "title": "Brothers, 6 and 10, killed by school bus in southern Alberta town",
+  "tokens": [
+   "alberta",
+   "brothers",
+   "bus",
+   "killed",
+   "school",
+   "southern",
+   "town"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/indigenous/senators-afn-bill-c39-9.7455930?cmp=rss",
+  "title": "Indigenous senators vow to vote against major projects bill if amendments refused",
+  "tokens": [
+   "against",
+   "amendments",
+   "bill",
+   "indigenous",
+   "major",
+   "projects",
+   "refused",
+   "senators",
+   "vote",
+   "vow"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/porch-pirates-holiday-how-to-prevent-9.7454719?cmp=rss",
+  "title": "'Tis the season for porch piracy. Here's how you can theft-proof your front step",
+  "tokens": [
+   "'tis",
+   "front",
+   "here's",
+   "piracy",
+   "porch",
+   "proof",
+   "season",
+   "step",
+   "theft",
+   "you"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/entertainment/diana-revenge-dress-museo-dela-moda-9.7455968?cmp=rss",
+  "title": "Mystery buyer of Diana 'revenge dress' is a museum devoted to iconic fashion",
+  "tokens": [
+   "'revenge",
+   "buyer",
+   "devoted",
+   "diana",
+   "dress'",
+   "fashion",
+   "iconic",
+   "museum",
+   "mystery"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/bank-of-canada-rates-2027-9.7455121?cmp=rss",
+  "title": "After back-to-back Bank of Canada rate hikes, are more coming in 2027?",
+  "tokens": [
+   "2027",
+   "back",
+   "bank",
+   "canada",
+   "coming",
+   "hikes",
+   "rate"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+  "title": "Big Walk developer says \u2018Free Palestine\u2019 and calls for Xbox boycott at The Game Awards",
+  "tokens": [
+   "awards",
+   "big",
+   "boycott",
+   "calls",
+   "developer",
+   "free",
+   "game",
+   "palestine",
+   "walk",
+   "xbox"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+  "title": "Nvidia\u2019s stock gives back its Huang bump entirely",
+  "tokens": [
+   "back",
+   "bump",
+   "entirely",
+   "gives",
+   "huang",
+   "nvidia",
+   "stock"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+  "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+  "tokens": [
+   "director",
+   "havana",
+   "manipulated",
+   "nih",
+   "research",
+   "syndrome",
+   "unethical"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video",
+  "title": "Fallout season 3 streams in the summer",
+  "tokens": [
+   "fallout",
+   "season",
+   "streams",
+   "summer"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/",
+  "title": "It shouldn\u2019t be this easy to launch an online smear campaign",
+  "tokens": [
+   "campaign",
+   "easy",
+   "launch",
+   "online",
+   "shouldn",
+   "smear"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+  "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+  "tokens": [
+   "all",
+   "critical",
+   "exploitation",
+   "free",
+   "hacker",
+   "mass",
+   "vulnerability",
+   "windows"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://betakit.com/canadian-web3-council-to-merge-with-fintechs-canada/",
+  "title": "Canadian Web3 Council to merge with Fintechs Canada",
+  "tokens": [
+   "canada",
+   "canadian",
+   "council",
+   "fintechs",
+   "merge",
+   "web3"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.crunchbase.com/defense-tech/startup-funding-triples-in-2026-anduril-auterion-covenant-a16z/",
+  "title": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year\u2019s Record Level",
+  "tokens": [
+   "2026",
+   "defense",
+   "funding",
+   "last",
+   "level",
+   "past",
+   "record",
+   "startup",
+   "surging",
+   "tech",
+   "triples",
+   "year"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://sifted.eu/articles/uk-startups-inherent-and-callosum-team-up-on-ai-led-research/",
+  "title": "UK startups Inherent and Callosum team up on AI-led research",
+  "tokens": [
+   "callosum",
+   "inherent",
+   "led",
+   "research",
+   "startups",
+   "team"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://betakit.com/miovision-launches-radar-system-to-help-reduce-high-speed-crashes-at-yellow-lights/",
+  "title": "Miovision launches radar system to help reduce high-speed crashes at yellow lights",
+  "tokens": [
+   "crashes",
+   "help",
+   "high",
+   "launches",
+   "lights",
+   "miovision",
+   "radar",
+   "reduce",
+   "speed",
+   "system",
+   "yellow"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://sifted.eu/articles/quantumlight-targets-1bn/",
+  "title": "Nik Storonsky\u2019s QuantumLight targets $1bn for new growth fund, reports say",
+  "tokens": [
+   "1bn",
+   "fund",
+   "growth",
+   "nik",
+   "quantumlight",
+   "storonsky",
+   "targets"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/",
+  "title": "Exclusive: Lenora Health Raises $7.5M To Run Employer Plans. It Only Makes Money If It Finds Savings",
+  "tokens": [
+   "employer",
+   "exclusive",
+   "finds",
+   "health",
+   "lenora",
+   "makes",
+   "money",
+   "plans",
+   "raises",
+   "run",
+   "savings"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
+  "title": "Foreign hackers targeted Cyber Command: sources",
+  "tokens": [
+   "command",
+   "cyber",
+   "foreign",
+   "hackers",
+   "sources",
+   "targeted"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+  "title": "BAE wins 10-year, \u00a33.85 billion contract to sustain UK\u2019s Typhoon fleet",
+  "tokens": [
+   "bae",
+   "billion",
+   "contract",
+   "fleet",
+   "sustain",
+   "typhoon",
+   "wins",
+   "year"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/12/northcom-nominee-grilled-over-handling-of-attacks-on-us-forces-in-middle-east/",
+  "title": "NORTHCOM nominee grilled over handling of attacks on US forces in Middle East",
+  "tokens": [
+   "attacks",
+   "east",
+   "forces",
+   "grilled",
+   "handling",
+   "middle",
+   "nominee",
+   "northcom"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.defenseone.com/business/2026/12/we-call-shots-spacex-cant-limit-pentagons-service-space-command-nom-says/417725/",
+  "title": "\u2018We call the shots\u2019: SpaceX can\u2019t limit Pentagon\u2019s service, Space Command nom says",
+  "tokens": [
+   "call",
+   "command",
+   "limit",
+   "nom",
+   "pentagon",
+   "service",
+   "shots",
+   "space",
+   "spacex"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/12/eu-lawmakers-reach-agreement-to-create-a-military-schengen-zone-in-case-of-war/",
+  "title": "EU lawmakers reach agreement to create a military Schengen zone in case of war",
+  "tokens": [
+   "agreement",
+   "case",
+   "create",
+   "lawmakers",
+   "military",
+   "reach",
+   "schengen",
+   "war",
+   "zone"
+  ],
+  "date": "2026-12-10"
+ },
+ {
+  "link": "https://www.defensenews.com/naval/2026/12/10/navy-stands-up-us-9th-fleet-to-oversee-ballistic-missile-submarines-nuclear-facilities/",
+  "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strategic communications",
+  "tokens": [
+   "9th",
+   "ballistic",
+   "communications",
+   "fleet",
+   "missile",
+   "navy",
+   "oversee",
+   "stands",
+   "strategic",
+   "submarines"
+  ],
+  "date": "2026-12-10"
  }
 ]
