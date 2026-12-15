@@ -1,0 +1,431 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link href='https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+<title>Brief, 15 December 2026</title>
+<style>
+:root{
+  --paper:#F2F3F4; --ink:#101112; --ink-mid:#5B5F63; --ink-quiet:#8D9296;
+  --rule:#D6D8DA; --placeholder:#E2E4E6; --accent:#C8102E;
+  --col:3;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--paper); color:var(--ink);
+  font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.45; -webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:1280px; margin:0 auto; padding:36px 28px 96px}
+
+/* masthead ---------------------------------------------------------------- */
+.mast{display:flex; align-items:flex-start; justify-content:space-between;
+  gap:24px; margin-bottom:44px}
+.mark{font-size:44px; font-weight:800; letter-spacing:-.03em; line-height:.95;
+  margin:0; color:var(--ink)}
+.mast-right{text-align:right; padding-top:6px}
+.mast-date{font-size:11px; font-weight:500; letter-spacing:.06em;
+  color:var(--ink-quiet); margin:0 0 2px}
+.mast-tally{font-size:11px; font-weight:400; color:var(--ink-quiet); margin:0 0 8px}
+nav{display:flex; justify-content:flex-end; align-items:baseline; gap:14px;
+  font-size:11px; font-weight:500; letter-spacing:.06em}
+nav a{color:var(--ink-mid); border-bottom:1px solid var(--rule); padding-bottom:1px}
+nav a:hover{color:var(--ink); border-bottom-color:var(--ink)}
+nav .sp{width:2px}
+
+/* section header ---------------------------------------------------------- */
+.sec{margin-bottom:52px}
+.sec-head{display:flex; align-items:center; gap:12px; margin:0 0 14px}
+.sec-badge{flex:0 0 auto; width:28px; height:28px; border-radius:50%;
+  background:var(--ink); color:var(--paper); display:flex; align-items:center;
+  justify-content:center; font-size:12px; font-weight:700; text-transform:uppercase}
+.sec-title{font-size:34px; font-weight:700; letter-spacing:-.02em; line-height:1;
+  margin:0; text-transform:uppercase}
+.sec-rule{height:1px; background:var(--rule); margin:0 0 0}
+.sec-gist{font-size:12px; color:var(--ink-mid); margin:12px 0 0; max-width:62ch}
+
+/* card grid --------------------------------------------------------------- */
+.grid{display:grid; grid-template-columns:repeat(var(--col),1fr); margin-top:0}
+.card{display:flex; flex-direction:column; padding:22px 20px 24px;
+  border-right:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  min-width:0}
+.card:nth-child(3n){border-right:none}
+.card-hl{font-size:14px; font-weight:600; line-height:1.25; letter-spacing:-.005em;
+  margin:0 0 8px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical;
+  overflow:hidden; border-bottom:1px solid transparent}
+.card-hl:hover{border-bottom-color:var(--ink)}
+.card-sum{font-size:12px; font-weight:400; line-height:1.4; color:var(--ink-mid);
+  margin:0 0 18px; display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden}
+.card-meta{display:flex; align-items:flex-end; justify-content:space-between;
+  gap:10px; margin-top:auto; margin-bottom:12px}
+.tags{display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0;
+  font-size:10px; font-weight:500; letter-spacing:.05em; color:var(--ink-quiet);
+  padding-bottom:5px}
+.dot{flex:0 0 auto; width:14px; height:14px; border-radius:50%; background:var(--ink);
+  color:var(--paper); display:flex; align-items:center; justify-content:center;
+  font-size:8px; font-weight:700; text-transform:uppercase}
+.tags .run{color:var(--ink-mid)}
+.tags .gate{color:var(--ink-mid)}
+.card-n{flex:0 0 auto; font-size:32px; font-weight:500; line-height:1;
+  letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--ink-quiet)}
+.card-n.mid{color:var(--ink)}
+.card-n.hot{color:var(--accent)}
+.card-media{position:relative; width:100%; aspect-ratio:4/3;
+  background:var(--placeholder); overflow:hidden}
+.card-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+
+/* by outlet --------------------------------------------------------------- */
+.cols{display:grid; grid-template-columns:repeat(var(--col),1fr)}
+.col{padding:22px 20px 24px; border-right:1px solid var(--rule);
+  border-bottom:1px solid var(--rule); min-width:0}
+.col:nth-child(3n){border-right:none}
+.col h3{font-size:12px; font-weight:700; letter-spacing:.06em; margin:0 0 4px;
+  text-transform:uppercase}
+.col .lede{font-size:11px; color:var(--ink-quiet); margin:0 0 12px; line-height:1.35}
+.col ul{list-style:none; margin:0; padding:0}
+.col li{margin-bottom:10px; font-size:13px; font-weight:500; line-height:1.3}
+.col li a{border-bottom:1px solid transparent}
+.col li a:hover{border-bottom-color:var(--ink)}
+
+/* occasional section ------------------------------------------------------ */
+/* Inverted on purpose. It appears only when a research publisher posts, so it
+   should be impossible to miss and impossible to confuse with a daily block. */
+.sec.occ{background:var(--ink); color:var(--paper); padding:26px 24px 10px;
+  margin-left:-24px; margin-right:-24px}
+.sec.occ .sec-badge{background:var(--paper); color:var(--ink)}
+.sec.occ .sec-title{color:var(--paper)}
+.sec.occ .sec-rule{background:#3A3D40}
+.sec.occ .sec-gist{color:#A8ACB0}
+.occ-list{margin-top:18px}
+.occ-item{display:flex; gap:18px; padding:18px 0; border-bottom:1px solid #3A3D40}
+.occ-item:last-child{border-bottom:none}
+.occ-media{flex:0 0 172px; aspect-ratio:3/2; background:#2A2D30;
+  position:relative; overflow:hidden}
+.occ-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+.occ-body{flex:1; min-width:0}
+.occ-hl{display:block; font-size:17px; font-weight:600; line-height:1.25;
+  letter-spacing:-.01em; margin:0 0 6px; color:var(--paper);
+  border-bottom:1px solid transparent}
+.occ-hl:hover{border-bottom-color:var(--paper)}
+.occ-sum{font-size:13px; line-height:1.45; color:#A8ACB0; margin:0 0 8px;
+  max-width:64ch}
+.occ-meta{font-size:10px; font-weight:500; letter-spacing:.05em; color:#8A8E92;
+  margin:0; display:flex; align-items:center; flex-wrap:wrap}
+.occ-meta .sep{display:inline-block; width:3px; height:3px; border-radius:50%;
+  background:#5A5E62; margin:0 8px}
+.sec.occ a:focus-visible{outline-color:var(--paper)}
+
+footer{margin-top:56px; padding-top:16px; border-top:1px solid var(--rule);
+  font-size:11px; color:var(--ink-quiet); max-width:72ch; line-height:1.5}
+
+a:focus-visible,.card-hl:focus-visible{outline:2px solid var(--accent);
+  outline-offset:2px; border-bottom-color:transparent}
+
+@media (max-width:1023px){
+  :root{--col:2}
+  .card:nth-child(3n),.col:nth-child(3n){border-right:1px solid var(--rule)}
+  .card:nth-child(2n),.col:nth-child(2n){border-right:none}
+  .mark{font-size:36px}
+  .sec-title{font-size:28px}
+}
+@media (max-width:767px){
+  :root{--col:1}
+  .wrap{padding:24px 16px 72px}
+  .mast{flex-direction:column; gap:14px}
+  .mast-right{text-align:left; padding-top:0}
+  nav{justify-content:flex-start}
+  .mark{font-size:34px}
+  .sec-title{font-size:24px}
+  .sec-badge{width:24px; height:24px; font-size:11px}
+  .sec.occ{margin-left:-16px; margin-right:-16px; padding:22px 16px 8px}
+  .occ-item{flex-direction:column; gap:12px}
+  .occ-media{flex:0 0 auto; width:100%; aspect-ratio:16/9}
+  .occ-hl{font-size:16px}
+  .card,.col{padding:20px 0 22px; border-right:none}
+  .card:nth-child(3n),.card:nth-child(2n),
+  .col:nth-child(3n),.col:nth-child(2n){border-right:none}
+  .card-n{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important; animation:none!important;
+    scroll-behavior:auto!important}
+}
+</style></head><body><div class='wrap'>
+<header class='mast'>
+<h1 class='mark'>Alisha&#x27;s newsroom</h1>
+<div class='mast-right'>
+<p class='mast-date'>Tuesday, 15 December 2026</p>
+<p class='mast-tally'>397 stories in, 24 shown</p>
+<nav><a href='2026-12-13.html'>previous</a><span class='sp'></span><a href='archive.html'>archive</a></nav>
+</div></header>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>T</span><h2 class='sec-title'>Top stories</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&amp;at_campaign=rss'>Billionaire Warren Buffett leaves millions for longtime employees</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span><span class='run'>day 14</span></span>
+<span class='card-n ' title='3 outlets covering this: BBC News, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg' alt='Billionaire Warren Buffett leaves millions for longtime employees' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5'>US and India sign trade deal - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 3</span></span>
+<span class='card-n ' title='3 outlets covering this: PBS NewsHour, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0hIUkptRDJrOENXaEdHT05MOUlWX204ZTg1NGFjTXV1MlJMeTJER1AxeUE0VmlLbUhNdXVVbEJhM3Z5MG1INHhyTERMUkRLNkpYUkJiQjZzWFFZaDE4dlJoVEpRYjJlajZuNEpoMFhFYWdVbFpnZFRvdnozblRVS2xXT0xGU09jUEd1UkpMYXVMcDNwRG1YcldEdEJJY0dMQXJHV2sxV3FlUkxOTXljSGU4Unp5SjJVUGI4Yl9aMXhnOTA?oc=5'>Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='3 outlets covering this: France 24, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/7/7f/Raoni_Metuktire_2023.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Raoni, Amazon rainforest defender and Indigenous chief, dies after cancer battle - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMivgFBVV95cUxQdExPRjFDOXY1ZXktYmZab0ZlbWlDcUFVZm05V21OWHlhSTRUTUZkdE1CZGVtUWZnUkFQR2FzOUZzYUZzVTREWnljZGxJdVY0TW9CcndwM042SnphRm42cU15bzlLVWpNWk9xb3RUVzN4NEZZY0xBOURvRVgzWHg3OUZaRjQ0bUZTTlRrbFo4emFwUkY2Mm9GUGlPLXU3Q2FKcC04LWFraGlMWjFTVUZQazVCdUpTdk5JWE1VYUlB?oc=5'>Chipotle to remove nonstick cooking surface after online backlash - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='3 outlets covering this: CNBC, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/d/d4/Capsicum_annuum_chipotle_dried.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Chipotle to remove nonstick cooking surface after online backlash - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil'>Revered Indigenous leader Raoni Metuktire dies in Brazil</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span></span>
+<span class='card-n ' title='3 outlets covering this: Deutsche Welle, PBS NewsHour, The Guardian'>3</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/bb212c36759f77a79b80dbb24c13a071c44633af/0_0_6240_4994/master/6240.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cc32b5d3f07989d619eb9dca379790ba' alt='Revered Indigenous leader Raoni Metuktire dies in Brazil' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiygFBVV95cUxQcUZWQzd1eWp0VXp6WU5kaGFEdjVIRW1tUkgydkpWNFBRTk1VREQwS1FERGVEcVBneDAyTDRGa0UySHhOLVRVc2JqVlduYVBELXVVNEJJbE9wUUM4dkh2bl9ZUGl5MnpvbVk5aWJjZWoxMlQ4Vk04VEZvbzFMS05FYUx4bXRiVkhUbWtYUlBfQXJiTnZKTWpPR2o1eHNxNG9RWkI0TUdRdnE5MmczZldRTkt6WmFVMjUtZHV6VnExU2NLNFQtNFhHdUhR?oc=5'>Teen pleads not guilty to murder of Chinese immigrant in New York - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/c/c6/Teens_sharing_a_song.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Teen pleads not guilty to murder of Chinese immigrant in New York - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>C</span><h2 class='sec-title'>Canada</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&amp;at_campaign=rss'>Judge throws out classified leak case against former FBI boss James Comey</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='4 outlets covering this: BBC News, CBC News, Global News, PBS NewsHour'>4</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a06e/live/e00668a0-f829-11f1-bbd8-0b4d8c18bdd2.jpg' alt='Judge throws out classified leak case against former FBI boss James Comey' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/canada/porter-airlines-strike-notice-9.7461805?cmp=rss'>Porter Airlines pilots issue 72-hour strike notice</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC Business, CBC News, Global News'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/c7a4fba9-53f0-46c4-8249-6eb2d2492f37,1797298804771/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C198%2C3500%2C1968%29%3B' alt='Porter Airlines pilots issue 72-hour strike notice' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/business/cpi-inflation-november-9.7460429?cmp=rss'>Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span><span class='run'>day 5</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC Business, CBC News, CBC Politics'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/f52f466e-c26f-43c9-9088-8b3573620b1f,1797256840911/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C260%2C5000%2C2812%29%3B' alt='Bank of Canada has clear signal to pause rate hikes as inflation cools to 2.4%, economists say' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619?cmp=rss'>Carney tells Trump about all the trade deals he&#x27;s signed with other partners</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, CBC Politics'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/db8474a2-fb54-4743-bb93-ce8c9c07c257,1797301840106/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C3%2C1909%2C1073%29%3B' alt='Carney tells Trump about all the trade deals he&#x27;s signed with other partners' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>S</span><h2 class='sec-title'>Startups and venture</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMipAFBVV95cUxPWlZaVFNyTkJWNU9ZNWpBemo1UFVyY0tmWnY2OWtaQTZJckl0aTQ0UUo3VXF3MXRtekVUQ2FQNGVjLXI2WW9ZcDZQTVVQeWNTSE9iZ1ZQaklFRXRZb1p2ZDFGeGE2OEZPUENvSWpmZjVVUk5wWV81X2RwaU1YQWdrN0RfZ2ZZd2pFUmFremM1ZkJvQU1rZW1RWDNYdUd5Ml9uaFVTSQ?oc=5'>Google launches Gemini AI assistant to handle emails and errands - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/9/9b/Google_Gemini_Screenshot_%282026%29.png?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Google launches Gemini AI assistant to handle emails and errands - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/canada/british-columbia/granville-college-shut-down-9.7460813?cmp=rss'>B.C. shuts down private college that saw massive spike in student loans</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span><span class='run'>day 5</span></span>
+<span class='card-n ' title='1 outlets covering this: CBC News'>1</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/6748e329-34ba-4e39-8b02-e059cece2106,1797266323931/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B' alt='B.C. shuts down private college that saw massive spike in student loans' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss'>OpenAI launches AI tool allowing users to control their computer by voice</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>A</span><span>Al Jazeera</span></span>
+<span class='card-n ' title='1 outlets covering this: Al Jazeera'>1</span>
+</div>
+<div class='card-media'><img src='https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20230605__33GZ6NX__v1__MidRes__IsraelScienceTechnologyAi-1797294748.jpg?resize=1800%2C1200&amp;quality=80' alt='OpenAI launches AI tool allowing users to control their computer by voice' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTNPNFJVeS11RjhJUEFza2Y2eWJfcEJPdzhnYjRtSk9Xd2pScm9RY3BMUVE5WFl4Y2tRd0o4VDFrNXB2QTZGb2RobXAxTXUyZVJGYmdQMW9BX2lqWTZyY2tEWjhPZjBjSVljeTZBa1BuS3FzcDNGanptZW1lR01CVE5rdkM4aFBvMmZoeHAwbzNEVElkOEg1T04xT0tVeTZjSFJPSFBuYw?oc=5'>Kodiak AI launches driverless trucking service for IKEA in Texas - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters Technology</span></span>
+<span class='card-n ' title='1 outlets covering this: Reuters Technology'>1</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/0/0c/Ikea_Hubhult.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Kodiak AI launches driverless trucking service for IKEA in Texas - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&amp;at_campaign=rss'>Nigeria is world&#x27;s second-deadliest conflict nation after Ukraine - report</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='1 outlets covering this: BBC News'>1</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg' alt='Nigeria is world&#x27;s second-deadliest conflict nation after Ukraine - report' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>Big tech</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5'>Oracle&#x27;s contracted backlog falls despite $42 billion in new deals - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/d/d1/Oracle_Campus_in_Austin_2018.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Oracle&#x27;s contracted backlog falls despite $42 billion in new deals - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/'>Apple says Siri Recap and Live Rewind won’t ship with its latest software update</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>TechCrunch</span></span>
+<span class='card-n ' title='2 outlets covering this: TechCrunch, The Verge'>2</span>
+</div>
+<div class='card-media'><img src='https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800' alt='Apple says Siri Recap and Live Rewind won’t ship with its latest software update' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&amp;at_campaign=rss'>India&#x27;s biggest airline cancels more than 200 flights after Microsoft outage</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: BBC News, CNBC'>2</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8dae/live/eba34030-f78d-11f1-9763-ff4dc6fa8c92.jpg' alt='India&#x27;s biggest airline cancels more than 200 flights after Microsoft outage' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html'>Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&amp;w=1920&amp;h=1080' alt='Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-openai-lawsuit-shooting-9.7460921?cmp=rss'>Tumbler Ridge shooter&#x27;s family willing to fully participate in OpenAI lawsuit, court records show</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='1 outlets covering this: CBC News'>1</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/eb0c6165-4b5c-42a3-835e-ce99c1dcc39b,1795120645648/full/max/0/default.jpg?im=Crop%2Crect%3D%28328%2C473%2C2403%2C1351%29%3B' alt='Tumbler Ridge shooter&#x27;s family willing to fully participate in OpenAI lawsuit, court records show' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>D</span><h2 class='sec-title'>Defense</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMitAFBVV95cUxNQk90b1hkNFowQkdCTHZrMmx0aEc0SWNMNGFoekhnYk1ZSTBWMjlDWlNEMDZXYngxREhIZTl4QURtRnEtYVBWTDQ0aE1RMzF5TkxiMkVLWUxNZHJ1a3RKdDNqcFVSVmsyZGFSSS1GUWxpbGhiUmR4X2dRMnZZYmk0UlcwNTk2RU90SjRhbVkwTWxMWS1uR2plbkh1MWUxd1hOaU1Db01ELWFpUmQ0b3l0MDctcHM?oc=5'>Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 14</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%A1-400_%C2%AB%D0%A2%D1%80%D0%B8%D1%83%D0%BC%D1%84%C2%BB.JPG?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Trump says Turkey made a deal to get rid of Russian S-400 missile defenses - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMivwFBVV95cUxNNkgwZWhuaVJoaVhHdThScTViZHc0Wi1SWlF4SDFpVC04MUFzQUU2NFVWMkJmaUJBclY2T0VuWnNTMkdwZHE1QW5BWnlhRUZUR2pDUEprTlpxb2ExWlBHcE9vdUZ3T19ONXYzVUxoS0kwM3dKN0xyWGhINFRnTU8xQkRoUmpHcERzbjZrSHI5dmpuc3l5VnFsQ2tOZzFOaldWYzNiUTl1NjNGU1RUaVpOQjdHcTM0VjZYcGRQVXVyWQ?oc=5'>Deliberate or accidental? Serbian officials probe devastating munitions factory blast - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 3</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMivgFBVV95cUxOYXhpakdmZ3ZsUFFhMHVQNEJlR2RGYVI0MXZtSXdyU1FxeUNHOUpmcTdsTjlpZnozVXA4QUFtMmZBTl9saFE0SXlhSEFHMVpzVjVrWTBuNUxsclc0bnp2MDJmcHBJd3JfcXhwendVdW9zTHJRQnJZNmdTR1BqOTF6S25MclBSd1VWa3FaZ01tUnoxejl1WnAySXJxeGUwTXhhUGROY2dkSG01UW1zeE5TR0hJb292TjBoWEdhelJB?oc=5'>US senator probes if firms made White House ballroom donations for favorable treatment - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='1 outlets covering this: Reuters World'>1</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://globalnews.ca/news/12192641/senators-upset-about-ice-power-play-losing/'>Senators upset about ice, power play, losing</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>G</span><span>Global News</span></span>
+<span class='card-n ' title='1 outlets covering this: Global News'>1</span>
+</div>
+<div class='card-media'><img src='https://globalnews.ca/wp-content/uploads/2026/12/a15fe936a46cedbbab6f7463b330cdb03737c7c36906ef87096e1e9d7343f013.jpg?quality=65&amp;strip=all' alt='Senators upset about ice, power play, losing' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>By outlet</h2></div><div class='sec-rule'></div><p class='sec-gist'>What each newsroom is running that did not make a block above.</p>
+<div class='cols'>
+<div class='col'><h3>Reuters</h3>
+<ul>
+<li><a href='https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5'>Asia stocks hit 3-week low, Oracle fails to soothe AI worries - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5'>Dollar at one-year high; pressure ahead from central bank rate moves - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTdzemJPdVRaNDVlQUQ5T3JJTTkyWV8yLWtLMlRJUEx6ZE40RmlkalUyaV90WVdNRERNaEozbkVuNlVYcHBLa0lyODhqX1B6YW1EZjFHNlYtSDlwLS1RX3M0OWhKZU94ODZuZGxfekNOUUlTWEpXVnpmMG5jMGlzdkhfdmlSS2VSa0hIUlVVbzhhQUxRbF9hVW1Qb1MwTGR5bV9pOGs0cUVHcjd5eXRhUzFsUFBBWHRzTXc?oc=5'>Trump Media shareholders approve fusion energy merger, sources say - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMingFBVV95cUxPMk4tdi1PWTBLUlVGajJnRFh4cGNGYzUyekstbDM4ZnRpdktyYi1pZld6czdMakJveVRMNWlZYTJHTTROcnBXeU85azJtQmgwU3AyQjBqb0VBemcxZUgwa1RGVUNWNGYyZVJaS3ZWaGNidWFDQTd5c21wMGtQb3g1M256QWxLazV0YXhzZTNTYWQ5b1ctOHBuY2ktUGlHQQ?oc=5'>A Saturday night warning fuels Burnham&#x27;s global AI push - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5'>Trump signs trade deal with India, targets $500 bln trade by 2030 - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnZXM0JBVlBydkhZMW1wdk9TZENXMER1TmdsYl80eWtsaUt5a2E0VDF2VWhvOXo5am43eWN0ZkN2NmdDSkFWS280cVR2X251UGVOeHBCa28tTkVHN1lEbmhibXFRTWxvUWt4dDRycWxRSW02Q2N1MjdJYkltMEVreEN1ajVKb0p0TlNqYjU4dFZ6VVB6cjFPcVRYcHdMbm8?oc=5'>Explainer: Five questions US lawmakers are likely to ask Lutnick involving Nvidia - Reuters</a></li>
+</ul></div>
+<div class='col'><h3>BBC</h3>
+<ul>
+<li><a href='https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&amp;at_campaign=rss'>Trump says &#x27;it takes two to tango&#x27; to end war in Ukraine after Putin addresses G20</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&amp;at_campaign=rss'>US signs trade deals with Vietnam and India at G20</a></li>
+<li><a href='https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&amp;at_campaign=rss'>Diplomacy and Trump branding collide at G20 summit</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&amp;at_campaign=rss'>Guterres laments deepening conflict and division in farewell to United Nations</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss'>Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&amp;at_campaign=rss'>First major redesign of euro banknotes revealed</a></li>
+</ul></div>
+<div class='col'><h3>CBC</h3>
+<ul>
+<li><a href='https://www.cbc.ca/news/politics/csis-spying-watchdog-9.7461321?cmp=rss'>As CSIS expands to spy abroad, its watchdog seeks the funding to keep up</a></li>
+<li><a href='https://www.cbc.ca/news/canada/windsor/stellantis-production-cuts-2027-windsor-plant-inventory-9.7460659?cmp=rss'>Stellantis to slash production at North American plants, including in Windsor, in early 2027</a></li>
+<li><a href='https://www.cbc.ca/news/world/multipail-viral-memes-9.7461658?cmp=rss'>The MultiPail runneth over: How a blue bucket became an internet sensation</a></li>
+<li><a href='https://www.cbc.ca/news/politics/carney-trump-g20-9.7460505?cmp=rss'>Carney has no meeting planned with Trump at G20, but he&#x27;s going to Mar-a-Lago</a></li>
+<li><a href='https://www.cbc.ca/news/science/eskimo-curlew-extinct-9.7460446?cmp=rss'>Canadian bird declared extinct for 1st time in 100 years</a></li>
+<li><a href='https://www.cbc.ca/player/play/9.7461869?cmp=rss'>Spotify twins find each other in real life | The Moment</a></li>
+</ul></div>
+<div class='col'><h3>TechCrunch</h3>
+<ul>
+<li><a href='https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/'>Oracle said it immediately sold Microsoft’s abandoned GPUs</a></li>
+<li><a href='https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule'>State AGs sue to block federal rule governing sports betting on prediction markets</a></li>
+<li><a href='https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/'>One of the most critical Windows vulnerabilities ever keeps getting hammered</a></li>
+<li><a href='https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/'>Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out</a></li>
+<li><a href='https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas'>Kodiak launches daily driverless freight runs in Texas</a></li>
+<li><a href='https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/'>SpaceX&#x27;s next Starship flight will shut main engines down 1 second earlier</a></li>
+</ul></div>
+<div class='col'><h3>Venture</h3>
+<ul>
+<li><a href='https://sifted.eu/articles/future-50-europe-2026-investors/'>The investors getting into Europe&#x27;s fastest-growing emerging startups</a></li>
+<li><a href='https://betakit.com/wittington-ventures-doles-out-made-in-canada-programs-first-cheques/'>Wittington Ventures doles out Made in Canada Program’s first cheques</a></li>
+<li><a href='https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/'>Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI Will Draw VC Dollars In 2027</a></li>
+<li><a href='https://sifted.eu/articles/europes-most-wanted-50-q4/'>Europe&#x27;s 50 most in-demand startups with tech jobseekers in Q4</a></li>
+<li><a href='https://betakit.com/canadas-digital-economy-outpaces-national-productivity-by-nearly-25-percent/'>Canada’s digital economy outpaces national productivity by nearly 25 percent</a></li>
+<li><a href='https://sifted.eu/articles/europe-most-active-healthtech-investors-of-2026/'>Europe’s most active healthtech investors of 2026</a></li>
+</ul></div>
+<div class='col'><h3>Defense</h3>
+<ul>
+<li><a href='https://www.defenseone.com/policy/2026/12/federal-workers-layoff-lawsuit/417780/'>Trump settlement gives hiring preference to federal workers laid off last year</a></li>
+<li><a href='https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/'>After C-130 loss in Iran, US Air Force seeks new capability for aircraft self-rescue</a></li>
+<li><a href='https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military/'>EU backs visa ban for foreign personnel who served with Russian military</a></li>
+<li><a href='https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/'>PACOM, state of Hawaii using AI to detect potential biothreats</a></li>
+<li><a href='https://www.defensenews.com/pentagon/2026/12/14/government-funding-bill-includes-27b-boost-for-military/'>Government funding bill includes $27B boost for military</a></li>
+<li><a href='https://breakingdefense.com/2026/12/space-firm-katalyst-to-demo-on-orbit-fuel-depot-for-space-force/'>Space firm Katalyst to demo on-orbit fuel depot for Space Force</a></li>
+</ul></div>
+</div></section>
+<footer>The number on each card is how many independent outlets are covering that story. Nothing is ranked by clicks, because no one publishes those.</footer></div></body></html>
