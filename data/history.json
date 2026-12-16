@@ -177,6 +177,7 @@
    "chef",
    "codes",
    "coupons",
+   "december",
    "depot",
    "discounts",
    "dyson",
@@ -192,10 +193,11 @@
    "promo",
    "therabody",
    "ulta",
+   "vimeo",
    "workspace"
   ],
   "first_seen": "2026-09-29T16:24:43.431513+00:00",
-  "last_seen": "2026-11-27T19:23:42.219424+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Home Depot Promo Codes: 30% Off in October 2026"
  },
  {
@@ -1844,12 +1846,15 @@
    "150",
    "2026",
    "adidas",
+   "alo",
    "code",
    "december",
    "discount",
+   "hbo",
    "hydrow",
    "klook",
    "lego",
+   "max",
    "november",
    "off",
    "playstation",
@@ -1859,7 +1864,7 @@
    "warehouse"
   ],
   "first_seen": "2026-11-12T18:00:45.811801+00:00",
-  "last_seen": "2026-12-13T01:54:11.653255+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Hydrow Discount Code: Save Up to $150 | November 2026"
  },
  {
@@ -2234,6 +2239,7 @@
    "coupon",
    "deals",
    "december",
+   "dell",
    "hotels",
    "november",
    "off",
@@ -2244,7 +2250,7 @@
    "udemy"
   ],
   "first_seen": "2026-11-14T16:27:35.434257+00:00",
-  "last_seen": "2026-12-12T03:06:28.549922+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Paramount+ Coupon Codes and Deals for 2026"
  },
  {
@@ -2587,7 +2593,9 @@
  {
   "tokens": [
    "bid",
+   "commentary",
    "earnings",
+   "halved",
    "loom",
    "memory",
    "morning",
@@ -2598,7 +2606,7 @@
    "selloff"
   ],
   "first_seen": "2026-11-16T20:08:48.397832+00:00",
-  "last_seen": "2026-12-02T07:44:06.125299+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Morning Bid: AI selloff resumes as Nvidia earnings loom - Reuters"
  },
  {
@@ -3744,7 +3752,11 @@
   "tokens": [
    "china",
    "chips",
+   "discuss",
+   "diverge",
    "extend",
+   "g20",
+   "leaders",
    "older",
    "reuters",
    "sold",
@@ -3753,7 +3765,7 @@
    "trump"
   ],
   "first_seen": "2026-11-21T17:14:15.696547+00:00",
-  "last_seen": "2026-12-11T03:08:28.369208+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Trump says only older chips should be sold to China - Reuters"
  },
  {
@@ -6282,15 +6294,19 @@
    "business",
    "deals",
    "end",
+   "exclusive",
+   "meant",
    "plans",
    "reuters",
    "russia",
    "shelves",
+   "step",
    "ukraine",
-   "war"
+   "war",
+   "zelenskiy"
   ],
   "first_seen": "2026-11-25T19:50:08.980519+00:00",
-  "last_seen": "2026-11-25T19:50:08.980519+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "US shelves plans for business deals with Russia to end Ukraine war, FT says - Reuters"
  },
  {
@@ -16913,20 +16929,23 @@
   "tokens": [
    "braces",
    "duterte",
+   "heads",
    "impeachment",
    "philippine",
    "president",
    "resignation",
    "reuters",
    "rules",
+   "senate",
    "stand",
    "takes",
    "trial",
    "verdict",
-   "vice"
+   "vice",
+   "vote"
   ],
   "first_seen": "2026-11-27T19:23:42.219424+00:00",
-  "last_seen": "2026-12-05T18:41:31.600324+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Philippine VP Duterte rules out resignation, braces for impeachment verdict - Reuters"
  },
  {
@@ -24753,13 +24772,17 @@
    "high",
    "offender",
    "ottawa",
+   "police",
+   "prompts",
    "release",
    "risk",
    "sex",
-   "violating"
+   "violating",
+   "warning",
+   "winnipeg"
   ],
   "first_seen": "2026-11-28T18:01:34.565273+00:00",
-  "last_seen": "2026-11-28T18:01:34.565273+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "High-risk sex offender in Ottawa charged with violating release conditions"
  },
  {
@@ -27303,10 +27326,13 @@
    "biotech",
    "burning",
    "digital",
+   "group",
    "holdings",
    "jiutai",
    "latest",
    "limited",
+   "macquarie",
+   "maq",
    "price",
    "reuters",
    "rock",
@@ -27316,7 +27342,7 @@
    "weizmann"
   ],
   "first_seen": "2026-11-29T18:36:25.473376+00:00",
-  "last_seen": "2026-12-05T18:41:31.600324+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Weizmann Limited (WEIZ.BO) | Stock Price & Latest News - Reuters"
  },
  {
@@ -28073,10 +28099,13 @@
    "global",
    "guide",
    "meta",
-   "smart"
+   "muse",
+   "smart",
+   "talk",
+   "you"
   ],
   "first_seen": "2026-11-29T18:36:25.473376+00:00",
-  "last_seen": "2026-11-29T18:36:25.473376+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "A Complete Guide to the Global Crackdown on Meta Smart Glasses"
  },
  {
@@ -36423,13 +36452,16 @@
    "agreement",
    "border",
    "chile",
+   "free",
    "improve",
+   "india",
    "reuters",
    "security",
-   "sign"
+   "sign",
+   "trade"
   ],
   "first_seen": "2026-12-02T07:44:06.125299+00:00",
-  "last_seen": "2026-12-02T07:44:06.125299+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Chile, US sign agreement to improve border security - Reuters"
  },
  {
@@ -37819,7 +37851,7 @@
    "womanizer"
   ],
   "first_seen": "2026-12-02T07:44:06.125299+00:00",
-  "last_seen": "2026-12-13T01:54:11.653255+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "TurboTax Full Service Coupons This December 2026"
  },
  {
@@ -40045,6 +40077,7 @@
    "december",
    "discounts",
    "dyson",
+   "groupon",
    "nike",
    "norton",
    "off",
@@ -40053,7 +40086,7 @@
    "steelseries"
   ],
   "first_seen": "2026-12-02T07:44:06.125299+00:00",
-  "last_seen": "2026-12-08T21:50:02.019887+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Norton Coupon Codes: Up to 58% Off"
  },
  {
@@ -40097,15 +40130,19 @@
   "tokens": [
    "2026",
    "code",
+   "coupon",
    "december",
    "discount",
+   "hardwear",
+   "motorola",
+   "mountain",
    "off",
    "offers",
    "petlibro",
    "reebok"
   ],
   "first_seen": "2026-12-02T07:44:06.125299+00:00",
-  "last_seen": "2026-12-13T01:54:11.653255+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Petlibro Offers: 30% Off in December 2026"
  },
  {
@@ -47713,17 +47750,22 @@
  },
  {
   "tokens": [
+   "150",
+   "2028",
    "bbc",
    "britain",
    "extend",
+   "household",
+   "levy",
    "licence",
+   "replace",
    "reuters",
    "streaming",
    "users",
    "warns"
   ],
   "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-04T18:51:03.225499+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "US warns Britain not to extend BBC TV licence to streaming users - Reuters"
  },
  {
@@ -51065,6 +51107,7 @@
  },
  {
   "tokens": [
+   "amendments",
    "bill",
    "carney's",
    "criticism",
@@ -51074,10 +51117,12 @@
    "key",
    "major",
    "passes",
-   "projects"
+   "projects",
+   "senate",
+   "without"
   ],
   "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-04T18:51:03.225499+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Carney's key major projects bill passes House despite heavy criticism"
  },
  {
@@ -60256,16 +60301,21 @@
    "attack",
    "barrick",
    "bodies",
+   "civilians",
+   "days",
    "flown",
    "foreigners",
    "karachi",
+   "kill",
    "killed",
+   "militants",
    "mine",
    "pakistan",
-   "reuters"
+   "reuters",
+   "soldier"
   ],
   "first_seen": "2026-12-07T23:41:04.184835+00:00",
-  "last_seen": "2026-12-07T23:41:04.184835+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Bodies of foreigners killed in Barrick mine attack in Pakistan flown to Karachi - Reuters"
  },
  {
@@ -69746,12 +69796,16 @@
    "2026",
    "backpacks",
    "best",
+   "deals",
    "laptop",
+   "myself",
+   "tested",
    "travel",
+   "winners",
    "work"
   ],
   "first_seen": "2026-12-08T21:50:02.019887+00:00",
-  "last_seen": "2026-12-08T21:50:02.019887+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "The Best Laptop Backpacks for Work, Travel, and More (2026)"
  },
  {
@@ -72175,7 +72229,7 @@
    "worsening"
   ],
   "first_seen": "2026-12-10T00:41:47.322821+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Record greening, worsening ocean acidification. Here's what's in the 2026 Arctic Report Card"
  },
  {
@@ -73283,9 +73337,12 @@
  },
  {
   "tokens": [
+   "approves",
    "bank",
+   "expansion",
    "israel",
    "next",
+   "occupied",
    "powers",
    "settlement",
    "smotrich",
@@ -73293,7 +73350,7 @@
    "west"
   ],
   "first_seen": "2026-12-10T00:41:47.322821+00:00",
-  "last_seen": "2026-12-10T00:41:47.322821+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Israel may strip Smotrich\u2019s West Bank settlement powers; what\u2019s next?"
  },
  {
@@ -82537,7 +82594,7 @@
    "trade"
   ],
   "first_seen": "2026-12-12T03:06:28.549922+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Brazil leading opposition to US energy, trade proposals at G20 - Reuters"
  },
  {
@@ -88173,7 +88230,7 @@
    "world"
   ],
   "first_seen": "2026-12-13T01:54:11.653255+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump"
  },
  {
@@ -89812,13 +89869,15 @@
   "tokens": [
    "best",
    "bunch",
+   "cases",
    "protectors",
    "screen",
+   "several",
    "switch",
    "tested"
   ],
   "first_seen": "2026-12-13T01:54:11.653255+00:00",
-  "last_seen": "2026-12-13T01:54:11.653255+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "I tested a bunch of Switch 2 screen protectors, and these are the best"
  },
  {
@@ -91788,6 +91847,7 @@
    "cosw",
    "etf",
    "latest",
+   "mars",
    "municipal",
    "opportunistic",
    "price",
@@ -91795,11 +91855,13 @@
    "rmop",
    "rockefeller",
    "roundhill",
+   "space",
    "stock",
+   "technology",
    "weeklypay"
   ],
   "first_seen": "2026-12-14T01:39:35.958456+00:00",
-  "last_seen": "2026-12-14T01:39:35.958456+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Roundhill COST WeeklyPay ETF (COSW.N) | Stock Price & Latest News - Reuters"
  },
  {
@@ -93333,7 +93395,7 @@
    "safeguards"
   ],
   "first_seen": "2026-12-14T01:39:35.958456+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Raimondo blasts Lutnick over chip export controls: \u2018China\u2019s laughing at us\u2019"
  },
  {
@@ -94369,7 +94431,7 @@
    "year"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Dollar at one-year high; pressure ahead from central bank rate moves - Reuters"
  },
  {
@@ -95149,19 +95211,26 @@
  },
  {
   "tokens": [
+   "afd",
    "anhalt",
    "broadcaster",
+   "broadcasting",
+   "dismantle",
    "exit",
    "far",
    "german",
    "government",
    "moves",
    "public",
+   "reuters",
    "right",
-   "saxony"
+   "saxony",
+   "secures",
+   "state",
+   "vote"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-15T07:27:05.448046+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Saxony-Anhalt\u2019s far-right government moves to exit German public broadcaster"
  },
  {
@@ -95663,7 +95732,7 @@
    "sources"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say"
  },
  {
@@ -96266,7 +96335,7 @@
    "venezuela"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Delcy Rodriguez announces Venezuela\u2019s \u2018largest\u2019 presidential pardon"
  },
  {
@@ -96771,7 +96840,7 @@
    "years"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Canadian bird declared extinct for 1st time in 100 years"
  },
  {
@@ -97329,19 +97398,24 @@
    "agent",
    "alex",
    "aurora",
+   "border",
    "charged",
    "death",
    "degree",
    "immigration",
+   "killing",
    "man",
    "murder",
+   "patrol",
    "pretti",
+   "reuters",
    "second",
+   "shooting",
    "shot",
    "woman"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Man charged with second-degree murder after death of woman in Aurora"
  },
  {
@@ -99349,7 +99423,7 @@
    "win"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "G20 takeaways: A win for Russia, a warm welcome for Xi and little progress on AI - Reuters"
  },
  {
@@ -99377,13 +99451,17 @@
    "foreign",
    "foreigners",
    "huang",
+   "jensen",
+   "lawmakers",
    "nationals",
    "nvidia",
+   "nvidia's",
    "reuters",
+   "revealed",
    "sources"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say - Reuters"
  },
  {
@@ -99396,7 +99474,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Trump, Xi and Europeans differ over global AI rules - Reuters"
  },
  {
@@ -99416,7 +99494,7 @@
    "york"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "US fires six air traffic controllers for timecard fraud, including two in New York after deadly crash - Reuters"
  },
  {
@@ -99433,10 +99511,11 @@
    "ukraine's",
    "war",
    "willing",
-   "zelenskiy"
+   "zelenskiy",
+   "zelenskyy"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "EXCLUSIVE: Zelenskiy says he would be willing to step down if Russia ends the war - Reuters"
  },
  {
@@ -99453,7 +99532,7 @@
    "stabilizing"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Report finds nearly 18,000 people received MAID in 2025, annual number may be stabilizing"
  },
  {
@@ -99472,7 +99551,7 @@
    "world"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "World leaders chart own course, expose rifts with Trump at G20 - Reuters"
  },
  {
@@ -99491,7 +99570,7 @@
    "yields"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Stocks fall with energy shares, US Treasury yields dip - Reuters"
  },
  {
@@ -99504,7 +99583,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Trump says he spoke to China's Xi about Nvidia's Huang - Reuters"
  },
  {
@@ -99522,7 +99601,7 @@
    "year"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Billions in federal spending planned for last fiscal year didn't happen: budget watchdog"
  },
  {
@@ -99556,7 +99635,7 @@
    "sues"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Michigan sues Meta over allegedly profiting from scam advertisements - Reuters"
  },
  {
@@ -99570,7 +99649,7 @@
    "sway"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Greer says Brazil-Canada-Mexico pact will not sway US - Reuters"
  },
  {
@@ -99587,7 +99666,7 @@
    "three"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Three Salvadoran soldiers killed in Haiti gang raid - Reuters"
  },
  {
@@ -99602,7 +99681,7 @@
    "reuters"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters"
  },
  {
@@ -99617,7 +99696,7 @@
    "semafor"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports - Reuters"
  },
  {
@@ -99633,7 +99712,7 @@
    "way"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Indigenous leaders say former PM Paul Martin paved way for changed relations"
  },
  {
@@ -99649,7 +99728,7 @@
    "senators"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters"
  },
  {
@@ -99686,7 +99765,7 @@
    "strong"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Prepare for major cyberattacks with strong passwords, offline backups, cash on hand, says federal government"
  },
  {
@@ -99704,7 +99783,7 @@
    "warns"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Canada's enemies are escalating AI cyberattacks, posing a national security threat, intelligence agency warns"
  },
  {
@@ -99737,7 +99816,7 @@
    "zelensky"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
  },
  {
@@ -99792,7 +99871,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "BBC lawyers to question Trump under oath next month in defamation case"
  },
  {
@@ -99804,6 +99883,7 @@
    "during",
    "fatal",
    "federal",
+   "g20",
    "ice",
    "immigration",
    "minneapolis",
@@ -99811,10 +99891,11 @@
    "officer",
    "pretti",
    "shooting",
+   "takeaways",
    "wrap"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "U.S. federal officer charged in fatal shooting of Alex Pretti during ICE crackdown in Minneapolis"
  },
  {
@@ -99901,7 +99982,7 @@
    "war"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Ukraine and Russia swap 500 POWs each in first day of major exchange - Reuters"
  },
  {
@@ -99917,7 +99998,7 @@
    "violates"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Russian 'indoctrination' of Ukrainian children violates international law, UN probe says - Reuters"
  },
  {
@@ -99935,7 +100016,7 @@
    "tanks"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "House GOP revolt tanks bid to advance defense policy bill"
  },
  {
@@ -99951,7 +100032,7 @@
    "study"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Ottawa funds engineering study to help Algoma Steel pivot away from U.S."
  },
  {
@@ -99988,7 +100069,7 @@
    "rejected"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Grand jury refused to indict Comey in classified leak case, prosecutor says"
  },
  {
@@ -100005,7 +100086,7 @@
    "windsor"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Carney says Stellantis deal preserves 7,000 jobs despite Windsor production pause"
  },
  {
@@ -100041,7 +100122,7 @@
    "women"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "'Incapacitating pain': French women report tear gas disrupts menstrual cycles - Reuters"
  },
  {
@@ -100107,7 +100188,7 @@
    "show"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Rubio defends Russia engagement after photos show chat with Lavrov - Reuters"
  },
  {
@@ -100159,6 +100240,7 @@
  },
  {
   "tokens": [
+   "abuse",
    "accusing",
    "actor",
    "against",
@@ -100166,13 +100248,16 @@
    "charges",
    "child",
    "contact",
+   "file",
    "him",
+   "prosecutors",
    "refiled",
+   "sex",
    "sexual",
    "timothy"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Charges refiled against actor Timothy Busfield accusing him of sexual contact with a child"
  },
  {
@@ -100186,7 +100271,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "G20 exposes rifts between Trump and allies on Russia"
  },
  {
@@ -100203,7 +100288,7 @@
    "year"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Bombardier's Montreal workers approve five-year deal after two rejections - Reuters"
  },
  {
@@ -100231,7 +100316,7 @@
    "towards"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams"
  },
  {
@@ -100248,7 +100333,7 @@
    "they"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse"
  },
  {
@@ -100267,7 +100352,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Grand jury rejects Trump DOJ move to charge Comey over alleged leak, source says - Reuters"
  },
  {
@@ -100325,7 +100410,7 @@
    "without"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "\u2018Another tone-deaf decision\u2019: Temper Trap says Albanese used hit song without permission to promote AI agenda"
  },
  {
@@ -100371,6 +100456,7 @@
    "apology",
    "family",
    "faqiri",
+   "guards",
    "hasn't",
    "jail",
    "killed",
@@ -100381,7 +100467,7 @@
    "years"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Soleiman Faqiri was killed in an Ontario jail 10 years ago. His family hasn't received so much as an apology"
  },
  {
@@ -100450,16 +100536,21 @@
  },
  {
   "tokens": [
+   "attend",
    "begin",
+   "envoys",
    "exchange",
+   "kushner",
    "largest",
    "prisoner",
    "russia",
+   "swap",
    "ukraine",
-   "war"
+   "war",
+   "witkoff"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Russia and Ukraine begin largest prisoner exchange of the war"
  },
  {
@@ -100495,7 +100586,7 @@
    "zealanders"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks"
  },
  {
@@ -100546,7 +100637,7 @@
    "rights"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "BYD challenges design rights to JLR's Defender in UK court - Reuters"
  },
  {
@@ -100710,7 +100801,7 @@
    "whatsapp"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp"
  },
  {
@@ -100879,7 +100970,7 @@
    "watch"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap"
  },
  {
@@ -101105,7 +101196,7 @@
    "violence"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "New Israeli foreign minister promises to crack down on settler violence"
  },
  {
@@ -101141,7 +101232,7 @@
    "transport"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Transport Canada loosens rules for northern airlines, allowing longer shifts for pilots"
  },
  {
@@ -101158,7 +101249,7 @@
    "watch"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "WATCH: Rubio says his chat with Russian Foreign Minister Lavrov was 'mostly casual and social'"
  },
  {
@@ -101175,7 +101266,7 @@
    "won't"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Supreme Court won't intervene in lawsuit over Washington state's trans athlete rules"
  },
  {
@@ -101206,7 +101297,7 @@
    "write"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "\"Gazillion dollar question\": Inside Dems' messy fight over who will write the rules on AI"
  },
  {
@@ -101238,7 +101329,7 @@
    "three"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders"
  },
  {
@@ -101251,7 +101342,7 @@
    "valued"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Cash cow? Halter\u2019s smart collars now have it valued at $5.3B"
  },
  {
@@ -101266,7 +101357,7 @@
    "trump's"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Carney joins Brazil and Mexico to take on Trump's trade aggression"
  },
  {
@@ -101282,7 +101373,7 @@
    "trump"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Trump allies race to shield his Lincoln Memorial project from a Democratic roadblock"
  },
  {
@@ -101313,7 +101404,7 @@
    "volunteer"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Elections commissioner charges Liberal volunteer with distributing materials to mislead public"
  },
  {
@@ -101374,7 +101465,7 @@
    "watch"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "WATCH: 'I'm not a corrupt person,' Trump says after not letting a reporter finish her question"
  },
  {
@@ -101449,7 +101540,7 @@
    "war"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "G20 ends with divisions over Russia and Ukraine war on full display"
  },
  {
@@ -101476,7 +101567,7 @@
    "world"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "What Trump's treatment of Russia at G20 signals to the world"
  },
  {
@@ -101492,7 +101583,7 @@
    "tech"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks"
  },
  {
@@ -101538,7 +101629,7 @@
    "youth"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Afghanistan's youth bear physical and emotional scars from decades of war"
  },
  {
@@ -101553,7 +101644,7 @@
    "valuation"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation"
  },
  {
@@ -101853,14 +101944,19 @@
  {
   "tokens": [
    "700",
+   "709",
    "agreement",
+   "ahead",
+   "announces",
+   "christmas",
    "cuba",
    "pardons",
    "prisoners",
+   "releasing",
    "vatican"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Cuba pardons more than 700 prisoners in agreement with Vatican"
  },
  {
@@ -101918,18 +102014,22 @@
  {
   "tokens": [
    "600",
+   "around",
    "atomics",
    "bets",
+   "drone",
    "fleet",
    "general",
    "million",
    "money",
    "production",
    "reaper",
-   "restart"
+   "restart",
+   "resume",
+   "spend"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "General Atomics bets $600 million of its own money to restart Reaper fleet production"
  },
  {
@@ -102036,7 +102136,7 @@
    "weight"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Nvidia is latest to challenge Jev with its first open weight decision model"
  },
  {
@@ -102053,7 +102153,7 @@
    "push"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Estonian defense plan delays ballistic missile push, outlines CV90 future"
  },
  {
@@ -102083,7 +102183,7 @@
    "watchdog"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Laval police officer criminally charged following watchdog investigation"
  },
  {
@@ -102098,7 +102198,7 @@
    "suspect"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Suspect in fatal shooting of U.S law student believed to have fled to England"
  },
  {
@@ -102129,10 +102229,11 @@
    "life",
    "rae",
    "she's",
-   "song"
+   "song",
+   "vi'"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Carly Rae Jepsen says she's a 'late-in-life gamer' after her song gets 'GTA IV' boost"
  },
  {
@@ -102192,7 +102293,7 @@
    "targeting"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "A new kind of cyberattack is targeting coding agents"
  },
  {
@@ -102274,7 +102375,7 @@
    "robot"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Will a cuter robot get physical AI into homes faster?"
  },
  {
@@ -102306,7 +102407,7 @@
    "team"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Scoop: Ro Khanna team privately says Klain will chair 2028 campaign"
  },
  {
@@ -102321,7 +102422,7 @@
    "test"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Pilot program will test firefighting drone aircraft at military bases"
  },
  {
@@ -102355,7 +102456,7 @@
    "warns"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Bank of Canada's Macklem warns AI poses risks to cyber, financial stability"
  },
  {
@@ -102420,7 +102521,7 @@
    "prosecutors"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Minnesota prosecutors charge federal agent in Alex Pretti's killing"
  },
  {
@@ -102436,7 +102537,7 @@
    "won't"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Carney says he won't sign a bad trade deal just to help U.S. auto industry"
  },
  {
@@ -102452,7 +102553,7 @@
    "testifies"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "US Army specialist testifies he committed no crimes in Polymarket bet on Maduro's downfall"
  },
  {
@@ -102463,7 +102564,7 @@
    "take"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "These robot chefs will take your order now"
  },
  {
@@ -102507,7 +102608,7 @@
    "running"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "AI agents are running into a busywork problem"
  },
  {
@@ -102540,7 +102641,7 @@
    "whiting"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "SPACECOM looking to allies to fill \u2018gaps\u2019 in space capabilities: Whiting"
  },
  {
@@ -102607,7 +102708,7 @@
    "yacht"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Rental yacht operators want more freedom to operate in Toronto Harbour. But commercial charter firms say those boats present a safety risk"
  },
  {
@@ -102667,7 +102768,7 @@
    "tape"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Army cuts red tape to speed up international arms deals"
  },
  {
@@ -102741,7 +102842,7 @@
    "work"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "DIU awards Hermeus $921 million for high-speed aircraft work"
  },
  {
@@ -102772,7 +102873,7 @@
    "trapped"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Teams race to rescue at least 50 trapped miners after India coalmine blast"
  },
  {
@@ -102822,7 +102923,7 @@
    "wary"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "FDA approves unproven blood test for multiple cancers; experts wary"
  },
  {
@@ -102868,7 +102969,7 @@
    "security"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Nearly 300 killed in security operation against Haitian gangs in Carrefour"
  },
  {
@@ -102898,7 +102999,7 @@
    "set"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Automatic draft registration set to begin"
  },
  {
@@ -102931,7 +103032,7 @@
    "senate"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "LaNeve\u2019s Army Chief nomination hits Senate roadblock amid bipartisan concerns"
  },
  {
@@ -102964,7 +103065,7 @@
    "replacement"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "General Atomics reopens Reaper production, pushing back on DoD replacement plans"
  },
  {
@@ -103050,7 +103151,7 @@
    "union"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Porter Airlines pilots 'making progress' to avert holiday strike, union says"
  },
  {
@@ -103068,7 +103169,7 @@
    "wing"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Chinese-made Wing Loong III combat drones spotted at Ethiopian air base"
  },
  {
@@ -103223,7 +103324,7 @@
    "venture"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "NATO places $2.7 billion order for Patriot interceptors from RTX, MBDA joint venture"
  },
  {
@@ -103265,7 +103366,7 @@
    "startups"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "A reckoning could be coming for defense startups in 2027"
  },
  {
@@ -103279,7 +103380,7 @@
    "product"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Hegseth announces 8 Drone Dominance pathways and product lines"
  },
  {
@@ -103304,7 +103405,7 @@
    "planning"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "What Democrats are planning next on the Epstein files"
  },
  {
@@ -103381,7 +103482,7 @@
    "stirs"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Israel's new PM Eisenkot stirs hopes, reservations across the region"
  },
  {
@@ -103395,7 +103496,7 @@
    "trainer"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Australia issues fresh RFI for lead-in fighter trainer"
  },
  {
@@ -103412,7 +103513,7 @@
    "warp"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge"
  },
  {
@@ -103596,7 +103697,7 @@
    "march"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Congress kicked the budget fight to March. Here\u2019s what to know."
  },
  {
@@ -103613,7 +103714,7 @@
    "woes"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Wikipedia\u2019s AI woes: Hardware demand triples costs, while scraping strains servers"
  },
  {
@@ -103730,7 +103831,7 @@
    "music"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Google announces Lyria 4 music AI with more \"creative control\""
  },
  {
@@ -103815,7 +103916,7 @@
    "unlawful"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "24 states challenge Trump admin's \"unlawful power grab\" over sports gambling"
  },
  {
@@ -103906,7 +104007,7 @@
    "work"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Neanderthals used ocher to work reindeer hides during the last Ice Age"
  },
  {
@@ -103934,7 +104035,7 @@
    "rattle"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "DHS hunts aging encryption as AI advances rattle officials"
  },
  {
@@ -103994,7 +104095,7 @@
    "threats"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Canada launches cybersecurity action plan amid AI threats"
  },
  {
@@ -104047,7 +104148,7 @@
    "satellite"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "The satellite launch market is broken\u2014how might we fix it?"
  },
  {
@@ -104089,7 +104190,7 @@
    "trade"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Will tougher EU trade rules change Southeast Asia?"
  },
  {
@@ -104103,7 +104204,7 @@
    "trailer"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "A majestic Aslan is front and center in new Magician's Nephew trailer"
  },
  {
@@ -104192,7 +104293,7 @@
    "vacuum"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Serbia deals with aftermath of Baric disaster in a power vacuum"
  },
  {
@@ -104226,7 +104327,7 @@
    "year"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Halter Corrals $255M For AI-Powered Cattle Collars In Year\u2019s Largest Agtech Deal"
  },
  {
@@ -104260,7 +104361,7 @@
    "tesla"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Tesla Driver Assistance Gets the Green Light in Europe\u2014With a More Honest Name"
  },
  {
@@ -104299,15 +104400,18 @@
   "tokens": [
    "begins",
    "deal",
+   "economy",
    "firms",
    "india",
    "indian",
    "real",
+   "stake",
    "test",
-   "trade"
+   "trade",
+   "what's"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "India-EU trade deal: The real test begins for Indian firms"
  },
  {
@@ -104339,7 +104443,7 @@
    "tsx"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "TSX-listed supply chain software firm Tecsys to go private in $897-million deal"
  },
  {
@@ -104385,7 +104489,7 @@
    "warrantless"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Kash Patel Can Thank Democrats If Congress Renews the FBI\u2019s Warrantless Spying"
  },
  {
@@ -104403,7 +104507,7 @@
    "moves"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Civil liberties advocates say Canada is making \u201cgenerational mistake\u201d as Bill C-22 moves to become law"
  },
  {
@@ -104418,7 +104522,7 @@
    "talk"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "\u2018Good for Her\u2019: Ro\u2019s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s"
  },
  {
@@ -104431,7 +104535,7 @@
    "science"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Science Corp. Is Making a \u2018Living\u2019 Brain Implant"
  },
  {
@@ -104458,7 +104562,7 @@
    "sutton"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Richard Sutton to lead new $9-million agentic AI research consortium"
  },
  {
@@ -104472,7 +104576,7 @@
    "realists"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Realists at Odds: The Greatest Family Feud in International Affairs"
  },
  {
@@ -104501,7 +104605,7 @@
    "thin"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Stretched Thin: Iran, Readiness, and the First Island Chain"
  },
  {
@@ -104728,5 +104832,4478 @@
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
   "last_seen": "2026-12-16T04:41:14.430705+00:00",
   "headline": "Under Prabowo, Indonesia\u2019s Foreign Policy is Failing"
+ },
+ {
+  "tokens": [
+   "allow",
+   "billion",
+   "exclusive",
+   "ftc",
+   "google",
+   "let",
+   "mode",
+   "off",
+   "opt",
+   "pay",
+   "reuters",
+   "schools",
+   "search",
+   "settlement",
+   "switch",
+   "tool",
+   "using"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement - Reuters"
+ },
+ {
+  "tokens": [
+   "airport",
+   "closer",
+   "measures",
+   "ottawa",
+   "oversight",
+   "privatization",
+   "reality",
+   "tables"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Airport privatization closer to reality after Ottawa tables new oversight measures"
+ },
+ {
+  "tokens": [
+   "83m",
+   "administration",
+   "against",
+   "agrees",
+   "appeal",
+   "carroll",
+   "case",
+   "court",
+   "hear",
+   "jean",
+   "loss",
+   "million",
+   "reuters",
+   "supreme",
+   "trump",
+   "trump's",
+   "verdict",
+   "won",
+   "writer"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case"
+ },
+ {
+  "tokens": [
+   "'hallmarks",
+   "consulate",
+   "csis",
+   "head",
+   "iran",
+   "shootings",
+   "synagogue",
+   "toronto",
+   "tradecraft"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Toronto synagogue, U.S. Consulate shootings have 'hallmarks of Iran tradecraft,' says CSIS head"
+ },
+ {
+  "tokens": [
+   "000",
+   "gaze",
+   "kushner",
+   "prisoners",
+   "reuters",
+   "russia",
+   "swap",
+   "ukraine",
+   "witkoff"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner - Reuters"
+ },
+ {
+  "tokens": [
+   "additional",
+   "banks",
+   "bid",
+   "credit",
+   "exclusive",
+   "faces",
+   "openai",
+   "resistance",
+   "reuters",
+   "sources"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "EXCLUSIVE: OpenAI faces resistance from banks in bid for additional credit, sources say - Reuters"
+ },
+ {
+  "tokens": [
+   "agent",
+   "alex",
+   "arrest",
+   "charged",
+   "death",
+   "himself",
+   "immigration",
+   "minnesota",
+   "officer",
+   "pretti's",
+   "see",
+   "seeks",
+   "turns",
+   "waits"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Minnesota seeks arrest of immigration agent charged over Alex Pretti's death"
+ },
+ {
+  "tokens": [
+   "attacks",
+   "crude",
+   "draw",
+   "east",
+   "middle",
+   "oil",
+   "prices",
+   "reuters",
+   "rise",
+   "stock",
+   "tanker"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Oil prices rise more than 2% on US crude stock draw, Middle East tanker attacks - Reuters"
+ },
+ {
+  "tokens": [
+   "administration",
+   "cuba",
+   "even",
+   "happening",
+   "pressure",
+   "ramps",
+   "reuters",
+   "talks",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cuba says no talks happening with US even as Trump administration ramps up pressure - Reuters"
+ },
+ {
+  "tokens": [
+   "anti",
+   "backs",
+   "ballistic",
+   "macron",
+   "missile",
+   "progress",
+   "rebuke",
+   "reuters",
+   "touts",
+   "trump",
+   "zelenskiy"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress - Reuters"
+ },
+ {
+  "tokens": [
+   "heavy",
+   "india's",
+   "join",
+   "oil",
+   "ongc",
+   "project",
+   "reliance",
+   "repsol",
+   "reuters",
+   "sources",
+   "venezuela"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "India's Reliance to join Repsol, ONGC in heavy oil project in Venezuela, sources say - Reuters"
+ },
+ {
+  "tokens": [
+   "200",
+   "200m",
+   "california",
+   "chips",
+   "discover",
+   "estimated",
+   "fleeing",
+   "found",
+   "million",
+   "nvidia",
+   "police",
+   "pursuing",
+   "stolen",
+   "tractor",
+   "trailer",
+   "trailers",
+   "trucks",
+   "two",
+   "worth"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Over $200m worth of stolen Nvidia chips found in two trucks in California"
+ },
+ {
+  "tokens": [
+   "charges",
+   "china",
+   "chip",
+   "daughter",
+   "engineer",
+   "espionage",
+   "jails",
+   "korean",
+   "reuters",
+   "south",
+   "years"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "China jails South Korean chip engineer for 8 years on espionage charges, daughter says - Reuters"
+ },
+ {
+  "tokens": [
+   "abandoned",
+   "door",
+   "fifa",
+   "independent",
+   "investment",
+   "plan",
+   "reuters",
+   "review",
+   "slams"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "FIFA slams door on independent review of abandoned investment plan - Reuters"
+ },
+ {
+  "tokens": [
+   "2026",
+   "acquisitions",
+   "boosted",
+   "canada",
+   "canadian",
+   "crude",
+   "gas",
+   "high",
+   "mergers",
+   "oil",
+   "policy",
+   "prices",
+   "reuters",
+   "shifts",
+   "surged",
+   "surges"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters"
+ },
+ {
+  "tokens": [
+   "differences",
+   "display",
+   "full",
+   "g20",
+   "leaders",
+   "put",
+   "summit",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "G20 leaders put differences with Trump on full display at summit"
+ },
+ {
+  "tokens": [
+   "400",
+   "erdogan",
+   "indonesia",
+   "offloading",
+   "russia",
+   "systems",
+   "talks",
+   "turkey",
+   "turkiye"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Erdogan says Turkey in talks with Indonesia, Russia over offloading S-400"
+ },
+ {
+  "tokens": [
+   "chatgpt",
+   "computer",
+   "let",
+   "openai's",
+   "reuters",
+   "run",
+   "skydive"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer? - Reuters"
+ },
+ {
+  "tokens": [
+   "decision",
+   "duterte's",
+   "impeachment",
+   "judges",
+   "philippine",
+   "reach",
+   "reuters",
+   "trial"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "How will judges reach a decision in Philippine VP Duterte's impeachment trial? - Reuters"
+ },
+ {
+  "tokens": [
+   "'low",
+   "anger",
+   "feeds",
+   "france",
+   "hit",
+   "protest",
+   "reuters",
+   "trap'",
+   "wage"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "How a 'low-wage trap' feeds anger in protest-hit France - Reuters"
+ },
+ {
+  "tokens": [
+   "artillery",
+   "fire",
+   "four",
+   "hits",
+   "israeli",
+   "killed",
+   "nepal",
+   "peacekeepers",
+   "post",
+   "southern",
+   "syria",
+   "three"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says"
+ },
+ {
+  "tokens": [
+   "american",
+   "chinese",
+   "demand",
+   "four",
+   "giants",
+   "independent",
+   "oversight",
+   "reuters",
+   "safety",
+   "states",
+   "sue"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Four US states sue American, Chinese AI giants, demand independent safety oversight - Reuters"
+ },
+ {
+  "tokens": [
+   "canada",
+   "cuts",
+   "fibroids",
+   "hope",
+   "offers",
+   "patients",
+   "procedure",
+   "quick",
+   "recovery",
+   "uterine"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "No cuts, quick recovery: Procedure new to Canada offers hope to patients with uterine fibroids"
+ },
+ {
+  "tokens": [
+   "against",
+   "alabama",
+   "court",
+   "fight",
+   "map",
+   "republicans",
+   "reuters",
+   "ruling",
+   "supreme",
+   "throws",
+   "voting"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US Supreme Court throws out ruling against Alabama Republicans in voting map fight - Reuters"
+ },
+ {
+  "tokens": [
+   "action",
+   "effect",
+   "epstein",
+   "files",
+   "law",
+   "midnight",
+   "release",
+   "requiring",
+   "reuters",
+   "takes",
+   "trump",
+   "without"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Law requiring release of Epstein files takes effect at midnight without Trump action - Reuters"
+ },
+ {
+  "tokens": [
+   "across",
+   "american",
+   "asia",
+   "clock",
+   "market",
+   "reuters",
+   "round",
+   "rumbles",
+   "slow",
+   "starts",
+   "stock",
+   "trading"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Round-the-clock US stock trading starts slow, but American market rumbles across Asia - Reuters"
+ },
+ {
+  "tokens": [
+   "family",
+   "harry",
+   "holidays",
+   "meghan",
+   "photo",
+   "prince",
+   "relaxed",
+   "share"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Prince Harry and Meghan share relaxed family photo for the holidays"
+ },
+ {
+  "tokens": [
+   "baby",
+   "charged",
+   "couple",
+   "florida",
+   "kills",
+   "nursery",
+   "pet",
+   "raccoon"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Florida couple charged after pet raccoon kills baby at nursery"
+ },
+ {
+  "tokens": [
+   "growing",
+   "homeless",
+   "housing",
+   "inside",
+   "makeshift",
+   "montreal's",
+   "population",
+   "shelters"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Inside the makeshift shelters housing Montreal's growing homeless population"
+ },
+ {
+  "tokens": [
+   "agree",
+   "avengers",
+   "doomsday",
+   "franchise",
+   "hyped",
+   "marvel's",
+   "pan",
+   "reunion",
+   "reviews",
+   "tired"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Avengers: Doomsday reviews are out, and most agree the franchise is tired"
+ },
+ {
+  "tokens": [
+   "bets",
+   "choppy",
+   "fed",
+   "hike",
+   "inches",
+   "linger",
+   "rebound",
+   "reuters",
+   "trade",
+   "wall",
+   "wobbles"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger - Reuters"
+ },
+ {
+  "tokens": [
+   "butterflies",
+   "mexico",
+   "monarch",
+   "wintering"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Wintering monarch butterflies in Mexico"
+ },
+ {
+  "tokens": [
+   "carney",
+   "cyberattacks",
+   "fields",
+   "possible",
+   "questions",
+   "trade",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Carney fields questions about Trump, trade and possible cyberattacks"
+ },
+ {
+  "tokens": [
+   "adaptation",
+   "company",
+   "game",
+   "get",
+   "made",
+   "media",
+   "midnight",
+   "montreal",
+   "obamas'",
+   "south"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Montreal-made game South of Midnight to get TV adaptation by the Obamas' media company"
+ },
+ {
+  "tokens": [
+   "blast",
+   "coal",
+   "fade",
+   "hopes",
+   "india",
+   "mine",
+   "reuters",
+   "rises",
+   "survivors",
+   "toll"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "India coal mine blast toll rises to 18, hopes of survivors fade - Reuters"
+ },
+ {
+  "tokens": [
+   "copyright",
+   "mean",
+   "office",
+   "power",
+   "reuters",
+   "trump's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What does Trump's new power over the Copyright Office mean for AI? - Reuters"
+ },
+ {
+  "tokens": [
+   "000",
+   "190",
+   "cancer",
+   "display",
+   "light",
+   "stop",
+   "won"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cancer won\u2019t stop his 190,000-light display"
+ },
+ {
+  "tokens": [
+   "'racist'",
+   "anti",
+   "arabs",
+   "attacks",
+   "condemns",
+   "government",
+   "israel",
+   "protest"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest"
+ },
+ {
+  "tokens": [
+   "data",
+   "dollar",
+   "fed",
+   "fresh",
+   "hawkish",
+   "highs",
+   "projections",
+   "reuters",
+   "scales"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Dollar scales new highs on hawkish Fed projections, fresh US data - Reuters"
+ },
+ {
+  "tokens": [
+   "banker",
+   "bribing",
+   "ghanaian",
+   "goldman",
+   "jailed",
+   "officials",
+   "sachs",
+   "years"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Ex-Goldman Sachs banker jailed for 10 years in US for bribing Ghanaian officials"
+ },
+ {
+  "tokens": [
+   "accuses",
+   "aligned",
+   "banks",
+   "businesses",
+   "debanking",
+   "department",
+   "justice",
+   "live",
+   "major",
+   "president",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US justice department accuses major banks of \u2018debanking\u2019 Trump and businesses aligned with president \u2013 live"
+ },
+ {
+  "tokens": [
+   "bring",
+   "burnham",
+   "laws",
+   "light",
+   "lobbying",
+   "mandelson",
+   "scandal",
+   "shine"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Burnham to bring in laws to shine light on lobbying after Mandelson scandal"
+ },
+ {
+  "tokens": [
+   "cybersecurity",
+   "hit",
+   "homebase",
+   "incident",
+   "range",
+   "wilko"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The Range, Homebase and Wilko hit by cybersecurity incident"
+ },
+ {
+  "tokens": [
+   "assaulting",
+   "former",
+   "found",
+   "guilty",
+   "labour",
+   "member",
+   "parliament",
+   "sexually",
+   "staff"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Former Labour MP found guilty of sexually assaulting parliament staff member"
+ },
+ {
+  "tokens": [
+   "attack",
+   "congress",
+   "grill",
+   "hate",
+   "mosque",
+   "musk",
+   "speech",
+   "surge",
+   "urged"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Congress urged to grill Musk over surge in hate speech on X after mosque attack"
+ },
+ {
+  "tokens": [
+   "500m",
+   "life",
+   "old",
+   "penis",
+   "reveals",
+   "tree",
+   "worm",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What the 500m-year-old \u2018penis worm\u2019 reveals about the tree of life"
+ },
+ {
+  "tokens": [
+   "attend",
+   "auschwitz",
+   "criticised",
+   "france's",
+   "national",
+   "plan",
+   "rally",
+   "survivor",
+   "tribute"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor"
+ },
+ {
+  "tokens": [
+   "ban",
+   "bought",
+   "democrats",
+   "electric",
+   "gloves",
+   "ice",
+   "push",
+   "senate",
+   "shock"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Senate Democrats push for ban on electric shock gloves bought by ICE"
+ },
+ {
+  "tokens": [
+   "anxiety",
+   "existential",
+   "fears",
+   "layoff",
+   "moves",
+   "reuters",
+   "worries"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "AI anxiety moves from layoff worries to existential fears - Reuters"
+ },
+ {
+  "tokens": [
+   "albanian",
+   "fisher",
+   "jailed",
+   "people",
+   "smuggle",
+   "trying"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Albanian fisher jailed for trying to smuggle 17 people into UK"
+ },
+ {
+  "tokens": [
+   "150",
+   "bbc",
+   "better",
+   "fee",
+   "licence",
+   "off",
+   "scrambles",
+   "universal",
+   "work"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "BBC scrambles to work out if it will be better off with new \u00a3150 universal licence fee"
+ },
+ {
+  "tokens": [
+   "blue",
+   "bucket",
+   "gallon",
+   "viral",
+   "weekend",
+   "went",
+   "yep"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket"
+ },
+ {
+  "tokens": [
+   "developed",
+   "free",
+   "historic",
+   "india",
+   "opens",
+   "pivot",
+   "policy",
+   "reuters",
+   "trade",
+   "world"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "India opens to free trade with developed world in historic policy pivot - Reuters"
+ },
+ {
+  "tokens": [
+   "'internal",
+   "deal",
+   "interim",
+   "minister",
+   "reached",
+   "trade",
+   "work'"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "U.S. has 'internal work' to do before interim trade deal can be reached, minister says"
+ },
+ {
+  "tokens": [
+   "agrees",
+   "armani",
+   "essilorluxottica",
+   "founder's",
+   "fulfilling",
+   "l'oreal",
+   "reuters",
+   "sell",
+   "stakes",
+   "wishes"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Fulfilling founder's wishes, Armani agrees to sell stakes to L'Oreal and EssilorLuxottica - Reuters"
+ },
+ {
+  "tokens": [
+   "dollar",
+   "fade",
+   "hopes",
+   "rally",
+   "reuters",
+   "santa",
+   "shines",
+   "stocks",
+   "wobble",
+   "world"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "World stocks wobble as Santa rally hopes fade, dollar shines - Reuters"
+ },
+ {
+  "tokens": [
+   "2027",
+   "china",
+   "enters",
+   "hand",
+   "reuters",
+   "rumble",
+   "tensions",
+   "trade",
+   "upper"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "China enters 2027 with upper hand as US trade tensions rumble on - Reuters"
+ },
+ {
+  "tokens": [
+   "abuse",
+   "child",
+   "former",
+   "haiti",
+   "jailed",
+   "missionary",
+   "ohio",
+   "sexual",
+   "years"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti"
+ },
+ {
+  "tokens": [
+   "dominica",
+   "extend",
+   "heads",
+   "looks",
+   "polls",
+   "premiership",
+   "reuters",
+   "skerrit",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Dominica heads to polls as Skerrit looks to extend 22-year premiership - Reuters"
+ },
+ {
+  "tokens": [
+   "2027",
+   "confidence",
+   "drops",
+   "economy",
+   "falls",
+   "frozen",
+   "homebuilders",
+   "housing",
+   "impact",
+   "low",
+   "market",
+   "sentiment",
+   "warn",
+   "warning",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US homebuilders\u2019 confidence falls to 15-year low in warning for 2027 economy"
+ },
+ {
+  "tokens": [
+   "fined",
+   "mouths",
+   "old",
+   "pupils",
+   "shut",
+   "six",
+   "swedish",
+   "taping",
+   "teacher",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Swedish teacher fined for taping shut mouths of six-year-old pupils"
+ },
+ {
+  "tokens": [
+   "carney",
+   "conference",
+   "end",
+   "holds",
+   "mark",
+   "minister",
+   "prime",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Prime Minister Mark Carney holds year-end news conference"
+ },
+ {
+  "tokens": [
+   "inadvertently",
+   "israel",
+   "kills",
+   "peacekeepers",
+   "southern",
+   "strike",
+   "syria",
+   "two"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria"
+ },
+ {
+  "tokens": [
+   "congress",
+   "controlled",
+   "democrat",
+   "house",
+   "trump",
+   "white"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What can a Democrat-controlled Congress do with Trump in the White House?"
+ },
+ {
+  "tokens": [
+   "billing",
+   "bundle",
+   "it's",
+   "jan",
+   "joy",
+   "maternity",
+   "starts",
+   "system"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "A new maternity billing system starts Jan. 1 and it's no bundle of joy"
+ },
+ {
+  "tokens": [
+   "call",
+   "civil",
+   "diplomats",
+   "release",
+   "role",
+   "sudan",
+   "uae",
+   "war"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "UK diplomats call for release of UN report on UAE\u2019s role in Sudan civil war"
+ },
+ {
+  "tokens": [
+   "'agonising",
+   "bengal",
+   "families",
+   "india's",
+   "miners",
+   "trapped",
+   "wait'",
+   "west"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "'Agonising wait' for families of miners trapped in India's West Bengal"
+ },
+ {
+  "tokens": [
+   "bowman",
+   "closely",
+   "clues",
+   "fed's",
+   "inflation",
+   "interest",
+   "move",
+   "next",
+   "rate",
+   "reuters",
+   "watching"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Fed's Bowman closely watching inflation for clues on next interest rate move - Reuters"
+ },
+ {
+  "tokens": [
+   "depression",
+   "drug",
+   "jump",
+   "late",
+   "reuters",
+   "shares",
+   "stage",
+   "succeeds",
+   "trial",
+   "xenon"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Xenon depression drug succeeds in late-stage trial, shares jump - Reuters"
+ },
+ {
+  "tokens": [
+   "any",
+   "country",
+   "happened",
+   "macron",
+   "peace",
+   "rebuke",
+   "trump",
+   "ukraine",
+   "wants"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\u2018If any country wants peace, it is Ukraine,\u2019 says Macron in rebuke to Trump \u2013 as it happened"
+ },
+ {
+  "tokens": [
+   "backlash",
+   "boom",
+   "datacentre",
+   "environmental",
+   "fierce",
+   "fuelling",
+   "impact",
+   "proposed"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\u200bThe environmental impact of the proposed datacentre boom is fuelling a fierce backlash"
+ },
+ {
+  "tokens": [
+   "accused",
+   "allegations",
+   "court",
+   "docs",
+   "escort",
+   "extorting",
+   "long",
+   "nhl",
+   "player",
+   "show",
+   "similar",
+   "trail",
+   "vancouver"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "A Vancouver escort was accused of extorting an NHL player. Court docs show a long trail of similar allegations"
+ },
+ {
+  "tokens": [
+   "'racist'",
+   "anti",
+   "crackdown",
+   "eisenkot",
+   "government",
+   "israeli",
+   "protests",
+   "reuters",
+   "turn",
+   "violent",
+   "vows"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent - Reuters"
+ },
+ {
+  "tokens": [
+   "avoid",
+   "bid",
+   "court",
+   "denies",
+   "female",
+   "high",
+   "opponents",
+   "reuters",
+   "school",
+   "supreme",
+   "transgender",
+   "wrestler's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US Supreme Court denies female high school wrestler's bid to avoid transgender opponents - Reuters"
+ },
+ {
+  "tokens": [
+   "2026",
+   "500",
+   "avoid",
+   "benchmark",
+   "bounces",
+   "going",
+   "help",
+   "live",
+   "negative",
+   "stocks",
+   "tech",
+   "tries",
+   "updates"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates"
+ },
+ {
+  "tokens": [
+   "'bill",
+   "democrats'",
+   "jeffries",
+   "laying",
+   "plan",
+   "regulate",
+   "releases",
+   "rights",
+   "technology"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology"
+ },
+ {
+  "tokens": [
+   "ceo",
+   "cyberattack",
+   "involved",
+   "principal",
+   "signs"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack"
+ },
+ {
+  "tokens": [
+   "apple",
+   "big",
+   "comes",
+   "deal",
+   "latest",
+   "memory",
+   "micron's",
+   "string",
+   "test",
+   "wins"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test"
+ },
+ {
+  "tokens": [
+   "america",
+   "corporate",
+   "huang",
+   "isn",
+   "jensen",
+   "kathryn",
+   "minshew",
+   "problem",
+   "symptom"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom"
+ },
+ {
+  "tokens": [
+   "banks",
+   "bear",
+   "industry",
+   "losing",
+   "major",
+   "market",
+   "plague",
+   "plunges",
+   "record",
+   "sector",
+   "streak",
+   "two",
+   "worries"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry"
+ },
+ {
+  "tokens": [
+   "carney",
+   "defence",
+   "ford",
+   "home",
+   "invasion",
+   "letter",
+   "pushes",
+   "rules",
+   "self",
+   "stronger"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Ford pushes Carney for stronger home invasion self-defence rules in letter"
+ },
+ {
+  "tokens": [
+   "action",
+   "anthropic",
+   "happened",
+   "live",
+   "massive",
+   "options",
+   "trade",
+   "watch"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "A massive trade just happened in Anthropic. Watch Options Action live"
+ },
+ {
+  "tokens": [
+   "'catastrophic'",
+   "anthropic",
+   "chinese",
+   "development",
+   "frontier",
+   "giants",
+   "halt",
+   "labs",
+   "meta",
+   "openai",
+   "risks",
+   "states",
+   "sue"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "States sue OpenAI, Anthropic, other labs to halt frontier AI development"
+ },
+ {
+  "tokens": [
+   "affair",
+   "board",
+   "ceo",
+   "nvidia",
+   "probes",
+   "york"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "New York AG probes Nvidia board on CEO\u2019s affair"
+ },
+ {
+  "tokens": [
+   "2027",
+   "loves",
+   "picks",
+   "spacex",
+   "top",
+   "ubs"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "UBS loves SpaceX and these other top picks for 2027"
+ },
+ {
+  "tokens": [
+   "coinbase",
+   "crypto",
+   "digital",
+   "eu's",
+   "euro",
+   "perps",
+   "reuters",
+   "vision",
+   "weekly"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Crypto Weekly: EU's digital euro vision, Coinbase perps up - Reuters"
+ },
+ {
+  "tokens": [
+   "blood",
+   "calls",
+   "elevated",
+   "found",
+   "goldmine",
+   "investigation",
+   "levels",
+   "metal",
+   "near",
+   "nsw",
+   "residents",
+   "sparking",
+   "tests"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation"
+ },
+ {
+  "tokens": [
+   "abs",
+   "console",
+   "cost",
+   "finds",
+   "games",
+   "giving",
+   "past",
+   "prices",
+   "rise",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cost of giving: games and console prices rise by 20% in past year, ABS finds"
+ },
+ {
+  "tokens": [
+   "alphabet",
+   "anthropic",
+   "concerns",
+   "four",
+   "meta",
+   "openai",
+   "safety",
+   "spacex",
+   "states",
+   "sued"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns"
+ },
+ {
+  "tokens": [
+   "'ghost",
+   "dotted",
+   "greetings",
+   "himalayan",
+   "houses'",
+   "india's",
+   "village"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Greetings from India's Himalayan village dotted with 'ghost houses'"
+ },
+ {
+  "tokens": [
+   "agent",
+   "cybersecurity",
+   "cyera",
+   "focused",
+   "raises",
+   "safety",
+   "startup"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cyera, a cybersecurity startup focused on agent safety, raises $1B"
+ },
+ {
+  "tokens": [
+   "biggest",
+   "ciena",
+   "energy",
+   "fervo",
+   "jabil",
+   "lab",
+   "making",
+   "moves",
+   "rocket",
+   "stocks",
+   "wednesday"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more"
+ },
+ {
+  "tokens": [
+   "control",
+   "europeans",
+   "national",
+   "performance",
+   "reuters",
+   "shows",
+   "trade",
+   "willing"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Europeans willing to trade AI performance for national control, report shows - Reuters"
+ },
+ {
+  "tokens": [
+   "alternative",
+   "ceo",
+   "eu's",
+   "eutelsat",
+   "offer",
+   "reuters",
+   "rival",
+   "starlink",
+   "starshield"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "EU's Starlink rival will offer alternative to Starshield, Eutelsat CEO says - Reuters"
+ },
+ {
+  "tokens": [
+   "billion",
+   "details",
+   "development",
+   "pembina",
+   "pipelines",
+   "projects"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Pembina Pipelines details $13-billion in projects it has in development"
+ },
+ {
+  "tokens": [
+   "bringing",
+   "epic",
+   "orlando",
+   "park",
+   "sphere",
+   "universal",
+   "universe",
+   "venue"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park"
+ },
+ {
+  "tokens": [
+   "babies",
+   "conjoined",
+   "delay",
+   "die",
+   "evacuation",
+   "gaza",
+   "israeli",
+   "restrictions"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Conjoined babies die as Israeli restrictions delay Gaza evacuation"
+ },
+ {
+  "tokens": [
+   "broken",
+   "capital",
+   "chase",
+   "debanking",
+   "jpmorgan",
+   "laws",
+   "one",
+   "pirro",
+   "slams",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken"
+ },
+ {
+  "tokens": [
+   "bet",
+   "billion",
+   "cyera",
+   "hits",
+   "investors",
+   "reuters",
+   "security",
+   "valuation"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cyera hits $20 billion valuation as investors bet on AI security - Reuters"
+ },
+ {
+  "tokens": [
+   "deadline",
+   "epstein",
+   "faces",
+   "legislation",
+   "sign",
+   "silent",
+   "stay",
+   "trump",
+   "veto"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Veto, sign or stay silent? Trump faces deadline on new Epstein legislation"
+ },
+ {
+  "tokens": [
+   "city",
+   "council",
+   "defers",
+   "increase",
+   "tax",
+   "vancouver",
+   "vote"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Vancouver city council defers vote on 10.5% tax increase"
+ },
+ {
+  "tokens": [
+   "1974",
+   "conviction",
+   "family",
+   "fight",
+   "film",
+   "kurdish",
+   "lmaz",
+   "maker",
+   "murder",
+   "ney",
+   "retrial"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Family of Kurdish film-maker Y\u0131lmaz G\u00fcney fight for retrial over 1974 murder conviction"
+ },
+ {
+  "tokens": [
+   "administration",
+   "changing",
+   "eliminating",
+   "far",
+   "jobs",
+   "them",
+   "tracker",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "AP report: Trump administration says AI is changing jobs so far, not eliminating them, in a new tracker"
+ },
+ {
+  "tokens": [
+   "billions",
+   "dollars",
+   "efficient",
+   "flying",
+   "government",
+   "make",
+   "safer"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Can the government, and billions of dollars, make flying safer and more efficient?"
+ },
+ {
+  "tokens": [
+   "britons",
+   "burnham",
+   "costs",
+   "focus",
+   "heavily",
+   "plan",
+   "rise",
+   "worry",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "As costs rise, Britons worry Burnham\u2019s 10-year-plan to focus heavily on AI"
+ },
+ {
+  "tokens": [
+   "emp",
+   "foxconn",
+   "hub",
+   "joint",
+   "poland's",
+   "production",
+   "reuters",
+   "sign",
+   "taiwan's",
+   "venture"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Poland's EMP and Taiwan's Foxconn sign EV production hub joint venture - Reuters"
+ },
+ {
+  "tokens": [
+   "bay",
+   "buildup",
+   "declines",
+   "deny",
+   "guantanamo",
+   "pentagon",
+   "troop"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay"
+ },
+ {
+  "tokens": [
+   "amendments",
+   "assent",
+   "awaits",
+   "bill",
+   "passes",
+   "royal",
+   "senate",
+   "through"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Bill C-39 passes through Senate with no amendments, awaits royal assent"
+ },
+ {
+  "tokens": [
+   "beat",
+   "cup",
+   "fifa",
+   "intercontinental",
+   "mamelodi",
+   "psg",
+   "qatar",
+   "retain",
+   "sundowns"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "PSG beat Mamelodi Sundowns to retain the FIFA Intercontinental Cup in Qatar"
+ },
+ {
+  "tokens": [
+   "chief",
+   "fire",
+   "guterres",
+   "israeli",
+   "killed",
+   "mourns",
+   "peacekeepers",
+   "two"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "UN Chief Guterres mourns two peacekeepers killed by Israeli fire"
+ },
+ {
+  "tokens": [
+   "auto",
+   "charged",
+   "four",
+   "ontario",
+   "recovered",
+   "theft",
+   "vehicles"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Four charged with auto theft after 40 vehicles recovered in Ontario"
+ },
+ {
+  "tokens": [
+   "army",
+   "cargo",
+   "crewless",
+   "day",
+   "logistics",
+   "sends",
+   "ship",
+   "trial"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US Army sends crewless cargo ship on 90-day logistics trial"
+ },
+ {
+  "tokens": [
+   "'santa",
+   "claus'",
+   "doubt",
+   "hedge",
+   "here's",
+   "looks",
+   "rally"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The 'Santa Claus' rally looks in doubt. Here's how to hedge"
+ },
+ {
+  "tokens": [
+   "access",
+   "canadian",
+   "charged",
+   "cheaper",
+   "consumers",
+   "drugs",
+   "execs",
+   "helping",
+   "pharmacy",
+   "prescription"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Canadian pharmacy execs charged for helping U.S. consumers access cheaper prescription drugs"
+ },
+ {
+  "tokens": [
+   "'year",
+   "2026",
+   "butter",
+   "here's",
+   "needoh",
+   "salted",
+   "squishy'"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "From salted butter to NeeDoh, here's why 2026 is the 'year of the squishy'"
+ },
+ {
+  "tokens": [
+   "brunswick",
+   "centres",
+   "data",
+   "economic",
+   "growth",
+   "key",
+   "premier"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Data centres not key to New Brunswick\u2019s economic growth, premier says"
+ },
+ {
+  "tokens": [
+   "'guilt",
+   "causing",
+   "during",
+   "family",
+   "fight",
+   "harvard",
+   "holidays",
+   "phrases",
+   "psychologist",
+   "respond",
+   "trained",
+   "traps'",
+   "use",
+   "without"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays\u2014without causing a fight, says Harvard-trained psychologist"
+ },
+ {
+  "tokens": [
+   "2026",
+   "attacks",
+   "canada",
+   "csis",
+   "disrupt",
+   "extremist",
+   "helped",
+   "violent"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "CSIS says it helped disrupt 4 violent extremist attacks on Canada in 2026"
+ },
+ {
+  "tokens": [
+   "britain's",
+   "deliveries",
+   "drone",
+   "grocery",
+   "reuters",
+   "tesco",
+   "trial"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Britain's Tesco to trial grocery deliveries by drone - Reuters"
+ },
+ {
+  "tokens": [
+   "call",
+   "domestic",
+   "end",
+   "french",
+   "germany",
+   "lawmakers",
+   "program",
+   "push",
+   "tank"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "French lawmakers call to end tank program with Germany, push for domestic tank"
+ },
+ {
+  "tokens": [
+   "carney",
+   "code",
+   "criminal",
+   "ford",
+   "home",
+   "invasions",
+   "strengthen",
+   "tells"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Strengthen Criminal Code for home invasions, Ford tells Carney"
+ },
+ {
+  "tokens": [
+   "billions",
+   "crypto",
+   "evaporating",
+   "family",
+   "fortune",
+   "made",
+   "trump",
+   "wealth"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating"
+ },
+ {
+  "tokens": [
+   "acquires",
+   "acquisition",
+   "cognition",
+   "cyber",
+   "many",
+   "months",
+   "second",
+   "zellic"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cognition acquires Zellic, its second cyber acquisition in as many months"
+ },
+ {
+  "tokens": [
+   "350",
+   "aerospace",
+   "boost",
+   "engine",
+   "invest",
+   "military",
+   "million",
+   "nearly",
+   "production"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "GE Aerospace to invest nearly $350 million to boost US military engine production"
+ },
+ {
+  "tokens": [
+   "airlines",
+   "american",
+   "exec",
+   "former",
+   "loyalty",
+   "lucrative",
+   "program",
+   "raja",
+   "run",
+   "taps",
+   "united"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program"
+ },
+ {
+  "tokens": [
+   "conjoined",
+   "die",
+   "gaza",
+   "medical",
+   "palestinian",
+   "shortage",
+   "supplies",
+   "twins"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies"
+ },
+ {
+  "tokens": [
+   "bodies",
+   "california",
+   "dozens",
+   "found",
+   "haul",
+   "human",
+   "inside",
+   "remains",
+   "stolen"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Dozens of human bodies, remains found inside stolen U-Haul in California"
+ },
+ {
+  "tokens": [
+   "'sistine",
+   "andes'",
+   "bolivia's",
+   "chapel",
+   "long",
+   "months",
+   "reopens",
+   "restoration",
+   "reuters"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Bolivia's 'Sistine Chapel of the Andes' reopens after months-long restoration - Reuters"
+ },
+ {
+  "tokens": [
+   "florida",
+   "holiday",
+   "house",
+   "it's",
+   "lengthy",
+   "midst",
+   "stay",
+   "trump",
+   "vacation",
+   "white"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation"
+ },
+ {
+  "tokens": [
+   "doe",
+   "energy",
+   "expand",
+   "fervo",
+   "geothermal",
+   "gets",
+   "google",
+   "loan",
+   "plant",
+   "power"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google"
+ },
+ {
+  "tokens": [
+   "family",
+   "fed's",
+   "fight",
+   "speeches",
+   "two"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The Fed's \"family fight,\" in two speeches"
+ },
+ {
+  "tokens": [
+   "afghan",
+   "blank",
+   "children",
+   "dead",
+   "far",
+   "headshots",
+   "inquiry",
+   "killings",
+   "point",
+   "revelations",
+   "sas"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far"
+ },
+ {
+  "tokens": [
+   "2027",
+   "boom",
+   "bust",
+   "cox",
+   "ford",
+   "forecasts",
+   "growth",
+   "lose",
+   "sales",
+   "share",
+   "slow"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027"
+ },
+ {
+  "tokens": [
+   "bid",
+   "carroll",
+   "defamation",
+   "jean",
+   "judgment",
+   "overturn",
+   "scotus",
+   "takes",
+   "trump's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "SCOTUS takes up Trump's bid to overturn E. Jean Carroll defamation judgment"
+ },
+ {
+  "tokens": [
+   "holiday",
+   "off",
+   "spending",
+   "start",
+   "strong"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Holiday spending is off to a strong start"
+ },
+ {
+  "tokens": [
+   "defense",
+   "help",
+   "macron",
+   "missile",
+   "paris",
+   "rebukes",
+   "remarks",
+   "seeks",
+   "trump",
+   "ukraine",
+   "zelenskyy"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris"
+ },
+ {
+  "tokens": [
+   "customs",
+   "duty",
+   "educator",
+   "francisco",
+   "off",
+   "officer",
+   "police",
+   "release",
+   "reuters",
+   "san",
+   "shot",
+   "video"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Police release video of educator shot by off-duty customs officer in San Francisco - Reuters"
+ },
+ {
+  "tokens": [
+   "announces",
+   "apple",
+   "billion",
+   "deal",
+   "memory",
+   "micron"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Apple announces $8.5 billion deal with Micron for memory"
+ },
+ {
+  "tokens": [
+   "cyber",
+   "google",
+   "hacking",
+   "labs",
+   "launches",
+   "model",
+   "powerful",
+   "risks",
+   "rival",
+   "weigh"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks"
+ },
+ {
+  "tokens": [
+   "back",
+   "hits",
+   "kagame",
+   "mining",
+   "minister",
+   "rwanda's",
+   "sanctions"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Kagame hits back at EU over sanctions on Rwanda's new mining minister"
+ },
+ {
+  "tokens": [
+   "four",
+   "israeli",
+   "kills",
+   "live",
+   "peacekeepers",
+   "position",
+   "shelling",
+   "syria"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Live: Israeli shelling of UN position in Syria kills four peacekeepers"
+ },
+ {
+  "tokens": [
+   "daily",
+   "gaza",
+   "girls",
+   "israel",
+   "jerusalem",
+   "near",
+   "school",
+   "strikes"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Jerusalem Daily: Israel strikes near Gaza girls\u2019 school"
+ },
+ {
+  "tokens": [
+   "act",
+   "appeals",
+   "church",
+   "coalition",
+   "international",
+   "leaders",
+   "palestine"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "International coalition appeals to church leaders to act on Palestine"
+ },
+ {
+  "tokens": [
+   "bank",
+   "detain",
+   "forces",
+   "israeli",
+   "occupied",
+   "raid",
+   "school",
+   "students",
+   "west"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israeli forces raid school, detain students in occupied West Bank"
+ },
+ {
+  "tokens": [
+   "2026",
+   "cryptocurrency",
+   "hackers",
+   "korean",
+   "north",
+   "record",
+   "stole"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026"
+ },
+ {
+  "tokens": [
+   "133",
+   "billion",
+   "build",
+   "chip",
+   "fabs",
+   "investment",
+   "samsung",
+   "texas",
+   "three",
+   "ups"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs"
+ },
+ {
+  "tokens": [
+   "2027",
+   "court",
+   "data",
+   "granted",
+   "impacted",
+   "injunction",
+   "online",
+   "potentially",
+   "return",
+   "shopping",
+   "until",
+   "won",
+   "woolworths"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Woolworths says online shopping won\u2019t return until 2027 as court injunction granted over \u2018potentially impacted data\u2019"
+ },
+ {
+  "tokens": [
+   "development",
+   "moratorium",
+   "safeguards",
+   "seek",
+   "states",
+   "without"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "US states seek moratorium on AI development without safeguards"
+ },
+ {
+  "tokens": [
+   "add",
+   "amount",
+   "annual",
+   "datacenters",
+   "emissions",
+   "equivalent",
+   "finds",
+   "gas",
+   "germany",
+   "powered",
+   "study"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "New gas-powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds"
+ },
+ {
+  "tokens": [
+   "doubles",
+   "months",
+   "nearly",
+   "raise",
+   "ramp",
+   "valuation"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Ramp\u2019s valuation nearly doubles in 6 months with $3B raise"
+ },
+ {
+  "tokens": [
+   "aid",
+   "challenging",
+   "democratic",
+   "israel",
+   "lend",
+   "military",
+   "palestinians",
+   "senators",
+   "suit",
+   "support"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel"
+ },
+ {
+  "tokens": [
+   "creates",
+   "early",
+   "entrepreneur",
+   "experience",
+   "matter",
+   "money",
+   "startup",
+   "successful",
+   "work"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What creates a successful entrepreneur? Early work experience may matter more than startup money"
+ },
+ {
+  "tokens": [
+   "canada's",
+   "care",
+   "health",
+   "major",
+   "system",
+   "tank",
+   "think",
+   "unprepared",
+   "war",
+   "warns"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Canada's health-care system unprepared for major war, think-tank warns"
+ },
+ {
+  "tokens": [
+   "escaped",
+   "global",
+   "heat",
+   "here's",
+   "reuters",
+   "waves",
+   "worst"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The US has escaped the worst of global heat waves. Here's why. - Reuters"
+ },
+ {
+  "tokens": [
+   "billion",
+   "bocom",
+   "change",
+   "equity",
+   "hit",
+   "hsbc",
+   "reuters",
+   "stake",
+   "takes",
+   "values"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "HSBC takes $8.5 billion equity hit in change to how it values BoCom stake - Reuters"
+ },
+ {
+  "tokens": [
+   "beyond",
+   "g20",
+   "moments",
+   "politics",
+   "summit",
+   "viral",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Beyond politics: Viral moments from this year\u2019s G20 summit"
+ },
+ {
+  "tokens": [
+   "amazon",
+   "doubles",
+   "echo",
+   "family",
+   "organizer",
+   "powered",
+   "shipping",
+   "show"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Amazon\u2019s Echo Show 16, shipping now, doubles as an AI-powered family organizer"
+ },
+ {
+  "tokens": [
+   "facility",
+   "fires",
+   "inadvertently",
+   "israeli",
+   "military",
+   "southern",
+   "syria"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israeli military \u2018inadvertently\u2019 fires on UN facility in southern Syria"
+ },
+ {
+  "tokens": [
+   "18b",
+   "adds",
+   "break",
+   "features",
+   "including",
+   "meta",
+   "minute",
+   "reminders",
+   "safety",
+   "settlement",
+   "teen"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement"
+ },
+ {
+  "tokens": [
+   "displacement",
+   "families",
+   "floods",
+   "gaza",
+   "rain",
+   "struggle",
+   "survive",
+   "tents",
+   "winter"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Gaza families struggle to survive winter as rain floods displacement tents"
+ },
+ {
+  "tokens": [
+   "boxers",
+   "empowering",
+   "female",
+   "generation",
+   "khelif"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Khelif empowering a new generation of female boxers"
+ },
+ {
+  "tokens": [
+   "agreed",
+   "china",
+   "china's",
+   "chips",
+   "computing",
+   "cooperate",
+   "donald",
+   "export",
+   "him",
+   "jinping",
+   "told",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "China's Xi Jinping says Trump told him the U.S. could export more computing chips to China"
+ },
+ {
+  "tokens": [
+   "friday",
+   "hold",
+   "korea's",
+   "lago",
+   "lee",
+   "mar",
+   "reuters",
+   "south",
+   "summit",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "South Korea's Lee, Trump to hold summit at Mar-a-Lago on Friday - Reuters"
+ },
+ {
+  "tokens": [
+   "capital",
+   "collective",
+   "native",
+   "orange",
+   "playbook",
+   "venture"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Orange Collective has a new playbook for AI-native venture capital"
+ },
+ {
+  "tokens": [
+   "activist",
+   "far",
+   "handed",
+   "month",
+   "prison",
+   "right",
+   "robinson",
+   "suspended",
+   "term",
+   "tommy"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "UK far-right activist Tommy Robinson handed suspended 12-month prison term"
+ },
+ {
+  "tokens": [
+   "clash",
+   "deadly",
+   "indonesian",
+   "papuan",
+   "police",
+   "protesters",
+   "riots"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Papuan protesters clash with Indonesian police after deadly riots"
+ },
+ {
+  "tokens": [
+   "'high",
+   "companies",
+   "measures",
+   "released",
+   "risk'",
+   "safety",
+   "states",
+   "sue",
+   "technology"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "4 states sue AI companies for more safety measures before 'high-risk' technology is released"
+ },
+ {
+  "tokens": [
+   "further",
+   "icbm",
+   "investment",
+   "justify",
+   "nuclear",
+   "sentinel",
+   "threats"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Nuclear threats justify further investment in the Sentinel ICBM"
+ },
+ {
+  "tokens": [
+   "'screwed",
+   "customer",
+   "firm",
+   "funded",
+   "lutnick",
+   "pentagon",
+   "secretive",
+   "situation'",
+   "tied"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer"
+ },
+ {
+  "tokens": [
+   "challenges",
+   "disarm",
+   "government's",
+   "hezbollah",
+   "lebanese",
+   "pledge",
+   "unrest"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+ },
+ {
+  "tokens": [
+   "australia",
+   "gold",
+   "half",
+   "reserves",
+   "sold"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Why has Australia sold half of its gold reserves?"
+ },
+ {
+  "tokens": [
+   "chose",
+   "g20",
+   "leaders",
+   "matters",
+   "resort",
+   "stay",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Some G20 leaders chose not to stay at Trump\u2019s resort: Why that matters"
+ },
+ {
+  "tokens": [
+   "around",
+   "bab",
+   "digging",
+   "houthis",
+   "images",
+   "mandeb",
+   "satellite",
+   "show",
+   "trenches"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Satellite images show Houthis digging \u2018trenches\u2019 around Bab al-Mandeb"
+ },
+ {
+  "tokens": [
+   "anthrax",
+   "dead",
+   "eating",
+   "five",
+   "hippo",
+   "infected",
+   "kenya",
+   "meat"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Five dead after eating anthrax-infected hippo meat in Kenya"
+ },
+ {
+  "tokens": [
+   "airlines",
+   "american",
+   "changing",
+   "first",
+   "flyer",
+   "frequent",
+   "here's",
+   "hikes",
+   "requirements",
+   "status",
+   "time",
+   "what's",
+   "years"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing"
+ },
+ {
+  "tokens": [
+   "adobe",
+   "disable",
+   "generative",
+   "let",
+   "lightroom",
+   "off",
+   "photoshop",
+   "turn",
+   "users",
+   "you"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+ },
+ {
+  "tokens": [
+   "content",
+   "firmware",
+   "life",
+   "performance",
+   "real",
+   "reviews",
+   "site",
+   "suggests",
+   "tuned"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "LG TV firmware suggests performance tuned for reviews site, not real-life content"
+ },
+ {
+  "tokens": [
+   "delivers",
+   "farewell",
+   "johnson",
+   "mike",
+   "speaker",
+   "speech"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Speaker Mike Johnson delivers farewell speech"
+ },
+ {
+  "tokens": [
+   "attend",
+   "cannot",
+   "dark",
+   "exposes",
+   "far",
+   "french",
+   "history",
+   "holocaust",
+   "off",
+   "outrage",
+   "pen",
+   "right",
+   "shake",
+   "survivor",
+   "tribute"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Tribute to French Holocaust survivor exposes a dark history Le Pen\u2019s far right cannot shake off"
+ },
+ {
+  "tokens": [
+   "answer",
+   "disinformation",
+   "europe",
+   "fight",
+   "hybrid",
+   "ready",
+   "russian",
+   "sabotage",
+   "war",
+   "what's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?"
+ },
+ {
+  "tokens": [
+   "fight",
+   "foreigners",
+   "lured",
+   "russia",
+   "silicon",
+   "tools",
+   "ukraine",
+   "using",
+   "valley's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools"
+ },
+ {
+  "tokens": [
+   "agency",
+   "bill",
+   "fda",
+   "industry",
+   "like",
+   "oversight",
+   "proposes",
+   "regulatory"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "AI oversight bill proposes an FDA-like regulatory agency for industry"
+ },
+ {
+  "tokens": [
+   "hours",
+   "india's",
+   "infosys",
+   "mandate",
+   "memo",
+   "minimum",
+   "office",
+   "raises",
+   "return",
+   "reuters",
+   "shows",
+   "tightens"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters"
+ },
+ {
+  "tokens": [
+   "allow",
+   "force",
+   "google",
+   "plan",
+   "schools",
+   "scraps",
+   "search",
+   "summaries",
+   "use"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Google scraps plan to force schools to allow AI summaries to use search"
+ },
+ {
+  "tokens": [
+   "age",
+   "apple",
+   "even",
+   "good",
+   "health",
+   "idea",
+   "make"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Even Apple can\u2019t make \u2018health age\u2019 a good idea"
+ },
+ {
+  "tokens": [
+   "billion",
+   "cost",
+   "google",
+   "hard",
+   "schools",
+   "search",
+   "stance"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Google\u2019s hard stance on AI search in schools just cost it $1 billion"
+ },
+ {
+  "tokens": [
+   "account",
+   "banking",
+   "cash",
+   "everyday",
+   "interest",
+   "rates",
+   "reasons",
+   "rising",
+   "use",
+   "wealthfront"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Amid rising interest rates, here are 3 reasons I use the Wealthfront Cash Account for everyday banking"
+ },
+ {
+  "tokens": [
+   "arrive",
+   "christmas",
+   "favorite",
+   "gifts",
+   "sale",
+   "time"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Here are our favorite on-sale gifts that will arrive in time for Christmas"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "intervention",
+   "military",
+   "president",
+   "push",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Could US President Trump push for military intervention in Cuba?"
+ },
+ {
+  "tokens": [
+   "balanced",
+   "democracy",
+   "free",
+   "independent",
+   "information",
+   "verified",
+   "without"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"There is no democracy without free, independent, verified and balanced information\""
+ },
+ {
+  "tokens": [
+   "based",
+   "facts",
+   "independent",
+   "information",
+   "make",
+   "mind",
+   "need",
+   "opinion",
+   "people",
+   "reliable",
+   "trustworthy"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"People need reliable information to make their own opinion based on facts\""
+ },
+ {
+  "tokens": [
+   "attack",
+   "brands",
+   "especially",
+   "fake",
+   "identities",
+   "impersonated",
+   "media"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"Our media are under attack, especially when our brands are impersonated by fake identities\""
+ },
+ {
+  "tokens": [
+   "also",
+   "democracy",
+   "journalists",
+   "pressure",
+   "protecting",
+   "shield"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\""
+ },
+ {
+  "tokens": [
+   "complacent",
+   "elections",
+   "interference",
+   "never",
+   "risk"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"We can never be complacent about the risk of interference in our elections\""
+ },
+ {
+  "tokens": [
+   "ban",
+   "call",
+   "farmed",
+   "norwegian",
+   "prompts",
+   "salmon",
+   "shocking",
+   "video"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Shocking video of farmed Norwegian salmon prompts call for ban"
+ },
+ {
+  "tokens": [
+   "almae",
+   "buy",
+   "capacity",
+   "chip",
+   "laser",
+   "reuters",
+   "stmicro",
+   "technology"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "STMicro to buy Almae laser chip technology capacity - Reuters"
+ },
+ {
+  "tokens": [
+   "israel",
+   "minister",
+   "outbreak",
+   "prison",
+   "reforms",
+   "scabies",
+   "security",
+   "vows"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israel\u2019s new security minister vows prison reforms amid scabies outbreak"
+ },
+ {
+  "tokens": [
+   "cloud",
+   "essential",
+   "networks",
+   "social"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"It is essential for the EU to have its own cloud, social networks and AI\""
+ },
+ {
+  "tokens": [
+   "asian",
+   "china",
+   "coal",
+   "driven",
+   "drives",
+   "even",
+   "less",
+   "lng",
+   "power",
+   "reuters",
+   "squeeze",
+   "uses",
+   "war"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "War-driven LNG squeeze drives up Asian coal power even as China uses less - Reuters"
+ },
+ {
+  "tokens": [
+   "french",
+   "german",
+   "initiative",
+   "journalists",
+   "like",
+   "much",
+   "presented"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"I very much like the initiative presented by French and German journalists\""
+ },
+ {
+  "tokens": [
+   "around",
+   "authoritarian",
+   "challenged",
+   "democracy",
+   "growing",
+   "regimes",
+   "world"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"Democracy is being challenged by authoritarian regimes that are growing around the world\""
+ },
+ {
+  "tokens": [
+   "big",
+   "companies",
+   "especially",
+   "free",
+   "media",
+   "must",
+   "power"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"The media must be free, especially from the power of big companies\""
+ },
+ {
+  "tokens": [
+   "against",
+   "attacks",
+   "disinformation",
+   "equality",
+   "gender",
+   "lot"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"There are a lot of attacks and disinformation against gender equality\""
+ },
+ {
+  "tokens": [
+   "absolutely",
+   "democracy",
+   "recognises",
+   "shield",
+   "threat",
+   "vital"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"The Democracy Shield is absolutely vital as it recognises that our democracy is under threat\""
+ },
+ {
+  "tokens": [
+   "attack",
+   "both",
+   "defend",
+   "democracy",
+   "inside",
+   "need",
+   "outside"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\""
+ },
+ {
+  "tokens": [
+   "attacking",
+   "china",
+   "freedom",
+   "minds",
+   "russia"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"China, the U.S and Russia are attacking the freedom of our minds\""
+ },
+ {
+  "tokens": [
+   "democracy",
+   "disinformation",
+   "fight",
+   "important",
+   "shield"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\"The Democracy Shield is very important to fight disinformation\""
+ },
+ {
+  "tokens": [
+   "agents",
+   "get",
+   "need",
+   "openai",
+   "simpler",
+   "thinks"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "OpenAI thinks AI agents need to get simpler"
+ },
+ {
+  "tokens": [
+   "2028",
+   "newest",
+   "problem",
+   "republicans",
+   "texas"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Republicans\u2019 newest 2028 problem: Texas"
+ },
+ {
+  "tokens": [
+   "'inadvertently'",
+   "hit",
+   "israeli",
+   "killing",
+   "military",
+   "peacekeepers",
+   "post",
+   "syria",
+   "two"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Israeli military 'inadvertently' hit UN post in Syria, killing two peacekeepers"
+ },
+ {
+  "tokens": [
+   "purple",
+   "swing",
+   "texas"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Could Texas swing purple?"
+ },
+ {
+  "tokens": [
+   "attacks",
+   "australia",
+   "breaches",
+   "cyber",
+   "data",
+   "far",
+   "know",
+   "wave"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Australia cyber-attacks: what we know so far about the wave of data breaches"
+ },
+ {
+  "tokens": [
+   "embrace",
+   "enhanced",
+   "exclusive",
+   "finds",
+   "gop",
+   "obamacare",
+   "pollster",
+   "subsidies",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Exclusive: GOP should embrace enhanced Obamacare subsidies, Trump pollster finds"
+ },
+ {
+  "tokens": [
+   "cnbc",
+   "gets",
+   "handling",
+   "low",
+   "marks",
+   "shows",
+   "survey",
+   "trump's",
+   "voters"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Trump's handling of AI gets low marks from most voters, CNBC survey shows"
+ },
+ {
+  "tokens": [
+   "8bitdo",
+   "aluminum",
+   "gamecube",
+   "keyboard",
+   "nintendo",
+   "shiny",
+   "tribute"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "8BitDo\u2019s new aluminum keyboard is a shiny tribute to the Nintendo GameCube"
+ },
+ {
+  "tokens": [
+   "hybrid",
+   "targeted",
+   "warfare"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Hybrid warfare: What is it and who is being targeted?"
+ },
+ {
+  "tokens": [
+   "conference",
+   "g20",
+   "matter",
+   "press",
+   "remarks",
+   "trump's",
+   "ukraine"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Why Trump's G20 press conference remarks matter for Ukraine"
+ },
+ {
+  "tokens": [
+   "'avengers'",
+   "'dune'",
+   "big",
+   "december's",
+   "elizabeth",
+   "holmes",
+   "screen",
+   "sensation",
+   "showdowns"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "December's big screen showdowns: 'Avengers', 'Dune' and The Elizabeth Holmes sensation"
+ },
+ {
+  "tokens": [
+   "encryption",
+   "exclusive",
+   "hidden",
+   "link",
+   "upgrades",
+   "weak"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Exclusive: The hidden weak link in AI encryption upgrades"
+ },
+ {
+  "tokens": [
+   "europe's",
+   "freya",
+   "missile",
+   "system",
+   "ukraine"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What is Europe's Freya missile system for Ukraine?"
+ },
+ {
+  "tokens": [
+   "annual",
+   "food",
+   "found",
+   "halted",
+   "hunger",
+   "insecurity",
+   "months",
+   "survey",
+   "usda"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "What a new food insecurity survey found months after USDA halted its annual hunger report"
+ },
+ {
+  "tokens": [
+   "ai's",
+   "beat",
+   "china",
+   "crack",
+   "doctrine",
+   "lead",
+   "starting",
+   "widens"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens"
+ },
+ {
+  "tokens": [
+   "chair",
+   "day",
+   "exclusive",
+   "intel",
+   "mark",
+   "plans",
+   "sen",
+   "senate",
+   "sprint",
+   "warner"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair"
+ },
+ {
+  "tokens": [
+   "bonus",
+   "holiday",
+   "job",
+   "market",
+   "payouts",
+   "scrooges",
+   "shrink",
+   "tougher"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Bonus scrooges: Holiday payouts shrink amid a tougher job market"
+ },
+ {
+  "tokens": [
+   "america",
+   "female",
+   "poll",
+   "president",
+   "ready"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Poll: Is America ready for a female president?"
+ },
+ {
+  "tokens": [
+   "legend",
+   "ocarina",
+   "off",
+   "percent",
+   "remake",
+   "time",
+   "zelda"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The Legend of Zelda: Ocarina of Time remake is 10 percent off"
+ },
+ {
+  "tokens": [
+   "200",
+   "cargo",
+   "chips",
+   "heist",
+   "million",
+   "nvidia",
+   "recovered",
+   "stolen"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Over $200 million of stolen Nvidia chips recovered from cargo heist"
+ },
+ {
+  "tokens": [
+   "confrontation",
+   "corruption",
+   "democrats",
+   "gear",
+   "pardons",
+   "reuters",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Democrats gear up for confrontation with Trump over pardons, corruption - Reuters"
+ },
+ {
+  "tokens": [
+   "deep",
+   "everyone's",
+   "except",
+   "military",
+   "pivoting",
+   "space",
+   "startup"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Everyone's pivoting to military space\u2014except this deep space startup"
+ },
+ {
+  "tokens": [
+   "classrooms",
+   "iran",
+   "militarizing",
+   "poverty",
+   "war"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Iran: How war and poverty are militarizing classrooms"
+ },
+ {
+  "tokens": [
+   "americans",
+   "back",
+   "care",
+   "government",
+   "health",
+   "historic",
+   "majority",
+   "run"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Historic majority of Americans back government-run health care"
+ },
+ {
+  "tokens": [
+   "makeshift",
+   "montreal",
+   "people",
+   "prepare",
+   "structures",
+   "tackles",
+   "unhoused",
+   "winter"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Montreal tackles makeshift structures as unhoused people prepare for winter"
+ },
+ {
+  "tokens": [
+   "falling",
+   "home",
+   "housing",
+   "prices",
+   "still",
+   "unaffordable"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Home prices are falling. So why is housing still so unaffordable?"
+ },
+ {
+  "tokens": [
+   "2026",
+   "april",
+   "august",
+   "december",
+   "events",
+   "february",
+   "january",
+   "july",
+   "june",
+   "look",
+   "march",
+   "november",
+   "october",
+   "review",
+   "september",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Year in review: A look at events in December 2026"
+ },
+ {
+  "tokens": [
+   "bbc",
+   "charge",
+   "every",
+   "fund",
+   "household",
+   "plans"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The UK plans to charge every household to fund the BBC"
+ },
+ {
+  "tokens": [
+   "border",
+   "chinese",
+   "factory",
+   "kim",
+   "korea's",
+   "mall",
+   "near",
+   "north",
+   "opens",
+   "reuters",
+   "shopping"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "North Korea's Kim opens factory and shopping mall near Chinese border - Reuters"
+ },
+ {
+  "tokens": [
+   "court",
+   "expansion",
+   "live",
+   "panel",
+   "risks",
+   "senate",
+   "supreme",
+   "watch",
+   "weighs"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Watch live: Senate panel weighs risks of Supreme Court expansion"
+ },
+ {
+  "tokens": [
+   "airbnb",
+   "chatgpt",
+   "cost",
+   "fight",
+   "helped",
+   "him",
+   "man",
+   "use"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him."
+ },
+ {
+  "tokens": [
+   "live",
+   "mcconnell",
+   "official",
+   "portrait",
+   "senate",
+   "unveils",
+   "watch"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Watch live: Senate unveils official McConnell portrait"
+ },
+ {
+  "tokens": [
+   "2026",
+   "climate",
+   "despite",
+   "emissions",
+   "fire",
+   "fires",
+   "global",
+   "intense",
+   "lowest",
+   "record",
+   "reuters",
+   "service"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Lowest global fire emissions on record in 2026 despite intense fires, EU climate \u200bservice says - Reuters"
+ },
+ {
+  "tokens": [
+   "abortion",
+   "allies",
+   "breaks",
+   "democratic",
+   "group",
+   "legislation",
+   "provider"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Abortion provider group breaks with allies over Democratic legislation"
+ },
+ {
+  "tokens": [
+   "carney",
+   "g20",
+   "progress",
+   "talks",
+   "trade"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Carney: No progress on trade talks at G20"
+ },
+ {
+  "tokens": [
+   "advance",
+   "geothermal",
+   "million",
+   "raises",
+   "round",
+   "seed",
+   "tech",
+   "terraferno"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "TerraFerno raises $15.5-million seed round to advance geothermal tech"
+ },
+ {
+  "tokens": [
+   "'ai",
+   "bill",
+   "democrats",
+   "jeffries",
+   "jockey",
+   "jurisdiction",
+   "lays",
+   "rights'",
+   "technology's"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Jeffries lays out 'AI Bill of Rights' as Democrats jockey over technology's jurisdiction"
+ },
+ {
+  "tokens": [
+   "agriculture",
+   "become",
+   "bennet",
+   "brown",
+   "chair",
+   "committee",
+   "defeats",
+   "next"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Brown defeats Bennet to become next chair of Agriculture Committee"
+ },
+ {
+  "tokens": [
+   "ceo",
+   "company",
+   "got",
+   "grew",
+   "lays",
+   "off",
+   "sluggish",
+   "staff",
+   "vanta"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+ },
+ {
+  "tokens": [
+   "'living",
+   "floor",
+   "free",
+   "in'",
+   "last",
+   "mace's",
+   "mcbride",
+   "mention",
+   "mind",
+   "rent",
+   "she's",
+   "speech"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "McBride says she's 'living rent free in' Mace's mind after last floor speech mention"
+ },
+ {
+  "tokens": [
+   "'out",
+   "'super",
+   "declaration",
+   "g20",
+   "intelligence'",
+   "presidency",
+   "respect'",
+   "term",
+   "uses"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "G20 declaration uses 'super intelligence' term 'out of respect' for presidency"
+ },
+ {
+  "tokens": [
+   "attorney",
+   "general",
+   "nvidia",
+   "opens",
+   "probe",
+   "scandal",
+   "york"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "New York attorney general opens probe into Nvidia scandal"
+ },
+ {
+  "tokens": [
+   "interest",
+   "one",
+   "rates",
+   "risk",
+   "sided",
+   "story",
+   "tell"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Risk to whom? Interest rates tell a one-sided story"
+ },
+ {
+  "tokens": [
+   "cyber",
+   "dominion",
+   "dynamics",
+   "launches",
+   "research",
+   "rising",
+   "service",
+   "tech",
+   "threats",
+   "vulnerability"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Amid rising cyber threats, Dominion Dynamics launches tech vulnerability research service"
+ },
+ {
+  "tokens": [
+   "against",
+   "aid",
+   "fema",
+   "halting",
+   "minnesota",
+   "rails",
+   "tim",
+   "trump",
+   "walz"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Tim Walz rails against Trump for halting FEMA aid to Minnesota"
+ },
+ {
+  "tokens": [
+   "bill",
+   "clock",
+   "epstein",
+   "runs",
+   "trump"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Trump runs down the clock on Epstein bill"
+ },
+ {
+  "tokens": [
+   "admits",
+   "backlash",
+   "center",
+   "communist",
+   "data",
+   "foreign",
+   "mainstream",
+   "media",
+   "plot"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Mainstream media admits data center backlash is a foreign communist plot"
+ },
+ {
+  "tokens": [
+   "challenge",
+   "defeat",
+   "iran's",
+   "it's",
+   "military",
+   "real",
+   "return",
+   "state"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Iran's real challenge is not military defeat. It's the return of the state"
+ },
+ {
+  "tokens": [
+   "below",
+   "covid",
+   "health",
+   "levels",
+   "mental",
+   "mired",
+   "pre",
+   "ratings",
+   "survey"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Mental health ratings mired below pre-COVID levels: Survey"
+ },
+ {
+  "tokens": [
+   "buyers",
+   "diesel",
+   "found",
+   "lavrov",
+   "reuters",
+   "russian",
+   "shipped"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Lavrov says other buyers found for shipped Russian diesel - Reuters"
+ },
+ {
+  "tokens": [
+   "explore",
+   "goldman",
+   "hires",
+   "lynx",
+   "reuters",
+   "sale",
+   "software",
+   "sources"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Lynx Software hires Goldman to explore sale, sources say - Reuters"
+ },
+ {
+  "tokens": [
+   "best",
+   "builds",
+   "entrepreneur",
+   "forecast",
+   "hit",
+   "skier",
+   "slopes",
+   "tech",
+   "times",
+   "turned"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Skier turned entrepreneur builds tech to forecast the best times to hit the slopes"
+ },
+ {
+  "tokens": [
+   "ally",
+   "conditions",
+   "coverage",
+   "fighting",
+   "found",
+   "maha",
+   "mysterious",
+   "parents"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA"
+ },
+ {
+  "tokens": [
+   "australia",
+   "cocaine",
+   "consumption",
+   "europe",
+   "rise"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Cocaine consumption on the rise in Europe, US, Australia"
+ },
+ {
+  "tokens": [
+   "case",
+   "cash",
+   "cyberattack",
+   "hand",
+   "here's",
+   "keep",
+   "major",
+   "much",
+   "suggest",
+   "you"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "How much cash should you keep on hand in case of a major cyberattack? Here's what some suggest"
+ },
+ {
+  "tokens": [
+   "2026",
+   "anthropic",
+   "hit",
+   "ipo",
+   "leaderboard",
+   "low",
+   "nearly",
+   "november",
+   "off",
+   "took",
+   "unicorns"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "New Unicorns Hit A 2026 Low In November As Anthropic\u2019s IPO Took Nearly $1T Off The Leaderboard"
+ },
+ {
+  "tokens": [
+   "betakit",
+   "com",
+   "welcome"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Welcome to the new BetaKit.com"
+ },
+ {
+  "tokens": [
+   "addicted",
+   "cocaine",
+   "crack",
+   "geneva",
+   "people",
+   "provide",
+   "vapes"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack"
+ },
+ {
+  "tokens": [
+   "amazon",
+   "area",
+   "chicago",
+   "complaint",
+   "delivery",
+   "drivers",
+   "emails",
+   "exclusive",
+   "face",
+   "labor",
+   "reuters",
+   "show"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "EXCLUSIVE: Amazon to face new labor complaint over Chicago area delivery drivers, emails show - Reuters"
+ },
+ {
+  "tokens": [
+   "big",
+   "center",
+   "data",
+   "meta",
+   "off",
+   "push",
+   "rocky",
+   "start"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Meta\u2019s Big Data Center Push Is Off to a Rocky Start"
+ },
+ {
+  "tokens": [
+   "2026",
+   "best",
+   "digital",
+   "favorites",
+   "notebooks",
+   "put",
+   "test"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)"
+ },
+ {
+  "tokens": [
+   "argentina",
+   "critical",
+   "deal",
+   "focused",
+   "minerals",
+   "prosperity",
+   "sign",
+   "space",
+   "technology"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Argentina and the US Sign a \u2018Technology Prosperity Deal\u2019 Focused on AI, Critical Minerals, and Space"
+ },
+ {
+  "tokens": [
+   "billion",
+   "business",
+   "construction",
+   "focus",
+   "reuters",
+   "sell",
+   "smallest",
+   "tech",
+   "trimble",
+   "unit"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Trimble to sell smallest unit for $2.2 billion to focus on construction tech business - Reuters"
+ },
+ {
+  "tokens": [
+   "beginner",
+   "first",
+   "lectric",
+   "lite3",
+   "review"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Lectric XP Lite3 Review: Beginner-First"
+ },
+ {
+  "tokens": [
+   "anyone",
+   "betray",
+   "building",
+   "competitor",
+   "didn",
+   "hollywood",
+   "mira",
+   "murati",
+   "openai",
+   "portrayal"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\u2018I Didn\u2019t Betray Anyone\u2019: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal"
+ },
+ {
+  "tokens": [
+   "2026",
+   "backyard",
+   "best",
+   "bird",
+   "birding",
+   "feeders",
+   "smart"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The Best Smart Bird Feeders for Backyard Birding (2026)"
+ },
+ {
+  "tokens": [
+   "'revenge",
+   "auctions",
+   "caps",
+   "diana",
+   "dress'",
+   "luxury",
+   "record",
+   "reuters",
+   "sale",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Diana 'revenge dress' sale caps record year for luxury auctions - Reuters"
+ },
+ {
+  "tokens": [
+   "extreme",
+   "gop",
+   "guy",
+   "plan",
+   "right",
+   "starts",
+   "take"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The Extreme Right Has a Plan to Take Over the GOP\u2014and It Starts With This Guy"
+ },
+ {
+  "tokens": [
+   "10m",
+   "alum",
+   "cost",
+   "launch",
+   "low",
+   "mars",
+   "missions",
+   "pre",
+   "raises",
+   "seed",
+   "spacex"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "SpaceX alum raises $10m pre-seed to launch low-cost missions to Mars"
+ },
+ {
+  "tokens": [
+   "38m",
+   "card",
+   "credit",
+   "expansion",
+   "eyes",
+   "fintech",
+   "fresh",
+   "funding",
+   "international",
+   "raises",
+   "round",
+   "yonder"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Credit card fintech Yonder raises \u00a338m in fresh funding round as it eyes international expansion"
+ },
+ {
+  "tokens": [
+   "codes",
+   "deals",
+   "off",
+   "plans",
+   "promo",
+   "select",
+   "total",
+   "wireless"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Total Wireless Promo Codes & Deals: 50% Off Select Plans"
+ },
+ {
+  "tokens": [
+   "cost",
+   "deciding",
+   "fast",
+   "hidden",
+   "leaders",
+   "misread",
+   "pressure"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The hidden cost of deciding fast: why leaders misread their own pressure"
+ },
+ {
+  "tokens": [
+   "2027",
+   "billionaires",
+   "burn",
+   "claude",
+   "dependency",
+   "doom",
+   "ever",
+   "founders",
+   "list",
+   "mongering",
+   "younger"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The 2027 burn list: Claude dependency, ever-younger founders, and doom-mongering billionaires"
+ },
+ {
+  "tokens": [
+   "days",
+   "pipelines",
+   "shortening",
+   "thirty",
+   "training",
+   "workforce",
+   "years"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "\u201cThirty Days, Not Years\u201d: Shortening Workforce Training Pipelines"
+ },
+ {
+  "tokens": [
+   "afd",
+   "consensus",
+   "control",
+   "eastern",
+   "germany",
+   "postwar",
+   "state",
+   "tests"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "AfD control of eastern state tests postwar consensus in Germany"
+ },
+ {
+  "tokens": [
+   "conflict",
+   "explains",
+   "sudan",
+   "world"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "How Sudan\u2019s Conflict Explains the World"
+ },
+ {
+  "tokens": [
+   "deepmind",
+   "ethos",
+   "london's",
+   "reshaping",
+   "scene",
+   "tech"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The DeepMind ethos reshaping London's tech scene"
+ },
+ {
+  "tokens": [
+   "2026",
+   "bets",
+   "corporates",
+   "european",
+   "first",
+   "made",
+   "tech"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "The corporates that made their first bets on European tech in 2026"
+ },
+ {
+  "tokens": [
+   "5bn",
+   "bank",
+   "becomes",
+   "british",
+   "business",
+   "growth",
+   "inside",
+   "investment",
+   "investor",
+   "push",
+   "tech",
+   "top",
+   "year"
+  ],
+  "first_seen": "2026-12-16T19:50:04.149793+00:00",
+  "last_seen": "2026-12-16T19:50:04.149793+00:00",
+  "headline": "Inside the British Business Bank\u2019s \u00a32.5bn-a-year investment push as it becomes UK tech\u2019s top growth investor"
  }
 ]
