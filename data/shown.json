@@ -1,931 +1,5 @@
 [
  {
-  "link": "https://www.bbc.co.uk/news/articles/cwx2en2vrxmdo?at_medium=RSS&at_campaign=rss",
-  "title": "Jensen Huang says he would be 'honoured' to return as Nvidia CEO if board asked him",
-  "tokens": [
-   "'honoured'",
-   "asked",
-   "board",
-   "ceo",
-   "him",
-   "huang",
-   "jensen",
-   "nvidia",
-   "return"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/world/ukraine-drones-russia-crimea-bridge-9.7425197?cmp=rss",
-  "title": "Ukraine cripples Crimean bridge in blow to Putin before meeting with Xi, Trump",
-  "tokens": [
-   "blow",
-   "bridge",
-   "crimean",
-   "cripples",
-   "meeting",
-   "putin",
-   "trump",
-   "ukraine"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cvglr977x3z0o?at_medium=RSS&at_campaign=rss",
-  "title": "UK sanctions firms over Israeli West Bank settlements",
-  "tokens": [
-   "bank",
-   "firms",
-   "israeli",
-   "sanctions",
-   "settlements",
-   "west"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkRSdklpUUw5TWMwRC1JeG1YVHFnY0RXSTZwQmQ1MlJQRUhBb05zV2JUSUtiZnJKMktZRHJvdnNMT0l4NDFUaFBTUW1rZmp3ZVhHTkMwWnZNdDJURnpQZ1h1dEU0QkQ0enNEblk0Sjc2T3VXTWJlOW01SXdQY2RwMk5UTTd1RHcwVHlfdDVqd0ptVEdqSUl5ejVvbTZzcU9aUVhVR2FEU21DYWZTZGFzMlNQU1QyeldHTWc?oc=5",
-  "title": "Nvidia warns chip buyers of legal risks tied to China AI access, CNBC reports - Reuters",
-  "tokens": [
-   "access",
-   "buyers",
-   "china",
-   "chip",
-   "cnbc",
-   "legal",
-   "nvidia",
-   "reuters",
-   "risks",
-   "tied",
-   "warns"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNmpKMTg4SlotMFlUUm5IbzVxR09Id2toRzNNWkM3VEh6S0hiWHpGSmhNbl92RXZKdTIxcXZSY1dHaVRoZWhUbEh0RnN2YWF4bk9KTHZSSGx6UWpSVmVFTXBvMDhMYjN2ZFpWZF9mb1lHaC1JYVZWeHdXSEZId1hvSmZUWHY4Z3FNS1g4UUtrUjlFX3JTcFhUZTM0MmtHa3hTcVJSNDVDS3YzblZLWHhUMzMzUGVIZFU?oc=5",
-  "title": "How the Supreme Court could hinder Trump investigations by Congress - Reuters",
-  "tokens": [
-   "congress",
-   "court",
-   "hinder",
-   "investigations",
-   "reuters",
-   "supreme",
-   "trump"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkxwR0lDSTlWVnhqS0FvQXY0VUllMGZ4MWdtZ0lQVXNTaVNzSlluaFlQV05zcHNDVGpSTFdFM09PZXRXTWZMLTZiYjVIZUFSQm5rejh6SmxOTndicUphR3FrWGR1cER5ODNERFNJbEJtVGxvYnhqT2tZdlhrV3ktdGotQ3VyVmMydG5CN1ZST2l0bVprMHgxN3JFdGNCX1lRMW15OUk1YXRhYmVtS1RCaw?oc=5",
-  "title": "EXCLUSIVE: GM plans 20% boost in robotics as factory costs rise - Reuters",
-  "tokens": [
-   "boost",
-   "costs",
-   "exclusive",
-   "factory",
-   "plans",
-   "reuters",
-   "rise",
-   "robotics"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/bill-c-39-major-projects-fast-track-environmental-concerns-amendments-9.7424528?cmp=rss",
-  "title": "Carney government amends controversial bill to fast-track pipelines and mines",
-  "tokens": [
-   "amends",
-   "bill",
-   "carney",
-   "controversial",
-   "fast",
-   "government",
-   "mines",
-   "pipelines",
-   "track"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/business/crea-october-home-sales-numbers-9.7424208?cmp=rss",
-  "title": "Canadian home sales edged up in October amid overall flat housing market: CREA",
-  "tokens": [
-   "canadian",
-   "crea",
-   "edged",
-   "flat",
-   "home",
-   "housing",
-   "market",
-   "october",
-   "overall",
-   "sales"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/business/jensen-huang-congress-nvidia-exports-9.7424742?cmp=rss",
-  "title": "Former Nvidia CEO Jensen Huang signals willingness to return as CEO",
-  "tokens": [
-   "ceo",
-   "former",
-   "huang",
-   "jensen",
-   "nvidia",
-   "return",
-   "signals",
-   "willingness"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/meta-encryption-services-lawful-access-9.7424473?cmp=rss",
-  "title": "Meta would 'consider' pulling services from Canada if lawful access bill passes as is",
-  "tokens": [
-   "'consider'",
-   "access",
-   "bill",
-   "canada",
-   "lawful",
-   "meta",
-   "passes",
-   "pulling",
-   "services"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.npr.org/2026/11/17/nx-s1-6044255/us-iran-war-latest-bahrain",
-  "title": "Iran launches third round of strikes on Bahrain, host of U.S. Navy's 5th Fleet",
-  "tokens": [
-   "5th",
-   "bahrain",
-   "fleet",
-   "host",
-   "iran",
-   "launches",
-   "navy's",
-   "round",
-   "strikes",
-   "third"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain/",
-  "title": "Pedestal AI raises $4.7 million to agentify the supply chain",
-  "tokens": [
-   "agentify",
-   "chain",
-   "million",
-   "pedestal",
-   "raises",
-   "supply"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://techcrunch.com/2026/11/17/ai-models-can-be-tricked-into-identifying-civilians-as-military-targets-by-telling-them-its-a-game/",
-  "title": "AI models can be tricked into identifying civilians as military targets by telling them it\u2019s a game",
-  "tokens": [
-   "civilians",
-   "game",
-   "identifying",
-   "military",
-   "models",
-   "targets",
-   "telling",
-   "them",
-   "tricked"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.npr.org/2026/11/17/nx-s1-6042514/jack-reed-faa-oversight-ground-stop-funding",
-  "title": "Sen. Jack Reed says FAA needs a real plan, not just more money",
-  "tokens": [
-   "faa",
-   "jack",
-   "money",
-   "needs",
-   "plan",
-   "real",
-   "reed",
-   "sen"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.axios.com/2026/11/17/ai-fed-economic-growth-andreessen",
-  "title": "Tech leaders tell Fed chairman Warsh how AI could transform the economy",
-  "tokens": [
-   "chairman",
-   "economy",
-   "fed",
-   "leaders",
-   "tech",
-   "tell",
-   "transform",
-   "warsh"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamZVTFBIMlk1aHp5ZUZ3ME56bnZlV3NPODhQY3JKcnI2dUtIT0FqSHFveTRSem1Rby14eXY4dnhCci1WWmNJdEZnTnNnOUJldUROSXFWc1I5SmExVXZ2dWlhMWhQSkpqTFJIN1R2aTJsX2tJQ1l6cnhRY2JWdTNpVjNKZFhuelREd1A1S29BYUhDRHlTNWxncUJ3aHFobUU1NFZNTVlkbkxLUWExUFVjWHpOSHo3aE0?oc=5",
-  "title": "EXCLUSIVE: Trump's China data center curb advances despite Amazon, Google, Meta lobbying - Reuters",
-  "tokens": [
-   "advances",
-   "amazon",
-   "center",
-   "china",
-   "curb",
-   "data",
-   "despite",
-   "exclusive",
-   "google",
-   "lobbying",
-   "meta",
-   "reuters",
-   "trump's"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVgtN05zY1JHMFRsZlg2WkdkdGNRMDV4bFl4RllkcWFvVEVyd0QxTUhZWERjUmhIWTlOTkxiNHpxQjJpQTV1ZU45dGNmT2M5MDd4ZkRZeHNxSGNjaTFPdHUyRXJEdHlrSGRuWUlaX0VDRkpWNG9CS2UySmxFajBDQ1NjU0JMcUl6NFNmbFZoOXYyY19GMExQSkZva2VWMWUtUGpLRG93TkRhWHRU?oc=5",
-  "title": "Nvidia shares set for $335 billion swing after earnings, options show - Reuters",
-  "tokens": [
-   "335",
-   "billion",
-   "earnings",
-   "nvidia",
-   "options",
-   "reuters",
-   "set",
-   "shares",
-   "show",
-   "swing"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemNySVhGbms1VkxVYXFsTFdtdVh1MjNQQk16Y1ZfNGFHMFhDRWUtZldZRzJzSWxpNlBLWVpTenJnU2FHZndaVUlEclFtQVNvTzJBWTNpM1p0N3dmWjlyMEFKbkowZkpSanhVcEVLUjZfOWxNcW5OZVFuLTNFNF93ZDd4b0wxX1VzNlJPODdqc0xob1ZrR0xuQkJ6bExvNDdQMk5saFVSdkVBZw?oc=5",
-  "title": "Wall St falls before Nvidia earnings in key AI test; Huang says open to return - Reuters",
-  "tokens": [
-   "earnings",
-   "falls",
-   "huang",
-   "key",
-   "nvidia",
-   "open",
-   "return",
-   "reuters",
-   "test",
-   "wall"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.theguardian.com/technology/2026/nov/17/jensen-huang-testify-congress-nvidia-affair-spy",
-  "title": "Jensen Huang to testify before Congress on \u2018potential breach of national security\u2019",
-  "tokens": [
-   "breach",
-   "congress",
-   "huang",
-   "jensen",
-   "national",
-   "potential",
-   "security",
-   "testify"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cmn504nq5033o?at_medium=RSS&at_campaign=rss",
-  "title": "Nvidia partner Megaspeed being investigated by US government over chip exports",
-  "tokens": [
-   "chip",
-   "exports",
-   "government",
-   "investigated",
-   "megaspeed",
-   "nvidia",
-   "partner"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbjNVcUhFb0FnR0xEdkR6TWNoMWtqcXRQM3pqazFnUWNqYVpGelR5UE5STnotdW5INnNDVVN6TU94SVdyRnNLLXA3Wm9faWU5clg1YTBnVkhFZEJLTVNXS3puUFp1MFduSTJqNUJ0djE5QXhDa0RzRmNIbTJpTmVkaklnaldyamNQVkptRUo1X3ZEX3UwWjI0NzlkNTBfZzJTc042OTRBYnNZMlFLTkZ4UlZ0QTJyMEhSZ3lJVlk4QjRueVp5bTJLbG81bjBaYlJs?oc=5",
-  "title": "Pentagon fails ninth straight audit despite progress in organizing finances - Reuters",
-  "tokens": [
-   "audit",
-   "despite",
-   "fails",
-   "finances",
-   "ninth",
-   "organizing",
-   "pentagon",
-   "progress",
-   "reuters",
-   "straight"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.theguardian.com/us-news/live/2026/nov/17/donald-trump-alaska-senate-race-midterms-democrats-republicans-latest-news-updates",
-  "title": "Democrat Mary Peltola closes in on victory in closely watched US Senate race in Alaska \u2013 live",
-  "tokens": [
-   "alaska",
-   "closely",
-   "closes",
-   "democrat",
-   "live",
-   "mary",
-   "peltola",
-   "race",
-   "senate",
-   "victory",
-   "watched"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/russia-reportedly-wants-finland-to-leave-nato-as-part-of-ukraine-deal-history-geography-explain-why/",
-  "title": "Russia reportedly wants Finland to leave NATO as part of Ukraine deal. History, geography explain why.",
-  "tokens": [
-   "deal",
-   "explain",
-   "finland",
-   "geography",
-   "history",
-   "leave",
-   "nato",
-   "part",
-   "reportedly",
-   "russia",
-   "ukraine",
-   "wants"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/nato-kicks-off-11-nation-starlift-satellite-launch-program/",
-  "title": "NATO kicks off 11-nation Starlift satellite launch program",
-  "tokens": [
-   "kicks",
-   "launch",
-   "nation",
-   "nato",
-   "off",
-   "program",
-   "satellite",
-   "starlift"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOTQ1VUdLUzhnTkJscVVGZkYyMnA5b2QwU0FrTEdDVnR6bXVnU0dZUG8teHFsX3Y3OUlLaVlUTm85S0hEN3gwSW1YMVhoUW1Pb3hXaVNzRDVfaldMaUkyZGhBSmM5N3hlVHVBSDQ2aWRsc19sZkI3Xzg2MGxFMlRwOGY4NElWcTZjQ0x5NkdhWTZ4ejExd1Nqc1B4VDYzOWc2SzdoT0hWTTFQM2xfUklRODZtOXRodFoxV3VVWQ?oc=5",
-  "title": "Jensen Huang's daughter helped steer Nvidia response to Megaspeed scrutiny, FT reports - Reuters",
-  "tokens": [
-   "daughter",
-   "helped",
-   "huang's",
-   "jensen",
-   "megaspeed",
-   "nvidia",
-   "response",
-   "reuters",
-   "scrutiny",
-   "steer"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0JVRTluN1llSzlnQ3d2ZDRDSFYxYkU4OGhkRUwxWFEwWGNJWlIxaUxSNHVSU1Q2bXJjRkRCbnJZV3U4cHY4WXJvZWJGMG5wdTFkck5Pck9PRVl2TGpoQkZPTDVKS2g5T3kzQ0dCSmdrWm1LaWZaa3RKcFNtekRmdmhpNTBaUWVtMkxvdUhFQ2VET3p2Y2lKdFdRZloyS2p4ZnZQTnZJNVE1OTlpc2dn?oc=5",
-  "title": "United Airlines says technology outage that delayed departures has been resolved - Reuters",
-  "tokens": [
-   "airlines",
-   "delayed",
-   "departures",
-   "outage",
-   "resolved",
-   "reuters",
-   "technology",
-   "united"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOEFWMzBNRHVFZGVza1RSRXBVZkxZZlJuUmI3cDYzc1Z0RU4xTmZvM0lWZzBTdFRCXzlaUURKQTBRX2FBakk2eWtXN1JYelhKNjdvRmd1TDZxUFJCQ3puQ0lYOW5aYzd2cmF3YUxCaGtONUE4YXJPc1VRQmY0dGp1NjBZTzFSYUJUdHFramt0SEV1Tmx5TGVlUG1hVHlFbjh1WTdvUWR4N2NCRExCT1lVM1FUZjFiM0ZPeTkxTHJ5Z2w2M3pK?oc=5",
-  "title": "Congo's Ebola outbreak is spreading and killing at a record pace - Reuters",
-  "tokens": [
-   "congo's",
-   "ebola",
-   "killing",
-   "outbreak",
-   "pace",
-   "record",
-   "reuters",
-   "spreading"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORjBMQklCbnU1M3ltaVlHMHRzWmlRSktBX0hPU2hyYkwtSzBsTVhJVllRZDQ4ZFI2QVlGMVp3b3NMLW93aTVjQkplWEtYeHl6R08tOXJEQlZiWURJTTNadTlIVnV6Tlc4UDVhbi1vRVJIV2JXLTRPWmlBb0QzbnRFZzNBVGpEMUR0TWJ6VGdYQjBNOWFycnRvN1JEZjFvSVhETEZWWDkxb0tRSlV4UEE?oc=5",
-  "title": "US hyperscale data centers emit as much as Denmark, report says - Reuters",
-  "tokens": [
-   "centers",
-   "data",
-   "denmark",
-   "emit",
-   "hyperscale",
-   "much",
-   "reuters"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3pCLU9Xd1c1amM5dzdoNy1paUJHS3lMOVdsTkp4ZEdSVG9oanlSRHcyV1Njb25xZ1lfSmFsU0JSNlR2MWVkb0owTDNRQW1zZzdqTXpYUVYzTWJUQnB2YXd0Q2g0eUhZT0lDVzdZSmd3SE1FYnNEQ0RoTWhhZDJYR2llcGlRbzJ3SlB1UXJZRmkxQkNPd2dYMVkydlR4OU96YlE?oc=5",
-  "title": "Canada and China extend trade deals as Xi meets Carney ahead of APEC summit - Reuters",
-  "tokens": [
-   "ahead",
-   "apec",
-   "canada",
-   "carney",
-   "china",
-   "deals",
-   "extend",
-   "meets",
-   "reuters",
-   "summit",
-   "trade"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLUh5YlVmNzRxZm9pNkZLZFQ4YWhKbExkLW51U3R1QWFFb3AzUXZieDdROGpiYVRoZEwycHV3eUVTZWptS1ZTTkdLSG9SNzFYdEVPUGwwOWJVTTV3NThPU2NjX3BsZnlmVUtLanZjZEgzdWZiWkp6NThLUENnMEpxOGZPVnQ2Vm1YWDhoX1UzRkx4SUh2cFhObkxsek1ub0UtNjNfaWNpaU8?oc=5",
-  "title": "Trump and Tehran gamble on time as Iran war stalemate deepens - Reuters",
-  "tokens": [
-   "deepens",
-   "gamble",
-   "iran",
-   "reuters",
-   "stalemate",
-   "tehran",
-   "time",
-   "trump",
-   "war"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cw772jk4rvmxo?at_medium=RSS&at_campaign=rss",
-  "title": "Putin's Crimean Bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
-  "tokens": [
-   "'unprecedented'",
-   "attack",
-   "bridge",
-   "collapses",
-   "crimean",
-   "hails",
-   "partly",
-   "putin's",
-   "ukraine",
-   "zelensky"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/crz9dgz28zwdo?at_medium=RSS&at_campaign=rss",
-  "title": "How the attack on Crimean Bridge unfolded",
-  "tokens": [
-   "attack",
-   "bridge",
-   "crimean",
-   "unfolded"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/crq5vlxxx32no?at_medium=RSS&at_campaign=rss",
-  "title": "Trump lands in Asia ahead of talks with Russian and Chinese presidents",
-  "tokens": [
-   "ahead",
-   "asia",
-   "chinese",
-   "lands",
-   "presidents",
-   "russian",
-   "talks",
-   "trump"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c977p71jx0xxo?at_medium=RSS&at_campaign=rss",
-  "title": "US loses measles elimination status after 26 years amid record case numbers",
-  "tokens": [
-   "case",
-   "elimination",
-   "loses",
-   "measles",
-   "numbers",
-   "record",
-   "status",
-   "years"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cqrlg377638yo?at_medium=RSS&at_campaign=rss",
-  "title": "Palestinian woman, 72, shot dead by Israeli settlers in West Bank, health ministry says",
-  "tokens": [
-   "bank",
-   "dead",
-   "health",
-   "israeli",
-   "ministry",
-   "palestinian",
-   "settlers",
-   "shot",
-   "west",
-   "woman"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cq7825234lgmo?at_medium=RSS&at_campaign=rss",
-  "title": "'It was really scary': Mother describes sheltering during Russia strikes on Kyiv bridge",
-  "tokens": [
-   "'it",
-   "bridge",
-   "describes",
-   "during",
-   "kyiv",
-   "mother",
-   "really",
-   "russia",
-   "scary'",
-   "sheltering",
-   "strikes"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/canada-china-carney-xi-9.7424608?cmp=rss",
-  "title": "Canada and China announce new trade measures and cultural partnerships on Carney's 1st day in Shenzhen",
-  "tokens": [
-   "1st",
-   "announce",
-   "canada",
-   "carney's",
-   "china",
-   "cultural",
-   "day",
-   "measures",
-   "partnerships",
-   "shenzhen",
-   "trade"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/china-canada-tariffs-deal-extended-expanded-trade-pork-seafood-9.7424993?cmp=rss",
-  "title": "Canada has extended and expanded its deal with China. Here's how it affects different sectors",
-  "tokens": [
-   "affects",
-   "canada",
-   "china",
-   "deal",
-   "different",
-   "expanded",
-   "extended",
-   "here's",
-   "sectors"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/edmonton/tc-energy-pipeline-expansion-9.7425116?cmp=rss",
-  "title": "TC Energy plans Alberta pipeline expansion to serve natural gas demand",
-  "tokens": [
-   "alberta",
-   "demand",
-   "energy",
-   "expansion",
-   "gas",
-   "natural",
-   "pipeline",
-   "plans",
-   "serve"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/british-columbia/ai-data-centre-telus-vancouver-9.7424536?cmp=rss",
-  "title": "Telus abandons involvement in 2 Vancouver AI data centres",
-  "tokens": [
-   "abandons",
-   "centres",
-   "data",
-   "involvement",
-   "telus",
-   "vancouver"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/edmonton/red-deer-mayor-ebikes-escooters-hit-and-run-9.7424641?cmp=rss",
-  "title": "Former Red Deer, Alta., mayor seriously hurt in hit and run with e-bike or e-scooter calls for stricter rules",
-  "tokens": [
-   "alta",
-   "bike",
-   "calls",
-   "deer",
-   "former",
-   "hit",
-   "hurt",
-   "mayor",
-   "red",
-   "rules",
-   "run",
-   "scooter",
-   "seriously",
-   "stricter"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/olo-poilievre-staff-exodus-9.7423944?cmp=rss",
-  "title": "Exodus in Poilievre's office as 5 staffers plan departures",
-  "tokens": [
-   "departures",
-   "exodus",
-   "office",
-   "plan",
-   "poilievre's",
-   "staffers"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-  "title": "Google\u2019s Spark AI agent becomes \u2018Tasks\u2019 \u2014 and now it\u2019s free",
-  "tokens": [
-   "agent",
-   "becomes",
-   "free",
-   "google",
-   "spark",
-   "tasks"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://techcrunch.com/2026/11/17/apple-services-including-icloud-app-store-and-apple-music-hit-by-outage/",
-  "title": "Apple services, including iCloud, App Store, and Apple Music, hit by outage",
-  "tokens": [
-   "app",
-   "apple",
-   "hit",
-   "icloud",
-   "including",
-   "music",
-   "outage",
-   "services",
-   "store"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://arstechnica.com/culture/2026/11/humanity-braces-for-an-alien-invasion-in-3-body-problem-s2-teaser/",
-  "title": "Humanity braces for an alien invasion in 3 Body Problem S2 teaser",
-  "tokens": [
-   "alien",
-   "body",
-   "braces",
-   "humanity",
-   "invasion",
-   "problem",
-   "teaser"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://techcrunch.com/2026/11/17/google-to-keep-gemini-chats-for-two-months-up-from-72-hours-even-with-history-off/",
-  "title": "Google to keep Gemini chats for 2 months, up from 72 hours, even with history off",
-  "tokens": [
-   "chats",
-   "even",
-   "gemini",
-   "google",
-   "history",
-   "hours",
-   "keep",
-   "months",
-   "off"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.theverge.com/tech/1035740/meta-instagram-direct-messaging-app",
-  "title": "Meta is testing a new standalone messaging app called Direct",
-  "tokens": [
-   "app",
-   "called",
-   "direct",
-   "messaging",
-   "meta",
-   "standalone",
-   "testing"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://arstechnica.com/tech-policy/2026/11/california-sues-openai-to-stop-public-nuisance-of-out-of-control-ai-agents/",
-  "title": "OpenAI sued by California after admitting to 80 loss-of-control incidents",
-  "tokens": [
-   "admitting",
-   "california",
-   "control",
-   "incidents",
-   "loss",
-   "openai",
-   "sued"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://betakit.com/physical-ai-company-promise-robotics-announces-40-million-series-b-round/",
-  "title": "Physical AI company Promise Robotics announces $40-million Series B round",
-  "tokens": [
-   "announces",
-   "company",
-   "million",
-   "physical",
-   "promise",
-   "robotics",
-   "round",
-   "series"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://sifted.eu/articles/the-family-oussama-ammar-sentenced-prison/",
-  "title": "The Family cofounder sentenced to 16 months in prison",
-  "tokens": [
-   "cofounder",
-   "family",
-   "months",
-   "prison",
-   "sentenced"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.crunchbase.com/venture/robot-factory-workers-genesis-ai-fundraise/",
-  "title": "Genesis AI Raises $500M At $3.5B Valuation To Bring Its Robots To Factories And Warehouses",
-  "tokens": [
-   "500m",
-   "bring",
-   "factories",
-   "genesis",
-   "raises",
-   "robots",
-   "valuation",
-   "warehouses"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://betakit.com/how-quebec-tech-companies-are-turning-breakthrough-technologies-into-global-growth/",
-  "title": "How Qu\u00e9bec Tech companies are turning breakthrough technologies into global growth",
-  "tokens": [
-   "bec",
-   "breakthrough",
-   "companies",
-   "global",
-   "growth",
-   "tech",
-   "technologies",
-   "turning"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://sifted.eu/articles/exclusive-munich-based-humanoid-startup-vesoma-seeks-e50m/",
-  "title": "Exclusive: Munich-based humanoid startup Vesoma seeks \u20ac50m",
-  "tokens": [
-   "50m",
-   "based",
-   "exclusive",
-   "humanoid",
-   "munich",
-   "seeks",
-   "startup",
-   "vesoma"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://news.crunchbase.com/startups/founder-venture-funding-pressure-meerbott-you-loud-clear/",
-  "title": "The Money Cleared The Bank. Now The Founder Is The Risk.",
-  "tokens": [
-   "bank",
-   "cleared",
-   "founder",
-   "money",
-   "risk"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/white-house-officially-nominates-laneve-for-army-chief/",
-  "title": "White House officially nominates LaNeve for Army Chief",
-  "tokens": [
-   "army",
-   "chief",
-   "house",
-   "laneve",
-   "nominates",
-   "officially",
-   "white"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.defensenews.com/global/europe/2026/11/17/lithuanian-president-says-us-troop-rotations-will-continue-beyond-latest-deployment/",
-  "title": "Lithuanian president\u00a0says US troop rotations will continue beyond latest deployment",
-  "tokens": [
-   "beyond",
-   "continue",
-   "deployment",
-   "latest",
-   "lithuanian",
-   "president",
-   "rotations",
-   "troop"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.defenseone.com/business/2026/11/air-force-bets-hybrid-electric-aircraft-transport/417268/",
-  "title": "Air Force bets on hybrid-electric aircraft for transport",
-  "tokens": [
-   "air",
-   "aircraft",
-   "bets",
-   "electric",
-   "force",
-   "hybrid",
-   "transport"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.defensenews.com/global/the-americas/2026/11/17/trump-seeks-nuclear-cuts-at-summit-with-putin-and-xi-but-prospects-are-low/",
-  "title": "Trump seeks nuclear cuts at summit with Putin and Xi, but prospects are low",
-  "tokens": [
-   "cuts",
-   "low",
-   "nuclear",
-   "prospects",
-   "putin",
-   "seeks",
-   "summit",
-   "trump"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/a-new-air-force-stunt-plane-plus-a-shakeup-for-special-operations/",
-  "title": "A new Air Force stunt plane, plus a shakeup for special operations",
-  "tokens": [
-   "air",
-   "force",
-   "operations",
-   "plane",
-   "plus",
-   "shakeup",
-   "special",
-   "stunt"
-  ],
-  "date": "2026-11-17"
- },
- {
-  "link": "https://www.defensenews.com/global/asia-pacific/2026/11/17/new-pact-positions-the-philippines-as-a-defense-hub-for-australian-troops/",
-  "title": "New pact positions the Philippines as a defense hub for Australian troops",
-  "tokens": [
-   "australian",
-   "defense",
-   "hub",
-   "pact",
-   "philippines",
-   "positions",
-   "troops"
-  ],
-  "date": "2026-11-17"
- },
- {
   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSFJMeDVVWnRDWmUydUhCQ0lieV9kZjdRc0xKbHA5ZDlMeG1WZ29rTWJpcGxLSE1EZEttb1Vwd2Zrdl8tX0Q1RVNEbGR0OEZqdWxLdnpkZnFBenNBclduTWhENTdhYnY1WXdjZ2RGRTVDMjFPVkpnZnJVZEZ4VngweEtJWTVlakU2ZEtDWUxTMTliZktETXlvcXFXWTFhdU5GeUIyRUxqUkV4aGFX?oc=5",
   "title": "Democrats nominate Hakeem Jeffries for next US House speaker - Reuters",
   "tokens": [
@@ -25610,5 +24684,940 @@
    "trainer"
   ],
   "date": "2026-12-17"
+ },
+ {
+  "link": "https://www.france24.com/en/video/20261218-historic-vote-defying-trump-republican-congress-quickly-overrides-his-epstein-veto",
+  "title": "'Historic vote': Defying Trump, Republican Congress quickly overrides his Epstein veto",
+  "tokens": [
+   "'historic",
+   "congress",
+   "defying",
+   "epstein",
+   "overrides",
+   "quickly",
+   "republican",
+   "trump",
+   "veto",
+   "vote'"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+  "title": "Congress overrides Trump's Epstein veto",
+  "tokens": [
+   "congress",
+   "epstein",
+   "overrides",
+   "trump's",
+   "veto"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUZjSVI4amxHZEV2R2Z2MGxXUTk0RkRDSmdPSDNKUmZSQWJDOVJiWTRGblZkRFVLdnJvbHEwejlHWjlSZTBCSnV6VzNJam1FaHVNZnU3X0FXZnZ1MGszQ1hVcWZkN1NfUHNWWXBHNlhsQTdMVTFCdmVCb1E0bXVjdHJuX2hhSGwta002R2xpM2hmRFRCVmFXbQ?oc=5",
+  "title": "PODCAST: Japan hikes, Europe hesitates - Reuters",
+  "tokens": [
+   "europe",
+   "hesitates",
+   "hikes",
+   "japan",
+   "podcast",
+   "reuters"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVjhWM3NZYktldU5kN1QzQlh2X05YSmhEcGlhTldXdWYxWmN1cUw1X0dVRlN4MWE4YVNQd3BzNDdYblZQS2tfT2RPcV9nbHBFQkJjODExZWliQWJnVkRXYTdfY21TX21NUkNtY1p4QlJqRDhFY1JxOXdvLWRTSnluV0ZkeHJ6SC1RZjF1ejk3cmxTeHROZ2VVZkkyeDJGck1yMmozYzdBVQ?oc=5",
+  "title": "A day of Republican defiance exposes the limits of Trump's power - Reuters",
+  "tokens": [
+   "day",
+   "defiance",
+   "exposes",
+   "limits",
+   "power",
+   "republican",
+   "reuters",
+   "trump's"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMG5HZ0xGb01SamxDYW1aR3dpb2l4LVZaRmJoQXI2aHNwc3EyOGtXdHkzcXRjNHg0ME41UmJKUXZ1WW52YjJDeHJfQnJfREJDM09fWTE2akZSbWFYUGpRMWdpbi1UbG1hWExPZzJhWk44Rlpud0NIc09kRWdtYzRSaHl6dnFxbXdsVks2aGxHcm96eS1HSi1sSlg1dDBidm5SQlg1SmlQUW41WTJRLUc1MG5EX3ctVlpoSjdoXzd2T3Z5LUhRRlFBWlMyWUhQQ0pC?oc=5",
+  "title": "Ousted Philippine VP Duterte says she accepts her conviction, did not lobby for votes - Reuters",
+  "tokens": [
+   "accepts",
+   "conviction",
+   "duterte",
+   "lobby",
+   "ousted",
+   "philippine",
+   "reuters",
+   "she",
+   "votes"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+  "title": "Ukraine's Zelenskiy says European response this week was like first day of the war - Reuters",
+  "tokens": [
+   "day",
+   "european",
+   "first",
+   "like",
+   "response",
+   "reuters",
+   "ukraine's",
+   "war",
+   "week",
+   "zelenskiy"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss",
+  "title": "Random police stops in Quebec unjustifiably violate Black drivers\u2019 rights, Supreme Court rules",
+  "tokens": [
+   "black",
+   "court",
+   "drivers",
+   "police",
+   "quebec",
+   "random",
+   "rights",
+   "rules",
+   "stops",
+   "supreme",
+   "unjustifiably",
+   "violate"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+  "title": "Luigi Mangione to be sentenced over killing of UnitedHealthcare CEO Brian Thompson \u2013 live",
+  "tokens": [
+   "brian",
+   "ceo",
+   "killing",
+   "live",
+   "luigi",
+   "mangione",
+   "sentenced",
+   "thompson",
+   "unitedhealthcare"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss",
+  "title": "Elizabeth Holmes seeks to overturn fraud conviction, alleges jury didn't see everything related to case",
+  "tokens": [
+   "alleges",
+   "case",
+   "conviction",
+   "didn't",
+   "elizabeth",
+   "everything",
+   "fraud",
+   "holmes",
+   "jury",
+   "overturn",
+   "related",
+   "see",
+   "seeks"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/entertainment/avengers-doomsday-dune-prep-9.7461292?cmp=rss",
+  "title": "Cinemas are 'Dunesday' prepping for what could be the biggest box office weekend ever",
+  "tokens": [
+   "'dunesday'",
+   "biggest",
+   "box",
+   "cinemas",
+   "ever",
+   "office",
+   "prepping",
+   "weekend"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+  "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
+  "tokens": [
+   "bank",
+   "high",
+   "hikes",
+   "japan",
+   "mount",
+   "raises",
+   "rates",
+   "reuters",
+   "risks",
+   "signals",
+   "year",
+   "yen"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
+  "title": "Justin Timberlake tells documentary he was abused as a toddler",
+  "tokens": [
+   "abused",
+   "documentary",
+   "justin",
+   "tells",
+   "timberlake",
+   "toddler"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+  "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+  "tokens": [
+   "epstein",
+   "fight",
+   "files",
+   "gets",
+   "last",
+   "massie",
+   "thomas",
+   "trump",
+   "word"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+  "title": "Google launches Gemini Helium AI model that can cut coding costs",
+  "tokens": [
+   "coding",
+   "costs",
+   "cut",
+   "gemini",
+   "google",
+   "helium",
+   "launches",
+   "model"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+  "title": "Kushner and Witkoff\u2019s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+  "tokens": [
+   "all",
+   "approach",
+   "claim",
+   "fanciful",
+   "kushner",
+   "neutrality",
+   "reveals",
+   "russia",
+   "witkoff",
+   "wrong"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
+  "title": "EXCLUSIVE: DOJ tried to question Commerce official on role in Nvidia chip smuggling probe - Reuters",
+  "tokens": [
+   "chip",
+   "commerce",
+   "doj",
+   "exclusive",
+   "nvidia",
+   "official",
+   "probe",
+   "question",
+   "reuters",
+   "role",
+   "smuggling",
+   "tried"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+  "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+  "tokens": [
+   "darden",
+   "eats",
+   "garden",
+   "olive",
+   "partnership",
+   "rebound",
+   "restaurants",
+   "rises",
+   "stock",
+   "uber"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+  "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show",
+  "tokens": [
+   "cloud",
+   "customers",
+   "documents",
+   "making",
+   "nvidia",
+   "police",
+   "providers",
+   "show"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+  "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
+  "tokens": [
+   "congress",
+   "grilling",
+   "lutnick",
+   "next",
+   "nvidia"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.pbs.org/newshour/show/sen-kim-alleges-lutnick-slow-played-nvidia-probes-for-financial-gain",
+  "title": "Sen. Kim alleges Lutnick 'slow-played' Nvidia probes for financial gain",
+  "tokens": [
+   "'slow",
+   "alleges",
+   "financial",
+   "gain",
+   "kim",
+   "lutnick",
+   "nvidia",
+   "played'",
+   "probes",
+   "sen"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/vescio-funeral-homes-woodbridge-chapel-sanctions-lease-9.7464916?cmp=rss",
+  "title": "Funeral home sanctioned in U.S. over alleged Mafia ties is tenant of Canadian senator's family",
+  "tokens": [
+   "alleged",
+   "canadian",
+   "family",
+   "funeral",
+   "home",
+   "mafia",
+   "sanctioned",
+   "senator's",
+   "tenant",
+   "ties"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+  "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+  "tokens": [
+   "announces",
+   "citizens",
+   "conflict",
+   "defence",
+   "japan",
+   "prepare",
+   "record",
+   "spending",
+   "tells"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help/",
+  "title": "The Pentagon\u2019s acquisition overhaul is stalling. America\u2019s allies can help.",
+  "tokens": [
+   "acquisition",
+   "allies",
+   "america",
+   "help",
+   "overhaul",
+   "pentagon",
+   "stalling"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis",
+  "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
+  "tokens": [
+   "'strong",
+   "citing",
+   "crisis'",
+   "defence",
+   "japan",
+   "overhauls",
+   "sense",
+   "strategy"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1hBazB1UW96RGNvb251T003bTlOZ1Fkcm05S3NneTVqT1VnNmRTeUdvVVoyU2dUNjA5RnpGZTFMVFZGelBpRW5xdU15ZS1teXh1Qlo2bTlOeGxwUERheDVfNlpYdHhWa0ozSFBhM254NnlPdERScTdwYlF6WGhUTEd3UU9qRE02a3YtV3J2dGttM3JUa0E1Mm5NRk0zQkVQbnlHVVdUMWVkc285UTlwMkR3?oc=5",
+  "title": "Micron shares slide as export curbs, weak China demand cloud outlook - Reuters",
+  "tokens": [
+   "china",
+   "cloud",
+   "curbs",
+   "demand",
+   "export",
+   "micron",
+   "outlook",
+   "reuters",
+   "shares",
+   "slide",
+   "weak"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFduREtlOUc3N3FiWjJ4V0Q0cl95QmlWd0EzQXZmVjVRaFdTY3BJQ0l0X2Y5Q2IweHdmd0pscFhoMUJUbnFoYzM2NGxlYUdPT0tJVElCSDZPNmhKRjdxaFZVWVkwSWI1TDNWNUQwdnljM2JJclhOaFZvSUNmTFR5Q3ZyNXM1a2h3Q3Y4dzc5c2gxM2E5SDhXd1Q3TS1ueXh0Q3Vham5pcFh5LS0wUkM4LXZ2NzNkQWozMG9JZThCZXFjMmY5NXM4Zg?oc=5",
+  "title": "Ford recalls more than 343,100 Mustangs in the US over airbag deployment issue, NHTSA says - Reuters",
+  "tokens": [
+   "100",
+   "343",
+   "airbag",
+   "deployment",
+   "ford",
+   "issue",
+   "mustangs",
+   "nhtsa",
+   "recalls",
+   "reuters"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTWN3cXYxRFlmMnFaQ3JQRWRqYldjbEZJdjdGUi1pOGpxai1qMmQ2Mngya3JVbG4wY25JVnl5ZFlxYkRvRjVJeWtJSW96MGktX1RFRUhSbkdoLXR6TW9TOENiMXlnWHlONUVYZXFwQUhTWl9HZXBibEZhbm1ZM1dCdF82VC1GQVdMUGdUQ3NNRkhOb3lHNlplZjRfRmlkbk1td0tNUlBwUkdjTzBfb1V3bE5BQmVSSkI3S2hGSHQ5VQ?oc=5",
+  "title": "EXCLUSIVE: Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say - Reuters",
+  "tokens": [
+   "2027",
+   "chips",
+   "exclusive",
+   "goal",
+   "huawei",
+   "memory",
+   "million",
+   "reuters",
+   "shortage",
+   "sources",
+   "targets",
+   "threatens"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
+  "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
+  "tokens": [
+   "china",
+   "chip",
+   "controls",
+   "demand",
+   "export",
+   "flags",
+   "micron",
+   "pressure",
+   "reuters",
+   "weakness"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+  "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says - Reuters",
+  "tokens": [
+   "2027",
+   "citi",
+   "crypto",
+   "encryption",
+   "etfs",
+   "inflows",
+   "loom",
+   "reuters",
+   "risks",
+   "struggle"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5",
+  "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King - Reuters",
+  "tokens": [
+   "burnham",
+   "consensus",
+   "intervention",
+   "king",
+   "rare",
+   "reuters",
+   "senate",
+   "wants"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+  "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+  "tokens": [
+   "bridge",
+   "crimea",
+   "russia",
+   "russian",
+   "strikes",
+   "ukraine"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+  "title": "German states back commission to assess possible ban on far-right AfD",
+  "tokens": [
+   "afd",
+   "assess",
+   "back",
+   "ban",
+   "commission",
+   "far",
+   "german",
+   "possible",
+   "right",
+   "states"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+  "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+  "tokens": [
+   "antisemitism",
+   "attack",
+   "bondi",
+   "counter",
+   "extra",
+   "inquiry",
+   "prevented",
+   "resources",
+   "terror"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+  "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+  "tokens": [
+   "concealed",
+   "conviction",
+   "elizabeth",
+   "evidence",
+   "fraud",
+   "holmes",
+   "overturn",
+   "saying",
+   "seeks"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+  "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+  "tokens": [
+   "dead",
+   "dinghy",
+   "hits",
+   "island",
+   "italian",
+   "least",
+   "migrants",
+   "off",
+   "rocks"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+  "title": "US man who faced nine execution dates told by judge he can walk free from court",
+  "tokens": [
+   "court",
+   "dates",
+   "execution",
+   "faced",
+   "free",
+   "judge",
+   "man",
+   "nine",
+   "told",
+   "walk"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/business/imperial-esso-mobil-giftcards-cybersecurity-incident-9.7465996?cmp=rss",
+  "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident",
+  "tokens": [
+   "card",
+   "cybersecurity",
+   "esso",
+   "following",
+   "gift",
+   "imperial",
+   "incident",
+   "mobil",
+   "offline",
+   "services",
+   "takes"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/climate/what-on-earth-evs-china-9.7465108?cmp=rss",
+  "title": "For the first time, EVs outsell gas vehicles in China over one year",
+  "tokens": [
+   "china",
+   "evs",
+   "first",
+   "gas",
+   "one",
+   "outsell",
+   "time",
+   "vehicles",
+   "year"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/montreal/transat-fuel-costs-9.7465717?cmp=rss",
+  "title": "Transat casts doubt on its survival after posting $358M annual loss",
+  "tokens": [
+   "358m",
+   "annual",
+   "casts",
+   "doubt",
+   "loss",
+   "posting",
+   "survival",
+   "transat"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss",
+  "title": "How we stopped a global crypto scam powered by AI code",
+  "tokens": [
+   "code",
+   "crypto",
+   "global",
+   "powered",
+   "scam",
+   "stopped"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss",
+  "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
+  "tokens": [
+   "access",
+   "aren't",
+   "assent",
+   "bill",
+   "lawful",
+   "liberals'",
+   "receives",
+   "royal",
+   "troubles"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/poilievre-goldberg-reax-9.7466175?cmp=rss",
+  "title": "Poilievre calls for harsher punishment after Carney's $100 ethics violation fine",
+  "tokens": [
+   "100",
+   "calls",
+   "carney's",
+   "ethics",
+   "fine",
+   "harsher",
+   "poilievre",
+   "punishment",
+   "violation"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+  "title": "OpenAI adds live video chat to ChatGPT",
+  "tokens": [
+   "adds",
+   "chat",
+   "chatgpt",
+   "live",
+   "openai",
+   "video"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
+  "title": "Smartphones have been two-handed devices for years\u2014wide foldables make it official",
+  "tokens": [
+   "devices",
+   "foldables",
+   "handed",
+   "make",
+   "official",
+   "smartphones",
+   "two",
+   "wide",
+   "years"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
+  "title": "Amazon\u2019s latest streaming sticks are over 50 percent off right now",
+  "tokens": [
+   "amazon",
+   "latest",
+   "off",
+   "percent",
+   "right",
+   "sticks",
+   "streaming"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
+  "title": "007 First Light is getting a sequel",
+  "tokens": [
+   "007",
+   "first",
+   "getting",
+   "light",
+   "sequel"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
+  "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
+  "tokens": [
+   "crisis",
+   "europe",
+   "fix",
+   "flailing",
+   "keep",
+   "launch",
+   "plans",
+   "reuse",
+   "rocket"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+  "title": "Thinking Machines launches its real-time AI model in limited preview",
+  "tokens": [
+   "launches",
+   "limited",
+   "machines",
+   "model",
+   "preview",
+   "real",
+   "thinking",
+   "time"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+  "title": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup\u2019s Revenue Will Stick",
+  "tokens": [
+   "capital",
+   "investor",
+   "permanent",
+   "revenue",
+   "series",
+   "startup",
+   "stick",
+   "tells",
+   "ventures",
+   "whether"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://betakit.com/feds-tap-stablecorp-to-build-crypto-evidence-locker-prototype-for-the-rcmp/",
+  "title": "Feds tap Stablecorp to build crypto evidence locker prototype for the RCMP",
+  "tokens": [
+   "build",
+   "crypto",
+   "evidence",
+   "feds",
+   "locker",
+   "prototype",
+   "rcmp",
+   "stablecorp",
+   "tap"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://sifted.eu/articles/europes-most-active-deeptech-investors-of-2026/",
+  "title": "Europe\u2019s most active deeptech investors of 2026",
+  "tokens": [
+   "2026",
+   "active",
+   "deeptech",
+   "europe",
+   "investors"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://betakit.com/agentic-ai-is-exposing-the-cost-of-canadas-open-banking-delays/",
+  "title": "Agentic AI is exposing the cost of Canada\u2019s open banking delays",
+  "tokens": [
+   "agentic",
+   "banking",
+   "canada",
+   "cost",
+   "delays",
+   "exposing",
+   "open"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://sifted.eu/articles/the-european-startups-which-became-unicorns-in-2026/",
+  "title": "The European startups which became unicorns in 2026",
+  "tokens": [
+   "2026",
+   "became",
+   "european",
+   "startups",
+   "unicorns"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://betakit.com/diagram-leads-3-5-million-investment-in-policybook-to-help-insurance-distributors-wrangle-data/",
+  "title": "Diagram leads $3.5-million investment in PolicyBook to help insurance distributors wrangle data",
+  "tokens": [
+   "data",
+   "diagram",
+   "distributors",
+   "help",
+   "insurance",
+   "investment",
+   "leads",
+   "million",
+   "policybook",
+   "wrangle"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns/",
+  "title": "Finland\u2019s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+  "tokens": [
+   "artillery",
+   "atmos",
+   "coastal",
+   "finland",
+   "fixed",
+   "guns",
+   "israeli",
+   "navy",
+   "picks",
+   "replace"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.defensenews.com/global/asia-pacific/2026/12/18/south-korea-bets-big-on-unmanned-weaponry-in-standoff-with-the-north/",
+  "title": "South Korea bets big on unmanned weaponry in standoff with the North",
+  "tokens": [
+   "bets",
+   "big",
+   "korea",
+   "north",
+   "south",
+   "standoff",
+   "unmanned",
+   "weaponry"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.defenseone.com/threats/2026/12/inside-deceptive-global-ai-powered-russian-recruiting-campaign/417874/",
+  "title": "Inside a deceptive, global, AI-powered Russian recruiting campaign",
+  "tokens": [
+   "campaign",
+   "deceptive",
+   "global",
+   "inside",
+   "powered",
+   "recruiting",
+   "russian"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.defensenews.com/global/europe/2026/12/18/after-serbian-explosives-plant-blast-europe-rushes-to-expand-tnt-production/",
+  "title": "After Serbian explosives plant blast, Europe rushes to expand TNT production",
+  "tokens": [
+   "blast",
+   "europe",
+   "expand",
+   "explosives",
+   "plant",
+   "production",
+   "rushes",
+   "serbian",
+   "tnt"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://www.defenseone.com/business/2026/12/defense-firms-can-use-chinese-ai-now-new-rules-may-loom-ahead/417870/",
+  "title": "Defense firms can use Chinese AI for now, but new rules may loom ahead",
+  "tokens": [
+   "ahead",
+   "chinese",
+   "defense",
+   "firms",
+   "loom",
+   "rules",
+   "use"
+  ],
+  "date": "2026-12-18"
+ },
+ {
+  "link": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+  "title": "Brazil to buy 16 more Gripens in $2.1B deal",
+  "tokens": [
+   "brazil",
+   "buy",
+   "deal",
+   "gripens"
+  ],
+  "date": "2026-12-18"
  }
 ]
