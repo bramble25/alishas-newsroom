@@ -1,935 +1,5 @@
 [
  {
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUUgwd0sxUHFEbjgzZERYVTV3U3F0c3BPa3A5LVhNMmt3WDA2azVETnY4MFdSTzJINEI0cmd1cEE2V3FWaDB3UzhabzM2MFlGLWwzUndzTjlURW1uNm1NSll6dkhaVFZ2TjRUMGlxcmVYRkItRWw0N0ZUMHpaUE5SbXJFcFBkX0g2TExDUGtlZVVYNFlMazUxRGVOZlR3eTQ?oc=5",
-  "title": "Duran Duran guitarist and songwriter Andy Taylor dies at 65 - Reuters",
-  "tokens": [
-   "andy",
-   "dies",
-   "duran",
-   "guitarist",
-   "reuters",
-   "songwriter",
-   "taylor"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWHRHWGdZSTZmMFAtdFFZbVlVOTRTUEdYNDlQQVVVaGdua3JjQk1YRmlEOXhSeXk5a0thWjdtSUt2cWZpTVNkV3dveE9McHRhSWVpdjIxd2FuOW84bkRBTlNGcDJ4S3Z3MFBCd3RyWlBDai1mMXlKMkpFUnVBWmtDWk5tVzhFX2F6bzNuS3lYV0Q2bUtCbjlpMUlUZFJwYlM4eGhwcmdB?oc=5",
-  "title": "French actor Gerard Depardieu to face trial for rape, court rules - Reuters",
-  "tokens": [
-   "actor",
-   "court",
-   "depardieu",
-   "face",
-   "french",
-   "gerard",
-   "rape",
-   "reuters",
-   "rules",
-   "trial"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdHZNZk1JMGFzTWozOS1fenA5VWVHci1LeHl5Y0p0ZzVmZ0tNekRmeXczZldtM0tHd0VmbXBtRHRoQVY1ODlzUGhNUkU4LUk1emQ4VEFhQ2k2aTlkblZtZ3JtVGd6akc0MnBYcThoVWxsVWdiWHVOOXZ4NmxXaHZDX29rTUtrZHVzYU80OTc1N0VRemRKVzF0TXBQbFl2QWF2SnI4RGtyNmpHQVV3cmVvTzl6RGVHeW5kaWtjVzNpZVk5cFdCUnhid3YxZlNwTjA?oc=5",
-  "title": "French far-right leader Bardella faces fresh antisemitism accusations in media reports - Reuters",
-  "tokens": [
-   "accusations",
-   "antisemitism",
-   "bardella",
-   "faces",
-   "far",
-   "french",
-   "fresh",
-   "leader",
-   "media",
-   "reuters",
-   "right"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUhZaXItb2lOYVhHRHBoUkpGZFM2Y0ZpQ1dSN3QwUnEyQlBKdmlRVG9fdFM5WS1UNm41dGZnRVhyY1FIbjBvOUNFWEREN1F4S1l1amVSUGFheGl4N1NNbk1ieF9HU3N0azQ1djN1bjA2RWhIc1VhVWVWb0RVbG1HMVlPbFQyb0N5N1ZLTUVZeXlxMDk4d3d0UHh1ajdZeWd3ekx5TU52Z3BDaXdhOU9uN3dtd1lLMXM?oc=5",
-  "title": "SAP considers at least 10,000 job cuts in AI restructuring, Bloomberg reports - Reuters",
-  "tokens": [
-   "000",
-   "bloomberg",
-   "considers",
-   "cuts",
-   "job",
-   "least",
-   "restructuring",
-   "reuters",
-   "sap"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdlRFQ2E5TGktOUVrZlJQQmwtNjFXVnpkbmFUSUhOcExIZEIzNTJRcWFSOURzYkpONlJIQkhBN1NaemtMQi1oYmhWdTJkYUhIRmIyYjE5bjdSSXRpeUJWU2NhSFN6WTZybFJiQS1QSXpyLXdpekxlZ3VMem10R0dtbWs1alpndTRCMTVpOVVoZnFOdkFhb3owcXJYeXBQU01lUmhUQi1oa3ptTGFkUVFlUnRWSWZGVkNjOWRoSVN2elNHZ1dUSFM5WHdJQVRPRjJvVWtz?oc=5",
-  "title": "Mural near Dutch embassy in Moscow depicts missile supplies for Ukraine - Reuters",
-  "tokens": [
-   "depicts",
-   "dutch",
-   "embassy",
-   "missile",
-   "moscow",
-   "mural",
-   "near",
-   "reuters",
-   "supplies",
-   "ukraine"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdjAtVm85ZE55RGw0MXhaM3NVV1NlaHdlazNjODRQQjRPOGh2eDQ5aWYzcmxNSHpVWHNacEhhMDFaRDZ3YWIxalJzY3JCTXdjLVE4RXpmbktlZXNZTUc3RlE0LVhtTlo5Rl8xMm9nOXVPZmZ1eEd2XzJjcXQxX2otajdiUHN6djBScGpldmJvUXBIaG9UeUJxeW5kSWtnTTQ?oc=5",
-  "title": "Trump demands probe of GDP data released before midterms - Reuters",
-  "tokens": [
-   "data",
-   "demands",
-   "gdp",
-   "midterms",
-   "probe",
-   "released",
-   "reuters",
-   "trump"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/politics/f35-canada-us-trade-war-fighters-9.7437398?cmp=rss",
-  "title": "Canada puts more money down on F-35s as fighter review drags on",
-  "tokens": [
-   "35s",
-   "canada",
-   "drags",
-   "fighter",
-   "money",
-   "puts",
-   "review"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/british-columbia/bc-lions-grey-cup-2029-vancouver-9.7437170?cmp=rss",
-  "title": "B.C. Lions to host Grey Cup in 2029",
-  "tokens": [
-   "2029",
-   "cup",
-   "grey",
-   "host",
-   "lions"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/hackers-data-breaches-personal-information-9.7434363?cmp=rss",
-  "title": "So, your personal info was hacked in a breach. Here's how scammers use it against you",
-  "tokens": [
-   "against",
-   "breach",
-   "hacked",
-   "here's",
-   "info",
-   "personal",
-   "scammers",
-   "use",
-   "you"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/toronto/ford-home-invasion-9.7437456?cmp=rss",
-  "title": "Doug Ford encourages people to 'fight back' against home invasions",
-  "tokens": [
-   "'fight",
-   "against",
-   "back'",
-   "doug",
-   "encourages",
-   "ford",
-   "home",
-   "invasions",
-   "people"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.theguardian.com/australia-news/2026/nov/27/hugh-jackman-woodside-gas-project-wa-reef-murray-watt",
-  "title": "Hugh Jackman not wrong to be \u2018concerned\u2019 about Woodside gas project near WA reef, Murray Watt says",
-  "tokens": [
-   "concerned",
-   "gas",
-   "hugh",
-   "jackman",
-   "murray",
-   "near",
-   "project",
-   "reef",
-   "watt",
-   "woodside",
-   "wrong"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.aljazeera.com/news/longform/2026/11/26/how-a-teens-death-raises-questions-about-colombias-security-crackdown?traffic_source=rss",
-  "title": "How a teen\u2019s death raises questions about Colombia\u2019s security crackdown",
-  "tokens": [
-   "colombia",
-   "crackdown",
-   "death",
-   "questions",
-   "raises",
-   "security",
-   "teen"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-  "title": "Grand Theft Auto VI proves why efficiency isn\u2019t a virtue",
-  "tokens": [
-   "auto",
-   "efficiency",
-   "grand",
-   "isn",
-   "proves",
-   "theft",
-   "virtue"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.aljazeera.com/sports/2026/11/26/pep-guardiola-calls-on-world-to-disobey-horror-over-gaza-and-praises-bds?traffic_source=rss",
-  "title": "Pep Guardiola calls on world to \u2018disobey horror\u2019 over Gaza and praises BDS",
-  "tokens": [
-   "bds",
-   "calls",
-   "disobey",
-   "gaza",
-   "guardiola",
-   "horror",
-   "pep",
-   "praises",
-   "world"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.aljazeera.com/news/2026/11/26/un-ruling-disputes-israeli-allegations-used-to-dismiss-unrwa-gaza-staff?traffic_source=rss",
-  "title": "UN ruling disputes Israeli allegations used to dismiss UNRWA Gaza staff",
-  "tokens": [
-   "allegations",
-   "dismiss",
-   "disputes",
-   "gaza",
-   "israeli",
-   "ruling",
-   "staff",
-   "unrwa",
-   "used"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-  "title": "FCC approves SpaceX plan to put AI data centers in space",
-  "tokens": [
-   "approves",
-   "centers",
-   "data",
-   "fcc",
-   "plan",
-   "put",
-   "space",
-   "spacex"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/business/quebecor-starlink-threat-9.7435712?cmp=rss",
-  "title": "The threat of Starlink looms over Quebecor's Telus bid. But are Canadian telecoms actually vulnerable?",
-  "tokens": [
-   "actually",
-   "bid",
-   "canadian",
-   "looms",
-   "quebecor's",
-   "starlink",
-   "telecoms",
-   "telus",
-   "threat",
-   "vulnerable"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.pbs.org/newshour/politics/trump-heads-to-arizona-next-week-for-a-high-stakes-expansion-of-tsmcs-computer-chip-factories",
-  "title": "Trump heads to Arizona next week for a high-stakes expansion of TSMC's computer chip factories",
-  "tokens": [
-   "arizona",
-   "chip",
-   "computer",
-   "expansion",
-   "factories",
-   "heads",
-   "high",
-   "next",
-   "stakes",
-   "trump",
-   "tsmc's",
-   "week"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.france24.com/en/tv-shows/people-profit/20261126-from-leadership-crises-to-tech-outages-can-corporations-rebuild-public-trust",
-  "title": "From leadership crises to tech outages, can corporations rebuild public trust?",
-  "tokens": [
-   "corporations",
-   "crises",
-   "leadership",
-   "outages",
-   "public",
-   "rebuild",
-   "tech",
-   "trust"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.wired.com/story/samsung-promo-codes/",
-  "title": "20% Off Samsung Promo Code | November 2026",
-  "tokens": [
-   "2026",
-   "code",
-   "november",
-   "off",
-   "promo",
-   "samsung"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVE1ZllSR0xRNHFVUjR0WWJjQXF2MllxbUV3WUQ2Vno2WFFCbzkyODBvWjE1WmtscC1rdkVLdVJXUDhUUXFiMDZQbS01akV2UjhQQUFwMWp2aWdrdm5ZQy11b0tvX3BkSVU1WmdUV2J4N2l0UF9tcHVqRzBuWkxhRUVsU1FtMTl1aEhRWkx3RFI2VDlraEhKemFOV0ZEX0todDFpTTBsTndhZk0zclNaWk5lNA?oc=5",
-  "title": "Trump and NATO chief urge Russia to avoid actions that widen Ukraine war - Reuters",
-  "tokens": [
-   "actions",
-   "avoid",
-   "chief",
-   "nato",
-   "reuters",
-   "russia",
-   "trump",
-   "ukraine",
-   "urge",
-   "war",
-   "widen"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-  "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-  "tokens": [
-   "denies",
-   "iran",
-   "italians",
-   "killed",
-   "kuwait",
-   "responsibility",
-   "strike",
-   "two"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/world/italian-workers-killed-kuwait-iran-strike-9.7437089?cmp=rss",
-  "title": "2 Italians killed in Iranian drone attack in Kuwait, Italy says",
-  "tokens": [
-   "attack",
-   "drone",
-   "iranian",
-   "italians",
-   "italy",
-   "killed",
-   "kuwait"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMVYxMVNENzdjcUtUSWdqcXBwVzVhNDNhRkRrdy1PbVZuWG1YYld1Z1dETUtqX01icTZkN1JBaUhDMmpRNE52T09tM0ZLSFFWal9XTnhwdGZId2xOSUhuZVdZVjdVQzNldlZrWEVRYnIyeGlXRVRjU1lmQmFyaDQyY2t3Zk12dzF5VmtQb3pnZjF3NlI5YkJkNml5cDB6R3M0aVBIdVZpVkhfdw?oc=5",
-  "title": "Polish defence ministry to sign agreement with Palantir on Friday - Reuters",
-  "tokens": [
-   "agreement",
-   "defence",
-   "friday",
-   "ministry",
-   "palantir",
-   "polish",
-   "reuters",
-   "sign"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmtPdXRIWFFwMkxPY3ZpT0hvLVRPZVRURVFPbTh1ZVZ6aG1aNnNRU1FocksyRWM4UVJ6amxnd0tpQWdIbU02TEg2elQwY0VjTm9pbFVUNjVNRnA4RENJVTdBRTUwM0tLVktMUW5HNkN3Vm1QY1JuRkMwM3Z6X3F3NUtzWC1LVWF4N01hbTRXSGN1Z2dnTzJ2Y0V5RHlMbmhpQVZXZHp6eDhmcmROb2NHUTNmWFFwMjNsX1RF?oc=5",
-  "title": "Trump uses Thanksgiving message to lash out at political foes, immigrants, federal government - Reuters",
-  "tokens": [
-   "federal",
-   "foes",
-   "government",
-   "immigrants",
-   "lash",
-   "message",
-   "political",
-   "reuters",
-   "thanksgiving",
-   "trump",
-   "uses"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5",
-  "title": "How Trump's proposed tariffs for India compare with rival nations - Reuters",
-  "tokens": [
-   "compare",
-   "india",
-   "nations",
-   "proposed",
-   "reuters",
-   "rival",
-   "tariffs",
-   "trump's"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU05FY1hvQmJod19oM3p3aTZQaS1CdktCWEZsSnk0TmVWREE1a0tmVW5kVnBxdG5VNU1TX2FmWnZ1aTc1UEQyblFkSklCZ3NlcU1XQUZQVDUwTXZ6R3BoVjlRb1RPY0pTNGdmUUdNZkw0Zi1oanJOcXFieGlBdzRTN05pa3FsaVhUWVk0UWpzc0hkN2kySGF6bGRpU1Y1a2IyNi1iaUFQZThLNVZON0E?oc=5",
-  "title": "How China got access to Nvidia's AI chips despite rules to stop them - Reuters",
-  "tokens": [
-   "access",
-   "china",
-   "chips",
-   "despite",
-   "got",
-   "nvidia's",
-   "reuters",
-   "rules",
-   "stop",
-   "them"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPanZEaGMtUmdmSmZPX1BXTmtqRG4xUXpNcFFiRmxWY0d2MnBmR0ZUWVRJM1d6Q0N6QzVjZ2NnYXVZTFNXejg5N2JaeWZTYTlHWlZJNFZYb09kS1JsY0ZadXVrLXZXN0lWNmRQdThKMmZOV1NBd0FYNk1CNnVPN0g5Zkd2ajh0c1l4VlFLbkNCYldadTl3c0Jrek0zak9XeW9BTWJMVkJ3?oc=5",
-  "title": "NEWSLETTER: Jensen is back. What\u2019s next for Nvidia? - Reuters",
-  "tokens": [
-   "back",
-   "jensen",
-   "newsletter",
-   "next",
-   "nvidia",
-   "reuters"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeEZEc0J3bm5VWDRleTFvUll2YlRjYjZCVkVoM19xTURMcTA4MldKRXhDMWdneFM4R3VyVEJnUkxSckEwSmVtcXJFYlNURHdPX05PUnlSQ051cVNCVmpCWTA0TzN4WTN1dUFIcTRtaTl2RmNCeTBGdlhQMC1yVHhpU1NlMS1CSFFHeEpydUpYNkhnV01maUhUSWoxQQ?oc=5",
-  "title": "UK net migration falls to almost three-decade low, excluding pandemic slump - Reuters",
-  "tokens": [
-   "almost",
-   "decade",
-   "excluding",
-   "falls",
-   "low",
-   "migration",
-   "net",
-   "pandemic",
-   "reuters",
-   "slump",
-   "three"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS3V6YWxUNDFXcU90eEFNd1FXdkFwSkF6eGdkQlk3SWwxNlc5cUNfNm45UkJFczdRTDhZOXlKVHR4OWo4SVBsWGs5Rmk5djhnZkpsUmk4azJleTB0SkFDNGVPUVZXV0pjdS03LXQzb0NFWlpWLTU5N1JrUU1VSWYwa0JUdG1kdGxQV3o2R3l3cW84TElnN2FjNjZDemh3eHUwQXRWQ2h0Q2Y1TXBScnczNjZPVF91eVVDWXhmUkJJRzVaMWMtVUYyVEhiaw?oc=5",
-  "title": "Australia's Flight Centre probes data breach in third-party system - Reuters",
-  "tokens": [
-   "australia's",
-   "breach",
-   "centre",
-   "data",
-   "flight",
-   "party",
-   "probes",
-   "reuters",
-   "system",
-   "third"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cqlymky8kpzjo?at_medium=RSS&at_campaign=rss",
-  "title": "German boat dealer suspected of supplying Channel smuggling gangs, BBC finds",
-  "tokens": [
-   "bbc",
-   "boat",
-   "channel",
-   "dealer",
-   "finds",
-   "gangs",
-   "german",
-   "smuggling",
-   "supplying",
-   "suspected"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-  "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-  "tokens": [
-   "bbc",
-   "boats",
-   "confronts",
-   "gangs",
-   "german",
-   "man",
-   "migrant",
-   "small",
-   "supplying",
-   "suspected",
-   "watch"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c9gklryvj24do?at_medium=RSS&at_campaign=rss",
-  "title": "Diesel tanker carrying up to 7,000 tonnes capsizes near Ibiza, killing one",
-  "tokens": [
-   "000",
-   "capsizes",
-   "carrying",
-   "diesel",
-   "ibiza",
-   "killing",
-   "near",
-   "one",
-   "tanker",
-   "tonnes"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/cmlyd76kyx44o?at_medium=RSS&at_campaign=rss",
-  "title": "G\u00e9rard Depardieu to stand trial for alleged rape of actress in 2018, court rules",
-  "tokens": [
-   "2018",
-   "actress",
-   "alleged",
-   "court",
-   "depardieu",
-   "rape",
-   "rard",
-   "rules",
-   "stand",
-   "trial"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/ckm2mz3prq77o?at_medium=RSS&at_campaign=rss",
-  "title": "More than 1,000 flights cancelled or delayed in US as weather disrupts Thanksgiving travel",
-  "tokens": [
-   "000",
-   "cancelled",
-   "delayed",
-   "disrupts",
-   "flights",
-   "thanksgiving",
-   "travel",
-   "weather"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.bbc.co.uk/news/articles/c9m2jke85xzxo?at_medium=RSS&at_campaign=rss",
-  "title": "Pregnant US inmate escapes in prison vehicle after medical appointment",
-  "tokens": [
-   "appointment",
-   "escapes",
-   "inmate",
-   "medical",
-   "pregnant",
-   "prison",
-   "vehicle"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/business/data-breaches-ai-data-protection-9.7436341?cmp=rss",
-  "title": "Data breaches are coming fast and furious. Are businesses doing enough to protect your data?",
-  "tokens": [
-   "breaches",
-   "businesses",
-   "coming",
-   "data",
-   "doing",
-   "enough",
-   "fast",
-   "furious",
-   "protect"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/montreal/supreme-court-bill-21-quebec-9.7436487?cmp=rss",
-  "title": "What's at stake as Canada's top court ruling on Quebec secularism law looms",
-  "tokens": [
-   "canada's",
-   "court",
-   "law",
-   "looms",
-   "quebec",
-   "ruling",
-   "secularism",
-   "stake",
-   "top",
-   "what's"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/saskatchewan/mark-carney-visits-sask-2026-9.7437029?cmp=rss",
-  "title": "Prime Minister Mark Carney visits Yorkton, Sask., ahead of December byelection",
-  "tokens": [
-   "ahead",
-   "byelection",
-   "carney",
-   "december",
-   "mark",
-   "minister",
-   "prime",
-   "sask",
-   "visits",
-   "yorkton"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/toronto/luigi-vescio-funeral-homes-ndrangheta-police-surveillance-9.7436041?cmp=rss",
-  "title": "Funeral boss 'The Undertaker' seen in police surveillance amid Toronto mafia probe",
-  "tokens": [
-   "'the",
-   "boss",
-   "funeral",
-   "mafia",
-   "police",
-   "probe",
-   "seen",
-   "surveillance",
-   "toronto",
-   "undertaker'"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/world/us-excess-capacity-tariffs-reaction-9.7436782?cmp=rss",
-  "title": "China, U.S. allies push back on latest round of White House tariffs",
-  "tokens": [
-   "allies",
-   "back",
-   "china",
-   "house",
-   "latest",
-   "push",
-   "round",
-   "tariffs",
-   "white"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.cbc.ca/news/canada/toronto/ontario-ebike-sarkaria-restriction-9.7436932?cmp=rss",
-  "title": "Ontario will soon require licence, registration, insurance for some e-bikes",
-  "tokens": [
-   "bikes",
-   "insurance",
-   "licence",
-   "ontario",
-   "registration",
-   "require",
-   "soon"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.theverge.com/gadgets/1042483/garmin-forerunner-265s-fitness-tracker-wearable-deal-sale-black-friday",
-  "title": "The Garmin Forerunner 265S is down to $300, its best price of the year",
-  "tokens": [
-   "265s",
-   "300",
-   "best",
-   "forerunner",
-   "garmin",
-   "price",
-   "year"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-  "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-  "tokens": [
-   "ford",
-   "gt41",
-   "hopes",
-   "mans",
-   "unveils",
-   "win"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-  "title": "A month with the iPhone Duo has changed how I use my phone",
-  "tokens": [
-   "changed",
-   "duo",
-   "iphone",
-   "month",
-   "phone",
-   "use"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.theverge.com/gadgets/1035932/apple-macbook-neo-black-friday-2026-deal-sale",
-  "title": "The MacBook Neo is receiving a rare $100 discount for Black Friday",
-  "tokens": [
-   "100",
-   "black",
-   "discount",
-   "friday",
-   "macbook",
-   "neo",
-   "rare",
-   "receiving"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://arstechnica.com/science/2026/11/draining-peatlands-is-responsible-for-a-few-percent-of-our-global-warming/",
-  "title": "Draining peatlands is responsible for a few percent of our global warming",
-  "tokens": [
-   "draining",
-   "few",
-   "global",
-   "peatlands",
-   "percent",
-   "responsible",
-   "warming"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu",
-  "title": "Android app developers will soon have to share their address publicly",
-  "tokens": [
-   "address",
-   "android",
-   "app",
-   "developers",
-   "publicly",
-   "share",
-   "soon"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/",
-  "title": "Feds will now pay 80 percent of costs under AI Compute Access Fund if purchased from a sovereign provider",
-  "tokens": [
-   "access",
-   "compute",
-   "costs",
-   "feds",
-   "fund",
-   "pay",
-   "percent",
-   "provider",
-   "purchased",
-   "sovereign"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://sifted.eu/articles/the-skinner-shah-award-for-journalism/",
-  "title": "Introducing the Skinner-Shah Award for Journalism",
-  "tokens": [
-   "award",
-   "introducing",
-   "journalism",
-   "shah",
-   "skinner"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://betakit.com/closing-canadas-ai-adoption-gap-starts-with-talent-and-ai-literacy/",
-  "title": "Closing Canada\u2019s AI adoption gap starts with talent and AI literacy",
-  "tokens": [
-   "adoption",
-   "canada",
-   "closing",
-   "gap",
-   "literacy",
-   "starts",
-   "talent"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://sifted.eu/articles/elevenlabs-funding-round-raise-33-bn-latest/",
-  "title": "ElevenLabs in talks to raise funding at $33bn valuation, reports say",
-  "tokens": [
-   "33bn",
-   "elevenlabs",
-   "funding",
-   "raise",
-   "talks",
-   "valuation"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://betakit.com/after-mayors-kd-gaffe-montreal-developer-creates-kraft-dinner-themed-city-budget-site/",
-  "title": "After mayor\u2019s KD gaffe, Montr\u00e9al developer creates Kraft-Dinner-themed city budget site",
-  "tokens": [
-   "budget",
-   "city",
-   "creates",
-   "developer",
-   "dinner",
-   "gaffe",
-   "kraft",
-   "mayor",
-   "montr",
-   "site",
-   "themed"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://sifted.eu/articles/exclusive-starforge-fundraise-nuclear-fusion-reactors/",
-  "title": "Exclusive: Starforge raises \u20ac6.6m to build nuclear fusion reactors at scale",
-  "tokens": [
-   "build",
-   "exclusive",
-   "fusion",
-   "nuclear",
-   "raises",
-   "reactors",
-   "scale",
-   "starforge"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
-  "title": "Carla Babb Named Head of Content for Military Times and Defense News",
-  "tokens": [
-   "babb",
-   "carla",
-   "content",
-   "defense",
-   "head",
-   "military",
-   "named",
-   "times"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/israel-increases-defense-budget-by-5-billion-as-concerns-continue-over-future-funding/",
-  "title": "Israel increases defense budget by $5 billion as concerns continue over future funding",
-  "tokens": [
-   "billion",
-   "budget",
-   "concerns",
-   "continue",
-   "defense",
-   "funding",
-   "future",
-   "increases",
-   "israel"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/air-force-issues-boeing-2-8-billion-for-more-kc-46s/",
-  "title": "Air Force issues Boeing $2.8 billion for more KC-46s",
-  "tokens": [
-   "46s",
-   "air",
-   "billion",
-   "boeing",
-   "force",
-   "issues"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.defensenews.com/industry/techwatch/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
-  "title": "US Air Force buys final KC-46 lot under Boeing\u2019s original tanker deal",
-  "tokens": [
-   "air",
-   "boeing",
-   "buys",
-   "deal",
-   "final",
-   "force",
-   "lot",
-   "original",
-   "tanker"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://breakingdefense.com/2026/11/the-us-is-racing-to-fix-its-missile-production-challenge-will-it-work-and-can-partners-help/",
-  "title": "The US is racing to fix its missile production challenge. Will it work, and can partners help?",
-  "tokens": [
-   "challenge",
-   "fix",
-   "help",
-   "missile",
-   "partners",
-   "production",
-   "racing",
-   "work"
-  ],
-  "date": "2026-11-26"
- },
- {
-  "link": "https://www.defensenews.com/global/asia-pacific/2026/11/25/japan-to-use-indian-ranges-for-long-range-missile-training-under-new-pact/",
-  "title": "Japan to use Indian ranges for long-range missile training under new pact",
-  "tokens": [
-   "indian",
-   "japan",
-   "long",
-   "missile",
-   "pact",
-   "range",
-   "ranges",
-   "training",
-   "use"
-  ],
-  "date": "2026-11-26"
- },
- {
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnhWb2oyc2Qta3k0bUhwbGZTcWZMREZ0VU41eVNZWDJZTDlBcmMxZzFrLXlmVGJpUHBRbVdBRlNoQU9lWUlIcVpMcXQwWWpyYVJ2eDJQa1ZvNFU5MUFHLWdpQW1BVloyUW5lTUlVSlFpLXJwVHNLMl9fQnBFTTNnemY4Q0JiUkN3SXFndG1pX1l1TmdySFJDOHJlWC1fMnE3cjlaVFB5M1hWbU0?oc=5",
   "title": "EXCLUSIVE: Hackers breach US Air Force flagship Cloud One computing platform - Reuters",
   "tokens": [
@@ -25060,5 +24130,689 @@
    "sub"
   ],
   "date": "2026-12-26"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+  "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
+  "tokens": [
+   "clash",
+   "fires",
+   "israeli",
+   "netanyahu",
+   "police",
+   "pro",
+   "protesters",
+   "reuters",
+   "set"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss",
+  "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+  "tokens": [
+   "beirut",
+   "figure",
+   "hezbollah",
+   "israeli",
+   "killed",
+   "near",
+   "senior",
+   "strike"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+  "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says - Reuters",
+  "tokens": [
+   "domestic",
+   "first",
+   "missiles",
+   "reuters",
+   "russia",
+   "strikes",
+   "time",
+   "ukraine",
+   "using",
+   "zelenskiy"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHF1eWdYM2lNdUI3OUlidXR5eEo5LU04QUhKczdQZ3ZsT3Nqa0JUblh1OWlNOUVEXzJ5MVdLUHB6NU9oX2k1dEZEeFJMMGhSTXhVM0NVTkRfaGVGcFdlZ1JaVHFVUVRqdUlCdUhpc3pQUXplSVhmZkRnSlQ4Q1dESkFXMUlObm1kM2ZBdGVnOUxpd2Fz?oc=5",
+  "title": "AFYONbe.IS%5EG15 - | Stock Price & Latest News - Reuters",
+  "tokens": [
+   "5eg15",
+   "afyonbe",
+   "latest",
+   "price",
+   "reuters",
+   "stock"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+  "title": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+  "tokens": [
+   "bekaa",
+   "commander",
+   "group's",
+   "hezbollah",
+   "israeli",
+   "killing",
+   "military",
+   "reuters",
+   "strike"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+  "title": "Historic Paris BHV department store closes after 170 years",
+  "tokens": [
+   "170",
+   "bhv",
+   "closes",
+   "department",
+   "historic",
+   "paris",
+   "store",
+   "years"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss",
+  "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+  "tokens": [
+   "ahead",
+   "authorities",
+   "cameroon",
+   "concert",
+   "french",
+   "killed",
+   "least",
+   "rapper",
+   "stampede",
+   "tiakola's"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.pbs.org/newshour/world/russian-attacks-kill-12-in-ukraine-as-european-nations-report-drone-crashes-and-incursions",
+  "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+  "tokens": [
+   "attacks",
+   "crashes",
+   "drone",
+   "european",
+   "incursions",
+   "kill",
+   "nations",
+   "russian",
+   "ukraine"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss",
+  "title": "Canadian Army testing use of robot dogs for bomb disposal",
+  "tokens": [
+   "army",
+   "bomb",
+   "canadian",
+   "disposal",
+   "dogs",
+   "robot",
+   "testing",
+   "use"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/british-columbia/combined-sewer-overflows-green-infrastructure-vancouver-bc-9.7465939?cmp=rss",
+  "title": "Raw sewage spills into Vancouver waterways when it rains \u2014 this advocate is tracking the flow",
+  "tokens": [
+   "advocate",
+   "flow",
+   "rains",
+   "raw",
+   "sewage",
+   "spills",
+   "tracking",
+   "vancouver",
+   "waterways"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+  "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+  "tokens": [
+   "commander",
+   "eastern",
+   "hezbollah",
+   "israel",
+   "killing",
+   "launches",
+   "lebanon",
+   "military",
+   "reuters",
+   "strikes",
+   "wave"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+  "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+  "tokens": [
+   "avalanches",
+   "himalayan",
+   "landslides",
+   "rain",
+   "raises",
+   "record",
+   "snow",
+   "threat"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+  "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+  "tokens": [
+   "battlefield",
+   "consumer",
+   "disrupt",
+   "edtech",
+   "impact",
+   "social",
+   "startup",
+   "startups",
+   "top"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+  "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+  "tokens": [
+   "battlefield",
+   "biotech",
+   "disrupt",
+   "health",
+   "pharma",
+   "startup",
+   "startups",
+   "top",
+   "wellness"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://globalnews.ca/news/12207628/canada-cohere-investment-concerns/",
+  "title": "Feds\u2019 bet on AI company Cohere raises red flags among some critics",
+  "tokens": [
+   "among",
+   "bet",
+   "cohere",
+   "company",
+   "critics",
+   "feds",
+   "flags",
+   "raises",
+   "red"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+  "title": "\u2018Godfather of AI\u2019 warns AI has little incentive to \u2018keep us around\u2019",
+  "tokens": [
+   "around",
+   "godfather",
+   "incentive",
+   "keep",
+   "little",
+   "warns"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
+  "title": "Serbia to choose a president in vote overshadowed by deadly munitions plant explosion - Reuters",
+  "tokens": [
+   "choose",
+   "deadly",
+   "explosion",
+   "munitions",
+   "overshadowed",
+   "plant",
+   "president",
+   "reuters",
+   "serbia",
+   "vote"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.france24.com/en/serbia-to-choose-a-president",
+  "title": "Serbia to choose a president",
+  "tokens": [
+   "choose",
+   "president",
+   "serbia"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://nationalpost.com/news/canada/what-canadas-lone-elected-senator-thinks-about-all-the-upper-house-drama/",
+  "title": "What Canada\u2019s lone elected senator thinks about all the upper-house drama",
+  "tokens": [
+   "all",
+   "canada",
+   "drama",
+   "elected",
+   "house",
+   "lone",
+   "senator",
+   "thinks",
+   "upper"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
+  "title": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
+  "tokens": [
+   "'stronger",
+   "activities",
+   "before'",
+   "continue",
+   "iran",
+   "nuclear",
+   "reuters"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+  "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+  "tokens": [
+   "finances",
+   "iran",
+   "military",
+   "prioritises",
+   "reuters",
+   "spending",
+   "squeezes",
+   "war"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+  "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+  "tokens": [
+   "accounts",
+   "child",
+   "claimed",
+   "musk",
+   "reuters",
+   "shares",
+   "spacex",
+   "transfer",
+   "two"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
+  "title": "China completes US trade barrier probes, holds back findings - Reuters",
+  "tokens": [
+   "back",
+   "barrier",
+   "china",
+   "completes",
+   "findings",
+   "holds",
+   "probes",
+   "reuters",
+   "trade"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+  "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return - Reuters",
+  "tokens": [
+   "bangladesh",
+   "hasina's",
+   "indian",
+   "planned",
+   "promises",
+   "return",
+   "reuters",
+   "security",
+   "sheikh",
+   "state"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaVpQLTc1TWdycWdoWmRhZm9rSVBvYTFaU2hrS1VwRkdUSUZnSnI0UU1vV2ZiS1hXTU54YWJGZFVuTUNlaWlEdXVYSjJ6bXpYUGVVNHM3dUxiVnZsU3o2aGpmZ3VYVzliQ002Z0o1SHNWQ3pwdmcwZENaMU1kaWM1N0lYZE9iTDZqM0xZc1BoX1BVdWx5Nm1fcHdkRUhnRmxPOUdZUG4td1AzS29pemFNQWFoTklpamllQURFMl9nSVBvM0NJSUUtT014Ukg?oc=5",
+  "title": "Canada's Rogers says cyber incident hit some internet, TV customers; data accessed - Reuters",
+  "tokens": [
+   "accessed",
+   "canada's",
+   "customers",
+   "cyber",
+   "data",
+   "hit",
+   "incident",
+   "internet",
+   "reuters",
+   "rogers"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+  "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+  "tokens": [
+   "commander",
+   "funeral",
+   "hezbollah",
+   "israeli",
+   "killed",
+   "place",
+   "strike",
+   "taking"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+  "tokens": [
+   "'shaky'",
+   "activity",
+   "ambassador",
+   "attention",
+   "cuba's",
+   "draws",
+   "military",
+   "regime"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+  "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+  "tokens": [
+   "bolivia",
+   "heatwave",
+   "kills",
+   "linked",
+   "president"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+  "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+  "tokens": [
+   "cameroon",
+   "concert",
+   "crush",
+   "killed",
+   "stadium",
+   "tiakola"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+  "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+  "tokens": [
+   "debris",
+   "houthi",
+   "intercepted",
+   "killed",
+   "missile",
+   "officials",
+   "riyadh",
+   "two",
+   "women"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+  "title": "Beirut flights to resume after street protests stopped air travel",
+  "tokens": [
+   "air",
+   "beirut",
+   "flights",
+   "protests",
+   "resume",
+   "stopped",
+   "street",
+   "travel"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss",
+  "title": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
+  "tokens": [
+   "hospitals",
+   "integrating",
+   "privacy",
+   "protect",
+   "shorten",
+   "times",
+   "trying",
+   "wait",
+   "while"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/calgary/yamnuska-wolfdog-sanctuary-wolves-dogs-alberta-9.7440590?cmp=rss",
+  "title": "Alberta wolfdog sanctuary working to raise awareness on 'very misunderstood' animals",
+  "tokens": [
+   "'very",
+   "alberta",
+   "animals",
+   "awareness",
+   "misunderstood'",
+   "raise",
+   "sanctuary",
+   "wolfdog",
+   "working"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353?cmp=rss",
+  "title": "The last tree on Sable Island is dead. But that's OK",
+  "tokens": [
+   "dead",
+   "island",
+   "last",
+   "sable",
+   "that's",
+   "tree"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/entertainment/top-26-movies-of-2026-9.7461172?cmp=rss",
+  "title": "From Artificial to Wildwood: The Top 26 movies of 2026. And a few more",
+  "tokens": [
+   "2026",
+   "artificial",
+   "few",
+   "movies",
+   "top",
+   "wildwood"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/manitoba/derelict-daycare-lawsuit-east-st-paul-9.7473464?cmp=rss",
+  "title": "Builder of unopened Manitoba daycare completed in 2024 sues province, real estate trust",
+  "tokens": [
+   "2024",
+   "builder",
+   "completed",
+   "daycare",
+   "estate",
+   "manitoba",
+   "province",
+   "real",
+   "sues",
+   "trust",
+   "unopened"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss",
+  "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+  "tokens": [
+   "calgary",
+   "family",
+   "force",
+   "hollywood",
+   "john",
+   "link",
+   "maestro",
+   "ottawa",
+   "strong",
+   "surprise",
+   "williams"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+  "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget",
+  "tokens": [
+   "favorite",
+   "gadget",
+   "kid",
+   "latest",
+   "mini",
+   "yoto"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+  "title": "How China\u2019s EVs became an existential threat to the US",
+  "tokens": [
+   "became",
+   "china",
+   "evs",
+   "existential",
+   "threat"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "tokens": [
+   "crypto",
+   "engineering",
+   "hacks",
+   "korean",
+   "north",
+   "powered",
+   "reportedly",
+   "social"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+  "title": "It\u2019s a tough time for influencers",
+  "tokens": [
+   "influencers",
+   "time",
+   "tough"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "tokens": [
+   "abandon",
+   "advice",
+   "back",
+   "chatbots",
+   "finds",
+   "medical",
+   "push",
+   "safe",
+   "study",
+   "users"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+  "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+  "tokens": [
+   "battlefield",
+   "clean",
+   "disrupt",
+   "energy",
+   "food",
+   "startup",
+   "startups",
+   "tech",
+   "top"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://betakit.com/last-mile-delivery-company-uniuni-placed-into-receivership-after-stranding-packages-over-holidays/",
+  "title": "Last-mile delivery company UniUni placed into receivership after stranding packages over holidays",
+  "tokens": [
+   "company",
+   "delivery",
+   "holidays",
+   "last",
+   "mile",
+   "packages",
+   "placed",
+   "receivership",
+   "stranding",
+   "uniuni"
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "link": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/",
+  "title": "US Navy ship spotted off Cuba as fears of military strike mount",
+  "tokens": [
+   "cuba",
+   "fears",
+   "military",
+   "mount",
+   "navy",
+   "off",
+   "ship",
+   "spotted",
+   "strike"
+  ],
+  "date": "2026-12-27"
  }
 ]
