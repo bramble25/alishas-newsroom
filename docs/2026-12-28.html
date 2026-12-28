@@ -1,0 +1,413 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link href='https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+<title>Brief, 28 December 2026</title>
+<style>
+:root{
+  --paper:#F2F3F4; --ink:#101112; --ink-mid:#5B5F63; --ink-quiet:#8D9296;
+  --rule:#D6D8DA; --placeholder:#E2E4E6; --accent:#C8102E;
+  --col:3;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--paper); color:var(--ink);
+  font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.45; -webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:1280px; margin:0 auto; padding:36px 28px 96px}
+
+/* masthead ---------------------------------------------------------------- */
+.mast{display:flex; align-items:flex-start; justify-content:space-between;
+  gap:24px; margin-bottom:44px}
+.mark{font-size:44px; font-weight:800; letter-spacing:-.03em; line-height:.95;
+  margin:0; color:var(--ink)}
+.mast-right{text-align:right; padding-top:6px}
+.mast-date{font-size:11px; font-weight:500; letter-spacing:.06em;
+  color:var(--ink-quiet); margin:0 0 2px}
+.mast-tally{font-size:11px; font-weight:400; color:var(--ink-quiet); margin:0 0 8px}
+nav{display:flex; justify-content:flex-end; align-items:baseline; gap:14px;
+  font-size:11px; font-weight:500; letter-spacing:.06em}
+nav a{color:var(--ink-mid); border-bottom:1px solid var(--rule); padding-bottom:1px}
+nav a:hover{color:var(--ink); border-bottom-color:var(--ink)}
+nav .sp{width:2px}
+
+/* section header ---------------------------------------------------------- */
+.sec{margin-bottom:52px}
+.sec-head{display:flex; align-items:center; gap:12px; margin:0 0 14px}
+.sec-badge{flex:0 0 auto; width:28px; height:28px; border-radius:50%;
+  background:var(--ink); color:var(--paper); display:flex; align-items:center;
+  justify-content:center; font-size:12px; font-weight:700; text-transform:uppercase}
+.sec-title{font-size:34px; font-weight:700; letter-spacing:-.02em; line-height:1;
+  margin:0; text-transform:uppercase}
+.sec-rule{height:1px; background:var(--rule); margin:0 0 0}
+.sec-gist{font-size:12px; color:var(--ink-mid); margin:12px 0 0; max-width:62ch}
+
+/* card grid --------------------------------------------------------------- */
+.grid{display:grid; grid-template-columns:repeat(var(--col),1fr); margin-top:0}
+.card{display:flex; flex-direction:column; padding:22px 20px 24px;
+  border-right:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  min-width:0}
+.card:nth-child(3n){border-right:none}
+.card-hl{font-size:14px; font-weight:600; line-height:1.25; letter-spacing:-.005em;
+  margin:0 0 8px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical;
+  overflow:hidden; border-bottom:1px solid transparent}
+.card-hl:hover{border-bottom-color:var(--ink)}
+.card-sum{font-size:12px; font-weight:400; line-height:1.4; color:var(--ink-mid);
+  margin:0 0 18px; display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden}
+.card-meta{display:flex; align-items:flex-end; justify-content:space-between;
+  gap:10px; margin-top:auto; margin-bottom:12px}
+.tags{display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0;
+  font-size:10px; font-weight:500; letter-spacing:.05em; color:var(--ink-quiet);
+  padding-bottom:5px}
+.dot{flex:0 0 auto; width:14px; height:14px; border-radius:50%; background:var(--ink);
+  color:var(--paper); display:flex; align-items:center; justify-content:center;
+  font-size:8px; font-weight:700; text-transform:uppercase}
+.tags .run{color:var(--ink-mid)}
+.tags .gate{color:var(--ink-mid)}
+.card-n{flex:0 0 auto; font-size:32px; font-weight:500; line-height:1;
+  letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--ink-quiet)}
+.card-n.mid{color:var(--ink)}
+.card-n.hot{color:var(--accent)}
+.card-media{position:relative; width:100%; aspect-ratio:4/3;
+  background:var(--placeholder); overflow:hidden}
+.card-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+
+/* by outlet --------------------------------------------------------------- */
+.cols{display:grid; grid-template-columns:repeat(var(--col),1fr)}
+.col{padding:22px 20px 24px; border-right:1px solid var(--rule);
+  border-bottom:1px solid var(--rule); min-width:0}
+.col:nth-child(3n){border-right:none}
+.col h3{font-size:12px; font-weight:700; letter-spacing:.06em; margin:0 0 4px;
+  text-transform:uppercase}
+.col .lede{font-size:11px; color:var(--ink-quiet); margin:0 0 12px; line-height:1.35}
+.col ul{list-style:none; margin:0; padding:0}
+.col li{margin-bottom:10px; font-size:13px; font-weight:500; line-height:1.3}
+.col li a{border-bottom:1px solid transparent}
+.col li a:hover{border-bottom-color:var(--ink)}
+
+/* occasional section ------------------------------------------------------ */
+/* Inverted on purpose. It appears only when a research publisher posts, so it
+   should be impossible to miss and impossible to confuse with a daily block. */
+.sec.occ{background:var(--ink); color:var(--paper); padding:26px 24px 10px;
+  margin-left:-24px; margin-right:-24px}
+.sec.occ .sec-badge{background:var(--paper); color:var(--ink)}
+.sec.occ .sec-title{color:var(--paper)}
+.sec.occ .sec-rule{background:#3A3D40}
+.sec.occ .sec-gist{color:#A8ACB0}
+.occ-list{margin-top:18px}
+.occ-item{display:flex; gap:18px; padding:18px 0; border-bottom:1px solid #3A3D40}
+.occ-item:last-child{border-bottom:none}
+.occ-media{flex:0 0 172px; aspect-ratio:3/2; background:#2A2D30;
+  position:relative; overflow:hidden}
+.occ-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+.occ-body{flex:1; min-width:0}
+.occ-hl{display:block; font-size:17px; font-weight:600; line-height:1.25;
+  letter-spacing:-.01em; margin:0 0 6px; color:var(--paper);
+  border-bottom:1px solid transparent}
+.occ-hl:hover{border-bottom-color:var(--paper)}
+.occ-sum{font-size:13px; line-height:1.45; color:#A8ACB0; margin:0 0 8px;
+  max-width:64ch}
+.occ-meta{font-size:10px; font-weight:500; letter-spacing:.05em; color:#8A8E92;
+  margin:0; display:flex; align-items:center; flex-wrap:wrap}
+.occ-meta .sep{display:inline-block; width:3px; height:3px; border-radius:50%;
+  background:#5A5E62; margin:0 8px}
+.sec.occ a:focus-visible{outline-color:var(--paper)}
+
+footer{margin-top:56px; padding-top:16px; border-top:1px solid var(--rule);
+  font-size:11px; color:var(--ink-quiet); max-width:72ch; line-height:1.5}
+
+a:focus-visible,.card-hl:focus-visible{outline:2px solid var(--accent);
+  outline-offset:2px; border-bottom-color:transparent}
+
+@media (max-width:1023px){
+  :root{--col:2}
+  .card:nth-child(3n),.col:nth-child(3n){border-right:1px solid var(--rule)}
+  .card:nth-child(2n),.col:nth-child(2n){border-right:none}
+  .mark{font-size:36px}
+  .sec-title{font-size:28px}
+}
+@media (max-width:767px){
+  :root{--col:1}
+  .wrap{padding:24px 16px 72px}
+  .mast{flex-direction:column; gap:14px}
+  .mast-right{text-align:left; padding-top:0}
+  nav{justify-content:flex-start}
+  .mark{font-size:34px}
+  .sec-title{font-size:24px}
+  .sec-badge{width:24px; height:24px; font-size:11px}
+  .sec.occ{margin-left:-16px; margin-right:-16px; padding:22px 16px 8px}
+  .occ-item{flex-direction:column; gap:12px}
+  .occ-media{flex:0 0 auto; width:100%; aspect-ratio:16/9}
+  .occ-hl{font-size:16px}
+  .card,.col{padding:20px 0 22px; border-right:none}
+  .card:nth-child(3n),.card:nth-child(2n),
+  .col:nth-child(3n),.col:nth-child(2n){border-right:none}
+  .card-n{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important; animation:none!important;
+    scroll-behavior:auto!important}
+}
+</style></head><body><div class='wrap'>
+<header class='mast'>
+<h1 class='mark'>Alisha&#x27;s newsroom</h1>
+<div class='mast-right'>
+<p class='mast-date'>Monday, 28 December 2026</p>
+<p class='mast-tally'>333 stories in, 22 shown</p>
+<nav><a href='2026-12-27.html'>previous</a><span class='sp'></span><a href='archive.html'>archive</a></nav>
+</div></header>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>T</span><h2 class='sec-title'>Top stories</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss'>Trump says chips export control bill can become law, but he won&#x27;t sign it</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='4 outlets covering this: CBC News, CNBC, PBS NewsHour, The Verge'>4</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/dc571c91-3e01-4297-8cab-0a1b8c91018d,1798409377545/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C195%2C3742%2C2104%29%3B' alt='Trump says chips export control bill can become law, but he won&#x27;t sign it' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss'>Why has the US struck Cuba and what do we know so far?</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: BBC News, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg' alt='Why has the US struck Cuba and what do we know so far?' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference'>Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span></span>
+<span class='card-n ' title='3 outlets covering this: Al Jazeera, CNBC, The Guardian'>3</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=826fc2c91026f09e29ef14eed11b008c' alt='Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ3VYYlNkVmJEaXM5NU1wMzJlNVpMVzZ0anVKMVJ2SWRxS3NsVlpxdVdpRU5xWk5QT3Z4NjVyTjMybDVaS3JKNVBXRDdHSXhtLXpYbW96akpFdk10T2Z5Q1Q1YVlFbGxJLWgtbFltQjNsWW1RWVVIclRrMEZCdTNoNHV1OTVrOEt1MXp0MmdMNHUtaW9wOGI2Sk1Bcw?oc=5'>US prepared for Cuba retaliation that never came - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMipAFBVV95cUxNRURxbTU1eWNtX3F0RFlZN3FDZDFzXzFxVTFxb2M1UWJKcmNTU0NoSmRaMUlmZmZxeXZwY2dVaDlTdC1faEhEYVlZRUZKUy1BQXI2SjNEdE9GZ21ETGtXR1VrX1VRcllPbC1lN3BsWEpBRWZjX3dSOU5laUswS3RPVWZWbUNZVFE2aGtsd1JVNEt0VV9zMEthYUI0WTJkcmRQbEJBdA?oc=5'>Polymarket bets placed before US strikes on Cuba, report says - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5'>Trump calls Cuba &#x27;direct threat&#x27; to US after ordering overnight attacks on Havana - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Trump calls Cuba &#x27;direct threat&#x27; to US after ordering overnight attacks on Havana - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>C</span><h2 class='sec-title'>Canada</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss'>Putin apologizes to Finland president for Russian missile incursion, blames technical fault</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='4 outlets covering this: CBC News, CBC Politics, Reuters Technology, Reuters World'>4</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/d52789cd-c532-4721-bf53-4917176be459,1798482954496/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C519%2C6144%2C3456%29%3B' alt='Putin apologizes to Finland president for Russian missile incursion, blames technical fault' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583?cmp=rss'>Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span><span class='run'>day 5</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC Business, CBC News, NPR'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/7005f065-aecd-4ce3-899d-9643b8dc54ec,1798468220796/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C7080%2C3982%29%3B' alt='Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss'>U.S. strikes on Cuba draw international condemnation as Trump threatens further action</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, CBC Politics'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/7c3a372b-4301-44f3-8427-fed1a51bd598,1798476833724/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C1920%2C1080%29%3B' alt='U.S. strikes on Cuba draw international condemnation as Trump threatens further action' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba'>World leaders react to U.S. attack on Cuba, predominantly with condemnation</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>N</span><span>NPR</span></span>
+<span class='card-n ' title='2 outlets covering this: NPR, Toronto Star'>2</span>
+</div>
+<div class='card-media'><img src='https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4239x2826+0+0/resize/4239x2826!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2F23%2F1a521b8a474fb57e7d4df60961b3%2Fap26362455428134.jpg' alt='World leaders react to U.S. attack on Cuba, predominantly with condemnation' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>S</span><h2 class='sec-title'>Startups and venture</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.pbs.org/newshour/world/what-we-know-about-the-u-s-military-strike-on-cuba'>What we know about the U.S. military strike on Cuba</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>P</span><span>PBS NewsHour</span></span>
+<span class='card-n ' title='3 outlets covering this: Al Jazeera, France 24, PBS NewsHour'>3</span>
+</div>
+<div class='card-media'><img src='https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-28T165944Z_1654180576_RC24HPA83DC4_RTRMADP_3_CUBA-CRISIS-USA-1024x683.jpg' alt='What we know about the U.S. military strike on Cuba' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5'>As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='1 outlets covering this: Reuters World'>1</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/'>When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>TechCrunch</span></span>
+<span class='card-n ' title='1 outlets covering this: TechCrunch'>1</span>
+</div>
+<div class='card-media'><img src='https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800' alt='When OpenAI ships your roadmap: 5 lessons for AI founders in 2027' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric'>Trump is talking about Cuba like he talked about Iran</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>A</span><span>Axios</span></span>
+<span class='card-n ' title='1 outlets covering this: Axios'>1</span>
+</div>
+<div class='card-media'><img src='https://images.axios.com/yd7Ulpa6SYoKU8VzZKsBRHjDd-s=/0x452:7852x4869/1366x768/2026/12/28/1798472040287.jpg' alt='Trump is talking about Cuba like he talked about Iran' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/'>The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>TechCrunch</span></span>
+<span class='card-n ' title='1 outlets covering this: TechCrunch'>1</span>
+</div>
+<div class='card-media'><img src='https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600' alt='The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>Big tech</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5'>Hackers breached Samsung Electronics&#x27; systems by infiltrating vendor, MP says - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='1 outlets covering this: Reuters World'>1</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/e/e2/Samsung_headquarters.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Hackers breached Samsung Electronics&#x27; systems by infiltrating vendor, MP says - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/28/josh-brown-marriott-airbnb-travel-stocks-2027.html'>Two travel stocks on Josh Brown&#x27;s list are giving investors a new buying opportunity into 2027</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108355270-1787849317608-NV11J10L.jpg?v=1787849381&amp;w=1920&amp;h=1080' alt='Two travel stocks on Josh Brown&#x27;s list are giving investors a new buying opportunity into 2027' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://thehill.com/homenews/senate/6304761-democrats-press-lutnick-tiktok-settlement-funds/'>Democratic senators press Lutnick over TikTok settlement funds</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Hill</span></span>
+<span class='card-n ' title='1 outlets covering this: The Hill'>1</span>
+</div>
+<div class='card-media'><img src='https://thehill.com/wp-content/uploads/sites/2/2024/12/vanhollenchris_murraypatty_121224gn01_w.jpg?w=900' alt='Democratic senators press Lutnick over TikTok settlement funds' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>D</span><h2 class='sec-title'>Defense</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/'>US launches military attack on Cuba, in what Trump calls ‘precision strikes’</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>Breaking Defense</span></span>
+<span class='card-n ' title='2 outlets covering this: Axios, Breaking Defense'>2</span>
+</div>
+<div class='card-media'><img src='https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/cuba-port-scaled-e1798463043427-1024x577.jpg' alt='US launches military attack on Cuba, in what Trump calls ‘precision strikes’' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5'>US removes CXMT from Pentagon&#x27;s list of Chinese military companies, notice shows - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters Technology</span></span>
+<span class='card-n ' title='1 outlets covering this: Reuters Technology'>1</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/2/2a/The_Pentagon%2C_Headquarters_of_the_US_Department_of_Defense_%28cropped2%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='US removes CXMT from Pentagon&#x27;s list of Chinese military companies, notice shows - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/'>US used refueling, intelligence, fighter aircraft in Cuba strikes</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>D</span><span>Defense News</span></span>
+<span class='card-n ' title='1 outlets covering this: Defense News'>1</span>
+</div>
+<div class='card-media'><img src='https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-92.jpg' alt='US used refueling, intelligence, fighter aircraft in Cuba strikes' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss'>Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>A</span><span>Al Jazeera</span></span>
+<span class='card-n ' title='1 outlets covering this: Al Jazeera'>1</span>
+</div>
+<div class='card-media'><img src='https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261211__E27N3ZZ__v1__HighRes__ThailandPolitics-1796960335_eb2cf7-1796960450.jpg?resize=1200%2C630&amp;quality=80' alt='Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>By outlet</h2></div><div class='sec-rule'></div><p class='sec-gist'>What each newsroom is running that did not make a block above.</p>
+<div class='cols'>
+<div class='col'><h3>Reuters</h3>
+<ul>
+<li><a href='https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5'>AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5'>Trump&#x27;s Cuba strikes defy voters&#x27; midterm rebuke - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5'>Trump calls Taiwan part of China in social media post - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5'>Cuba&#x27;s Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTnd5RTI2U1dmS05OQ01VdGlpYkxUcjRpcm4xZFJwT0w1NmdrRTFOOFpfVXd4UEpDSm1ycDQySHV4MVFmT1BORS16VjZ0NUJ4WTV6el83bkZPNHJKVG1XS0NFWjA2VHBCd1BiWUd1eUZfbmJoQ2pxRnJ3M280ZnZHcl9wTFppWDA2ekdKNkpEUU1Oa3ByRjlFLTdfWVI5WkF4b2NfNEhHbTlFQzR4ZkRDRHZQX2xhaXFxdThZ?oc=5'>How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2pqVDVsY2VxMXFXN2stOG0yTWlPcF9hT3pDQWQ5aGdDM2QtLXBBU0R1T0xmRlFrSjFoODRJX3hSdGhIT1htQUZpWXhRZS1Qd0d3a2IwX3lBWE96UGYyaUZWdGFBS3h6SEJzc1pKVFZuZGxPN3I4Z0pQUlYxRmhleW9R?oc=5'>Global equity funds draw largest weekly inflow in five weeks - Reuters</a></li>
+</ul></div>
+<div class='col'><h3>BBC</h3>
+<ul>
+<li><a href='https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss'>Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss'>Trump says he will not sign bill that puts tight limits on AI chip exports</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss'>Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss'>Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss'>Serbia&#x27;s student-led movement declares victory in presidential election</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&amp;at_campaign=rss'>Organisers detained after 21 die at Tiakola concert crush in Cameroon</a></li>
+</ul></div>
+<div class='col'><h3>CBC</h3>
+<ul>
+<li><a href='https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss'>Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say</a></li>
+<li><a href='https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss'>1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park</a></li>
+<li><a href='https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss'>U.S. auto sector dreads Trump&#x27;s &#x27;catastrophic&#x27; Jan. 1 tariffs, just like Canadians</a></li>
+<li><a href='https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss'>Canadian tourist found dead, three Canadians arrested in Mexico</a></li>
+<li><a href='https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914?cmp=rss'>Canada&#x27;s new warships face the design dilemma Ottawa sought to avoid</a></li>
+<li><a href='https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss'>She used to do manicures. Now she&#x27;s building Canada&#x27;s nuclear future</a></li>
+</ul></div>
+<div class='col'><h3>TechCrunch</h3>
+<ul>
+<li><a href='https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/'>Scientists turned fish cells into lasers</a></li>
+<li><a href='https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale'>The Apple Watch Series 12 is back to its best price ahead of the new year</a></li>
+<li><a href='https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/'>Talk softly and carry a smart ring? Six dictation gadgets for the new year</a></li>
+<li><a href='https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/'>Why zombie-ant corpses linger longer</a></li>
+<li><a href='https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack'>Springer Nature’s websites have been offline for days after a cyberattack</a></li>
+<li><a href='https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/'>How Hinge is courting an AI-wary Gen Z</a></li>
+</ul></div>
+<div class='col'><h3>Venture</h3>
+<ul>
+<li><a href='https://betakit.com/exploring-canadas-tech-exodus/'>Exploring Canada’s tech exodus</a></li>
+<li><a href='https://news.crunchbase.com/startups/biggest-funding-round-venture-year-ipo-records-2026-data/'>From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026</a></li>
+<li><a href='https://betakit.com/the-year-of-the-data-centre-techlash/'>The year of the data centre techlash</a></li>
+<li><a href='https://betakit.com/the-year-canada-opened-for-business/'>The year Canada opened for business</a></li>
+</ul></div>
+<div class='col'><h3>Defense</h3>
+<ul>
+<li><a href='https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/'>Army leadership changes, autonomous warfare and the XM30: 2027 preview</a></li>
+<li><a href='https://www.defenseone.com/threats/2026/12/us-intelligence-flagged-cubas-drone-program-havana-strike-dni-says/418000/'>US intelligence flagged Cuba’s drone program before Havana strike, DNI says</a></li>
+<li><a href='https://www.defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba/'>Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba</a></li>
+<li><a href='https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/'>F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba</a></li>
+<li><a href='https://www.defenseone.com/policy/2026/12/2026-review-navy/417992/'>2026 in review: Navy</a></li>
+<li><a href='https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/'>Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview</a></li>
+</ul></div>
+</div></section>
+<footer>The number on each card is how many independent outlets are covering that story. Nothing is ranked by clicks, because no one publishes those.</footer></div></body></html>

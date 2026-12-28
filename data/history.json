@@ -769,34 +769,6 @@
  },
  {
   "tokens": [
-   "ahead",
-   "big",
-   "market",
-   "stock",
-   "things",
-   "watching",
-   "we're",
-   "week"
-  ],
-  "first_seen": "2026-11-15T16:52:21.769783+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "3 big things we're watching in the stock market in the week ahead"
- },
- {
-  "tokens": [
-   "days",
-   "huang",
-   "jensen",
-   "messy",
-   "overview",
-   "recall"
-  ],
-  "first_seen": "2026-11-15T16:52:21.769783+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "An overview of Jensen Huang\u2019s messy days"
- },
- {
-  "tokens": [
    "bid",
    "commentary",
    "earnings",
@@ -1067,24 +1039,6 @@
   "first_seen": "2026-11-21T17:14:15.696547+00:00",
   "last_seen": "2026-12-17T16:21:30.167674+00:00",
   "headline": "Trump says only older chips should be sold to China - Reuters"
- },
- {
-  "tokens": [
-   "2026",
-   "according",
-   "america",
-   "bank",
-   "best",
-   "buy",
-   "end",
-   "ends",
-   "five",
-   "stocks",
-   "year"
-  ],
-  "first_seen": "2026-11-21T17:14:15.696547+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The five best stocks to buy before year-end, according to Bank of America"
  },
  {
   "tokens": [
@@ -1465,28 +1419,6 @@
  },
  {
   "tokens": [
-   "arrivals",
-   "break",
-   "canary",
-   "day",
-   "deadly",
-   "despite",
-   "islands",
-   "migrant",
-   "november",
-   "overwhelmed",
-   "record",
-   "reuters",
-   "route",
-   "single",
-   "spain's"
-  ],
-  "first_seen": "2026-11-25T19:50:08.980519+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Migrant arrivals in Spain's Canary Islands break single-day record - Reuters"
- },
- {
-  "tokens": [
    "actor",
    "aged",
    "dies",
@@ -1621,26 +1553,6 @@
  },
  {
   "tokens": [
-   "ceasefire",
-   "commander",
-   "fifth",
-   "gaza",
-   "hamas",
-   "highlighting",
-   "israel",
-   "kills",
-   "people",
-   "response",
-   "reuters",
-   "trap",
-   "weighs"
-  ],
-  "first_seen": "2026-11-26T19:27:32.570456+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hamas weighs response after Israel kills 10 people in Gaza - Reuters"
- },
- {
-  "tokens": [
    "day",
    "eisenkot",
    "far",
@@ -1730,23 +1642,6 @@
   "first_seen": "2026-11-27T19:23:42.219424+00:00",
   "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "Philippine VP Duterte rules out resignation, braces for impeachment verdict - Reuters"
- },
- {
-  "tokens": [
-   "barrow",
-   "election",
-   "gambia",
-   "gambia's",
-   "gears",
-   "presidential",
-   "secure",
-   "seeking",
-   "term",
-   "third"
-  ],
-  "first_seen": "2026-11-27T19:23:42.219424+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "As Gambia gears up for election, can Barrow secure a third term?"
  },
  {
   "tokens": [
@@ -2150,32 +2045,6 @@
   "first_seen": "2026-11-29T18:36:25.473376+00:00",
   "last_seen": "2026-12-16T19:50:04.149793+00:00",
   "headline": "A Complete Guide to the Global Crackdown on Meta Smart Glasses"
- },
- {
-  "tokens": [
-   "army",
-   "delays",
-   "executed",
-   "executes",
-   "execution",
-   "federal",
-   "firing",
-   "fort",
-   "halts",
-   "hasan",
-   "hood",
-   "judge",
-   "nidal",
-   "paused",
-   "pauses",
-   "planned",
-   "shooter",
-   "squad",
-   "temporaily"
-  ],
-  "first_seen": "2026-11-30T23:12:26.584194+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "U.S. judge temporaily halts firing squad execution of Fort Hood shooter Nidal Hasan"
  },
  {
   "tokens": [
@@ -2888,44 +2757,6 @@
  },
  {
   "tokens": [
-   "'stable'",
-   "british",
-   "charity",
-   "colombia",
-   "condition",
-   "crash",
-   "critical",
-   "incident",
-   "road",
-   "runner"
-  ],
-  "first_seen": "2026-12-03T12:24:14.345924+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "British charity runner in critical condition after Colombia road incident"
- },
- {
-  "tokens": [
-   "airport",
-   "california",
-   "change",
-   "condemns",
-   "decision",
-   "honor",
-   "john",
-   "landmarks",
-   "name",
-   "renames",
-   "strip",
-   "trump",
-   "wayne",
-   "wayne's"
-  ],
-  "first_seen": "2026-12-03T12:24:14.345924+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump condemns decision to strip John Wayne's name from California airport"
- },
- {
-  "tokens": [
    "2026",
    "500",
    "brink",
@@ -3089,29 +2920,6 @@
   "first_seen": "2026-12-03T12:24:14.345924+00:00",
   "last_seen": "2026-12-10T00:41:47.322821+00:00",
   "headline": "Rep. Chip Roy pushes for stock trading ban across all 3 branches"
- },
- {
-  "tokens": [
-   "appeals",
-   "bbc",
-   "court",
-   "execution",
-   "firing",
-   "fort",
-   "gunman",
-   "hasan's",
-   "hood",
-   "journalist",
-   "nidal",
-   "proceed",
-   "rules",
-   "speaks",
-   "squad",
-   "witnessed"
-  ],
-  "first_seen": "2026-12-03T12:24:14.345924+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules"
  },
  {
   "tokens": [
@@ -3428,21 +3236,6 @@
  },
  {
   "tokens": [
-   "boat",
-   "channel",
-   "cross",
-   "dies",
-   "girl",
-   "incident",
-   "small",
-   "trying"
-  ],
-  "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Girl dies after incident on small boat trying to cross Channel"
- },
- {
-  "tokens": [
    "agreement",
    "amazon",
    "backed",
@@ -3502,29 +3295,6 @@
  },
  {
   "tokens": [
-   "bid",
-   "deadline",
-   "eisenkot",
-   "end",
-   "era",
-   "faces",
-   "form",
-   "government",
-   "israel",
-   "israel's",
-   "israeli",
-   "looms",
-   "netanyahu",
-   "races",
-   "sunday",
-   "unseat"
-  ],
-  "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Israel\u2019s Eisenkot races to form government before Sunday deadline"
- },
- {
-  "tokens": [
    "derail",
    "government",
    "holiday",
@@ -3535,28 +3305,6 @@
   "first_seen": "2026-12-04T18:51:03.225499+00:00",
   "last_seen": "2026-12-12T03:06:28.549922+00:00",
   "headline": "Government shutdown threat could derail holiday travel"
- },
- {
-  "tokens": [
-   "000",
-   "below",
-   "bitcoin",
-   "crack",
-   "cut",
-   "drops",
-   "encryption",
-   "fears",
-   "first",
-   "half",
-   "month",
-   "one",
-   "time",
-   "trades",
-   "years"
-  ],
-  "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption"
  },
  {
   "tokens": [
@@ -3620,42 +3368,6 @@
   "first_seen": "2026-12-04T18:51:03.225499+00:00",
   "last_seen": "2026-12-15T07:27:05.448046+00:00",
   "headline": "China to showcase stealth jets, robot soldiers at its biggest air show - Reuters"
- },
- {
-  "tokens": [
-   "'day",
-   "calls",
-   "clashes",
-   "continues",
-   "edge",
-   "existential",
-   "hezbollah",
-   "lebanon",
-   "protests",
-   "rage'"
-  ],
-  "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Protests, clashes in Lebanon as Hezbollah calls 'day of rage'"
- },
- {
-  "tokens": [
-   "canceled",
-   "developers",
-   "fest",
-   "indie",
-   "leaves",
-   "left",
-   "next",
-   "scrambling",
-   "showcase",
-   "steam's",
-   "survive",
-   "valve"
-  ],
-  "first_seen": "2026-12-04T18:51:03.225499+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Valve\u2019s canceled indie showcase has left some developers scrambling"
  },
  {
   "tokens": [
@@ -3826,74 +3538,6 @@
  },
  {
   "tokens": [
-   "army",
-   "attacker",
-   "base",
-   "die",
-   "execute",
-   "executed",
-   "executes",
-   "fatally",
-   "firing",
-   "former",
-   "fort",
-   "hasan",
-   "hood",
-   "killed",
-   "maj",
-   "military",
-   "nidal",
-   "people",
-   "prepares",
-   "reuters",
-   "set",
-   "shooter",
-   "shooting",
-   "squad"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "US Army prepares to execute Fort Hood shooter Nidal Hasan - Reuters"
- },
- {
-  "tokens": [
-   "added",
-   "ambassador",
-   "appoints",
-   "chat",
-   "despite",
-   "journalist",
-   "mike",
-   "picks",
-   "press",
-   "scandal",
-   "secretary",
-   "signal",
-   "trump",
-   "waltz"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary"
- },
- {
-  "tokens": [
-   "advancing",
-   "awarded",
-   "carney",
-   "chosen",
-   "continental",
-   "european",
-   "prestigious",
-   "prize",
-   "unity"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Carney to be awarded prestigious European prize for advancing continental unity"
- },
- {
-  "tokens": [
    "asks",
    "cap",
    "ceo",
@@ -3921,68 +3565,6 @@
   "first_seen": "2026-12-05T18:41:31.600324+00:00",
   "last_seen": "2026-12-19T15:24:47.437876+00:00",
   "headline": "Mangione asks US judge for no more than 25-year sentence for CEO killing - Reuters"
- },
- {
-  "tokens": [
-   "airport",
-   "california",
-   "days",
-   "dispute",
-   "film",
-   "forest",
-   "john",
-   "national",
-   "orders",
-   "peak",
-   "removal",
-   "renames",
-   "renaming",
-   "reuters",
-   "signs",
-   "star",
-   "trump",
-   "wayne"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump renames California forest after film star John Wayne"
- },
- {
-  "tokens": [
-   "alberta",
-   "canada",
-   "leader",
-   "least",
-   "loved",
-   "manitoba",
-   "polls",
-   "popular",
-   "premier"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Manitoba premier polls as most popular in Canada; Alberta\u2019s leader is least loved"
- },
- {
-  "tokens": [
-   "'signalgate'",
-   "appoints",
-   "house",
-   "michael",
-   "mike",
-   "names",
-   "press",
-   "reuters",
-   "secretary",
-   "spokesman",
-   "trump",
-   "trump's",
-   "waltz",
-   "white"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump appoints Michael Waltz as White House press secretary - Reuters"
  },
  {
   "tokens": [
@@ -4032,42 +3614,6 @@
  },
  {
   "tokens": [
-   "among",
-   "attack",
-   "civilians",
-   "eight",
-   "foreign",
-   "foreigners",
-   "killed",
-   "militant",
-   "mine",
-   "mines",
-   "nationals",
-   "pakistan",
-   "protect",
-   "seized",
-   "three"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Three foreigners among eight killed in militant attack on Pakistan mine"
- },
- {
-  "tokens": [
-   "'violation'",
-   "airspace",
-   "condemns",
-   "cuba",
-   "dropping",
-   "leaflets",
-   "plane"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace"
- },
- {
-  "tokens": [
    "ceo",
    "huang",
    "jensen",
@@ -4105,51 +3651,6 @@
  },
  {
   "tokens": [
-   "accepts",
-   "general",
-   "hormuz",
-   "iran",
-   "nuclear",
-   "reopen",
-   "rights",
-   "secretary",
-   "strait"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general"
- },
- {
-  "tokens": [
-   "christmas",
-   "drones",
-   "gathering",
-   "people",
-   "round",
-   "russian",
-   "target",
-   "tree",
-   "zaporizhzhia"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Russian drones target people gathering round Christmas tree in Zaporizhzhia"
- },
- {
-  "tokens": [
-   "actually",
-   "move",
-   "press",
-   "promotion",
-   "secretary",
-   "waltz's"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Why Waltz's move from the U.N. to press secretary is actually a promotion"
- },
- {
-  "tokens": [
    "'not",
    "apologizes",
    "brian",
@@ -4170,36 +3671,6 @@
   "first_seen": "2026-12-05T18:41:31.600324+00:00",
   "last_seen": "2026-12-19T15:24:47.437876+00:00",
   "headline": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO"
- },
- {
-  "tokens": [
-   "catches",
-   "china",
-   "expressway",
-   "fire",
-   "killed",
-   "six",
-   "truck",
-   "tunnel",
-   "twenty"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Twenty-six killed in China after truck catches fire in expressway tunnel"
- },
- {
-  "tokens": [
-   "coordinate",
-   "encryption",
-   "ending",
-   "fears",
-   "labs",
-   "quell",
-   "world"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears"
  },
  {
   "tokens": [
@@ -4232,72 +3703,6 @@
  },
  {
   "tokens": [
-   "campaign",
-   "chief",
-   "defend",
-   "existence",
-   "group",
-   "hezbollah",
-   "launching",
-   "political",
-   "vows"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hezbollah chief vows political campaign to defend group\u2019s \u2018existence\u2019"
- },
- {
-  "tokens": [
-   "attend",
-   "doha",
-   "forum",
-   "frustration",
-   "iran",
-   "leaders",
-   "remains",
-   "voice",
-   "volatile",
-   "war"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration"
- },
- {
-  "tokens": [
-   "compact",
-   "elfin",
-   "flip",
-   "impressive",
-   "package",
-   "picture",
-   "projector",
-   "quality",
-   "review",
-   "xgimi"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package"
- },
- {
-  "tokens": [
-   "businesses",
-   "consumers",
-   "energy",
-   "law",
-   "means",
-   "projects",
-   "signed",
-   "speed",
-   "trump"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses"
- },
- {
-  "tokens": [
    "abduct",
    "armed",
    "attacks",
@@ -4314,48 +3719,6 @@
   "first_seen": "2026-12-05T18:41:31.600324+00:00",
   "last_seen": "2026-12-22T17:27:39.007298+00:00",
   "headline": "Armed men kill at least 30 in village attacks in central Nigeria"
- },
- {
-  "tokens": [
-   "administration",
-   "allows",
-   "country",
-   "detention",
-   "judge",
-   "legally",
-   "policy",
-   "refugees",
-   "strikes",
-   "trump"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Judge strikes down Trump administration policy that allows detention of refugees in country legally"
- },
- {
-  "tokens": [
-   "democrats",
-   "don",
-   "know",
-   "leader",
-   "midterms",
-   "still"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The midterms are over and Democrats still don\u2019t know who their leader is"
- },
- {
-  "tokens": [
-   "agents",
-   "fingertips",
-   "pebble",
-   "puts",
-   "ring"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Pebble\u2019s $75 ring puts AI agents at your fingertips"
  },
  {
   "tokens": [
@@ -4379,43 +3742,6 @@
  },
  {
   "tokens": [
-   "among",
-   "attack",
-   "charged",
-   "chef",
-   "chinese",
-   "demand",
-   "dies",
-   "immigrant",
-   "justice",
-   "nyc",
-   "old",
-   "subway",
-   "year",
-   "yorkers"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged"
- },
- {
-  "tokens": [
-   "200",
-   "ceo",
-   "huang",
-   "interview",
-   "know",
-   "nvidia",
-   "private",
-   "recall",
-   "times"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview"
- },
- {
-  "tokens": [
    "activists",
    "aid",
    "baby",
@@ -4433,221 +3759,6 @@
   "first_seen": "2026-12-05T18:41:31.600324+00:00",
   "last_seen": "2026-12-22T17:27:39.007298+00:00",
   "headline": "Activists demand Canadian aid transparency as Israel restricts shipments to Gaza"
- },
- {
-  "tokens": [
-   "apps",
-   "duo",
-   "foldable",
-   "good",
-   "iphone",
-   "put",
-   "screen",
-   "use"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "8 more iPhone Duo apps that put its foldable screen to good use"
- },
- {
-  "tokens": [
-   "'over",
-   "000",
-   "250'",
-   "cousin",
-   "funds",
-   "missing",
-   "money",
-   "nearly",
-   "passion",
-   "people",
-   "reuniting",
-   "told",
-   "unclaimed"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "I told my cousin he had 'over $250' in unclaimed funds\u2014it was nearly $30,000. Now my passion is reuniting people with their missing money"
- },
- {
-  "tokens": [
-   "calls",
-   "chairs",
-   "facing",
-   "gop",
-   "nationwide",
-   "removal",
-   "state"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "State GOP chairs facing calls for removal nationwide"
- },
- {
-  "tokens": [
-   "growing",
-   "healthcare",
-   "limits",
-   "loan",
-   "profession",
-   "student",
-   "upend"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "How new student loan limits could upend a growing healthcare profession"
- },
- {
-  "tokens": [
-   "ceo",
-   "closed",
-   "couldn",
-   "details",
-   "hearing",
-   "house",
-   "huang",
-   "key",
-   "lawmakers",
-   "megaspeed",
-   "nvidia",
-   "recall",
-   "show",
-   "told",
-   "transcripts"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show"
- },
- {
-  "tokens": [
-   "access",
-   "border",
-   "doubt",
-   "massacre",
-   "puts",
-   "rangers",
-   "site",
-   "texas",
-   "trump's",
-   "wall"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Trump's border wall puts access to a Texas Rangers massacre site in doubt"
- },
- {
-  "tokens": [
-   "agencies",
-   "decade",
-   "department's",
-   "first",
-   "last",
-   "minute",
-   "money",
-   "passport",
-   "save",
-   "state",
-   "travelers"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "State Department's new passport agencies \u2014 its first in over a decade \u2014 may save money for last-minute travelers"
- },
- {
-  "tokens": [
-   "000",
-   "abandoned",
-   "bought",
-   "didn",
-   "feeling",
-   "found",
-   "house",
-   "japan",
-   "leave",
-   "place",
-   "rural",
-   "want"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "I bought an abandoned house for $12,000 in rural Japan: I \u2018found a place and a feeling I didn\u2019t want to leave\u2019"
- },
- {
-  "tokens": [
-   "changing",
-   "even",
-   "jobs",
-   "killing",
-   "labor",
-   "market"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs"
- },
- {
-  "tokens": [
-   "charl",
-   "feels",
-   "founder",
-   "google",
-   "gross",
-   "instruments",
-   "laubscher",
-   "much",
-   "relies",
-   "telepathic"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Telepathic Instruments co-founder Charl Laubscher feels \u2018gross\u2019 about how much he relies on Google"
- },
- {
-  "tokens": [
-   "console",
-   "great",
-   "hallmark",
-   "ornament",
-   "playstation",
-   "replica"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hallmark\u2019s PlayStation ornament is a great console replica for just $20"
- },
- {
-  "tokens": [
-   "fears",
-   "foreign",
-   "france",
-   "growing",
-   "halve",
-   "interference",
-   "number",
-   "officials",
-   "russians",
-   "tourist",
-   "visas"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "France to halve number of tourist visas to Russians amid growing fears of foreign interference"
- },
- {
-  "tokens": [
-   "armenia's",
-   "citizens",
-   "draft",
-   "equality",
-   "law",
-   "leaves",
-   "queer",
-   "skeptical"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Armenia's draft equality law leaves queer citizens skeptical"
  },
  {
   "tokens": [
@@ -4670,20 +3781,6 @@
   "first_seen": "2026-12-05T18:41:31.600324+00:00",
   "last_seen": "2026-12-15T07:27:05.448046+00:00",
   "headline": "Anthony Albanese to visit Mar-a-Lago for first time as Donald Trump relocates G20 dinner"
- },
- {
-  "tokens": [
-   "'act",
-   "chief",
-   "now'",
-   "spy",
-   "threat",
-   "warns",
-   "weapons"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "'Act now' on AI weapons threat, warns UK spy chief"
  },
  {
   "tokens": [
@@ -4887,18 +3984,6 @@
  },
  {
   "tokens": [
-   "encryption",
-   "fueling",
-   "panic",
-   "related",
-   "vagueposting"
-  ],
-  "first_seen": "2026-12-05T18:41:31.600324+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Vagueposting Is Fueling AI-Related Encryption Panic"
- },
- {
-  "tokens": [
    "0hv",
    "auddia",
    "auud",
@@ -5084,177 +4169,6 @@
  },
  {
   "tokens": [
-   "2028",
-   "career",
-   "chuck",
-   "democratic",
-   "ending",
-   "leader",
-   "long",
-   "party",
-   "reelection",
-   "run",
-   "schumer",
-   "seek",
-   "senate",
-   "shaped",
-   "terms",
-   "that's",
-   "watch",
-   "won't"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party"
- },
- {
-  "tokens": [
-   "attack",
-   "barrick",
-   "canada's",
-   "canadian",
-   "company",
-   "deadly",
-   "kill",
-   "militants",
-   "mining",
-   "operations",
-   "pakistan",
-   "project",
-   "suspends"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Canadian mining company Barrick suspends operations at Pakistan project after deadly attack"
- },
- {
-  "tokens": [
-   "almost",
-   "australia",
-   "australians",
-   "beach",
-   "bondi",
-   "honour",
-   "mass",
-   "one",
-   "remembers",
-   "shooting",
-   "since",
-   "victims",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "One year on from Bondi Beach shooting, Australia remembers"
- },
- {
-  "tokens": [
-   "2028",
-   "chuck",
-   "deadline",
-   "funding",
-   "government",
-   "live",
-   "looms",
-   "pass",
-   "reelection",
-   "schumer",
-   "seek",
-   "time",
-   "torch",
-   "updates",
-   "won",
-   "won't"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Chuck Schumer won't seek reelection in 2028"
- },
- {
-  "tokens": [
-   "europe",
-   "far",
-   "meet",
-   "meets",
-   "meloni",
-   "parties",
-   "pen",
-   "right",
-   "rise",
-   "unite"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Le Pen to meet Meloni: Can Europe\u2019s far right unite?"
- },
- {
-  "tokens": [
-   "anniversary",
-   "anti",
-   "attack",
-   "beach",
-   "bondi",
-   "crowds",
-   "deadly",
-   "gather",
-   "mark",
-   "mass",
-   "semitic",
-   "shooting",
-   "sydney's",
-   "thousands"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack"
- },
- {
-  "tokens": [
-   "festival",
-   "french",
-   "hopeful",
-   "italy's",
-   "joins",
-   "meloni",
-   "pen",
-   "presidential",
-   "right",
-   "wing"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival"
- },
- {
-  "tokens": [
-   "attacks",
-   "dozens",
-   "group",
-   "killed",
-   "local",
-   "nigerian",
-   "plateau"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Dozens killed in attacks in Nigerian plateau, local group says"
- },
- {
-  "tokens": [
-   "hijab",
-   "iran",
-   "motorcycles",
-   "ride",
-   "they",
-   "wear",
-   "women"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran says women can ride motorcycles - but only if they wear a hijab"
- },
- {
-  "tokens": [
    "across",
    "attack",
    "calls",
@@ -5274,49 +4188,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-14T01:39:35.958456+00:00",
   "headline": "New Yorkers march to honour immigrant chef killed in subway attack"
- },
- {
-  "tokens": [
-   "armed",
-   "canada's",
-   "forces",
-   "heading",
-   "help",
-   "inlet",
-   "issues",
-   "power",
-   "rankin"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Canada's Armed Forces heading to Rankin Inlet to help with power issues"
- },
- {
-  "tokens": [
-   "chief",
-   "congo",
-   "ebola",
-   "outbreak",
-   "violence",
-   "warns",
-   "worsening"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief"
- },
- {
-  "tokens": [
-   "colony",
-   "discovered",
-   "island",
-   "marmot",
-   "surprise",
-   "vancouver"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Surprise marmot colony discovered on Vancouver Island"
  },
  {
   "tokens": [
@@ -5341,563 +4212,6 @@
  },
  {
   "tokens": [
-   "bbc",
-   "burnham",
-   "days",
-   "decision",
-   "funding",
-   "make",
-   "sources",
-   "within"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Burnham to make decision on BBC funding within days, sources say"
- },
- {
-  "tokens": [
-   "attack",
-   "australia",
-   "dies",
-   "eastern",
-   "shark",
-   "surfer"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Surfer dies in shark attack in eastern Australia"
- },
- {
-  "tokens": [
-   "chuck",
-   "era",
-   "next",
-   "rooseveltian",
-   "schumer",
-   "two",
-   "use",
-   "usher",
-   "years"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Chuck Schumer will use the next two years to usher in \u2018Rooseveltian\u2019 era"
- },
- {
-  "tokens": [
-   "arabia's",
-   "attack",
-   "backed",
-   "capital",
-   "claimed",
-   "hit",
-   "houthis",
-   "iran",
-   "saudi",
-   "skyscraper"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis"
- },
- {
-  "tokens": [
-   "chief",
-   "gaza",
-   "hamas",
-   "killed",
-   "military",
-   "overnight",
-   "strike"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hamas military chief killed in overnight Gaza strike"
- },
- {
-  "tokens": [
-   "aged",
-   "barrett",
-   "chicago",
-   "dies",
-   "marlyne",
-   "med",
-   "star"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Chicago Med star Marlyne Barrett dies aged 48"
- },
- {
-  "tokens": [
-   "million",
-   "nearly",
-   "severe",
-   "south",
-   "tornado",
-   "watch",
-   "weather"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Nearly 5 million under tornado watch in US amid severe weather in south"
- },
- {
-  "tokens": [
-   "billions",
-   "england",
-   "neighbourhood",
-   "recovery",
-   "stop",
-   "targeted",
-   "teams",
-   "waste"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Targeted \u2018neighbourhood recovery teams\u2019 in England would stop billions in waste, report says"
- },
- {
-  "tokens": [
-   "democrats",
-   "gulf",
-   "iran",
-   "let",
-   "lifting",
-   "mediators",
-   "pressure",
-   "think",
-   "urge"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting"
- },
- {
-  "tokens": [
-   "alberta",
-   "closing",
-   "concerns",
-   "consumption",
-   "corp",
-   "crown",
-   "justify",
-   "raised",
-   "sites",
-   "study",
-   "supervised",
-   "used"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "More concerns raised about Alberta Crown corp. study used to justify closing supervised consumption sites"
- },
- {
-  "tokens": [
-   "brooklyn",
-   "mall",
-   "man",
-   "old",
-   "one",
-   "police",
-   "punched",
-   "search",
-   "year",
-   "york"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "New York police search for man who punched one-year-old at Brooklyn mall"
- },
- {
-  "tokens": [
-   "aged",
-   "artist",
-   "composer",
-   "conceptual",
-   "dies",
-   "minimalist",
-   "monte",
-   "young"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "La Monte Young, US minimalist composer and conceptual artist, dies aged 91"
- },
- {
-  "tokens": [
-   "audio",
-   "dreadful",
-   "explosion",
-   "halifax",
-   "horrors",
-   "rare",
-   "tells",
-   "thing'",
-   "witnessed"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "'A dreadful thing': Rare audio tells of horrors witnessed in Halifax Explosion"
- },
- {
-  "tokens": [
-   "asian",
-   "australia",
-   "behind",
-   "electrification",
-   "finds",
-   "lags",
-   "partners",
-   "trading"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Australia lags behind Asian trading partners in electrification, report finds"
- },
- {
-  "tokens": [
-   "ahead",
-   "auction",
-   "bank",
-   "clearance",
-   "low",
-   "meeting",
-   "rate",
-   "remains",
-   "reserve",
-   "six",
-   "sydney",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting"
- },
- {
-  "tokens": [
-   "australia",
-   "emissions",
-   "fit",
-   "longer",
-   "monitoring",
-   "pollution",
-   "purpose",
-   "system",
-   "toxic"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Toxic emissions: Australia\u2019s pollution monitoring system \u2018no longer fit for purpose\u2019"
- },
- {
-  "tokens": [
-   "000",
-   "australia",
-   "bill",
-   "changes",
-   "faces",
-   "labor",
-   "overcorrection",
-   "stay",
-   "studying",
-   "velankanni",
-   "visa",
-   "while"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor\u2019s visa changes an overcorrection?"
- },
- {
-  "tokens": [
-   "apricot",
-   "ban",
-   "calls",
-   "died",
-   "father",
-   "kernel",
-   "man",
-   "poisoning"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Father of man who died from apricot kernel poisoning calls for ban in UK"
- },
- {
-  "tokens": [
-   "coalition",
-   "deadline",
-   "discuss",
-   "eisenkot",
-   "israeli",
-   "joining",
-   "leaders",
-   "looms",
-   "orthodox",
-   "ultra"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms"
- },
- {
-  "tokens": [
-   "celebrity",
-   "claims",
-   "denies",
-   "frostrup",
-   "mariella",
-   "racism",
-   "row"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Mariella Frostrup denies racism claims after I\u2019m a Celebrity row"
- },
- {
-  "tokens": [
-   "experts",
-   "here's",
-   "launch",
-   "million",
-   "plans",
-   "satellites",
-   "spacex",
-   "worried"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "SpaceX plans to launch 1 million satellites. Here's why experts are worried"
- },
- {
-  "tokens": [
-   "below",
-   "jesse",
-   "love",
-   "mckeown's",
-   "monster",
-   "newfoundland",
-   "success",
-   "turned"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "How Jesse McKeown's love for Newfoundland turned Below into a monster success"
- },
- {
-  "tokens": [
-   "building",
-   "daughter",
-   "during",
-   "massacre",
-   "polytechnique",
-   "she",
-   "student"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "She was in the building during the Polytechnique massacre. Now her daughter is a student there"
- },
- {
-  "tokens": [
-   "gas",
-   "harming",
-   "health",
-   "reproductive",
-   "tear",
-   "women's"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Could tear gas be harming women's reproductive health?"
- },
- {
-  "tokens": [
-   "'cutting",
-   "contact",
-   "devastating",
-   "family",
-   "found",
-   "peace'"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "'Cutting contact with my family was devastating, but I found peace'"
- },
- {
-  "tokens": [
-   "canadian",
-   "canal",
-   "days",
-   "dead",
-   "found",
-   "latvia",
-   "man",
-   "missing",
-   "police",
-   "state"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Canadian man found dead in Latvia canal after days missing: state police"
- },
- {
-  "tokens": [
-   "among",
-   "bigamy",
-   "diaspora",
-   "divorce",
-   "fears",
-   "indian",
-   "prosecutions",
-   "raises",
-   "ruling"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora"
- },
- {
-  "tokens": [
-   "grants",
-   "hijab",
-   "iran",
-   "licences",
-   "motorcycle",
-   "requires",
-   "women"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran grants women motorcycle licences, requires hijab"
- },
- {
-  "tokens": [
-   "california",
-   "first",
-   "models",
-   "powerful",
-   "require",
-   "standards",
-   "state"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "California could be the first state to require standards for powerful AI models"
- },
- {
-  "tokens": [
-   "across",
-   "canada",
-   "ceremonies",
-   "cole",
-   "honoured",
-   "polytechnique",
-   "victims"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "\u00c9cole Polytechnique victims honoured with ceremonies across Canada"
- },
- {
-  "tokens": [
-   "'strategic",
-   "chief",
-   "cia",
-   "end",
-   "iran",
-   "patience'",
-   "russia",
-   "touts",
-   "trump's",
-   "ukraine",
-   "war",
-   "winter",
-   "won't"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "CIA chief says Russia won't end Ukraine war this winter, touts Trump's 'strategic patience' on Iran"
- },
- {
-  "tokens": [
-   "come",
-   "dengue",
-   "iguanas",
-   "nile",
-   "treatment",
-   "west"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Could a new treatment for West Nile and dengue come from\u2026 iguanas?"
- },
- {
-  "tokens": [
-   "fighter",
-   "mike",
-   "next",
-   "press",
-   "secretary",
-   "trump",
-   "vows",
-   "waltz"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Mike Waltz vows to be a fighter for Trump as the next press secretary"
- },
- {
-  "tokens": [
-   "ceo",
-   "hyundai",
-   "mobility",
-   "motional",
-   "robotaxis",
-   "role",
-   "scaling",
-   "techcrunch",
-   "zoox"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai\u2019s role in scaling robotaxis"
- },
- {
-  "tokens": [
-   "across",
-   "reported",
-   "severe",
-   "southern",
-   "states",
-   "storm",
-   "system",
-   "tornadoes"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Tornadoes reported across U.S. southern states amid severe storm system"
- },
- {
-  "tokens": [
-   "anguish",
-   "execution",
-   "families",
-   "fort",
-   "hasan's",
-   "hood",
-   "meet",
-   "nidal",
-   "relief",
-   "survivors"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Fort Hood families and survivors meet Nidal Hasan's execution with anguish and relief"
- },
- {
-  "tokens": [
    "2028",
    "announces",
    "chuck",
@@ -5911,73 +4225,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-07T23:41:04.184835+00:00",
   "headline": "US Senator Chuck Schumer announces his retirement after 2028 election"
- },
- {
-  "tokens": [
-   "city",
-   "club",
-   "commission",
-   "finances",
-   "inquiry",
-   "manchester",
-   "misled",
-   "officials"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Commission says Manchester City officials misled inquiry into club finances"
- },
- {
-  "tokens": [
-   "hit",
-   "iran",
-   "resort",
-   "ski",
-   "slopes",
-   "work",
-   "you"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran\u2019s ski resort where you can hit the slopes before work"
- },
- {
-  "tokens": [
-   "attacks",
-   "iranian",
-   "justify",
-   "partnership",
-   "qatar"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Qatar\u2019s PM says partnership with US can\u2019t justify Iranian attacks"
- },
- {
-  "tokens": [
-   "charged",
-   "collision",
-   "edmonton",
-   "fatal",
-   "old",
-   "pedestrian",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "16-year-old charged in fatal Edmonton pedestrian collision"
- },
- {
-  "tokens": [
-   "ceo",
-   "detector",
-   "infallible",
-   "pangram",
-   "pretend"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Pangram CEO says we should \u2018not pretend\u2019 its AI detector is \u2018infallible\u2019"
  },
  {
   "tokens": [
@@ -5997,39 +4244,6 @@
  },
  {
   "tokens": [
-   "announce",
-   "daily",
-   "eisenkot",
-   "government",
-   "jerusalem",
-   "poised"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Jerusalem Daily: Eisenkot poised to announce government"
- },
- {
-  "tokens": [
-   "attack",
-   "australia",
-   "beach",
-   "bondi",
-   "defiance",
-   "last",
-   "laughter",
-   "saw",
-   "site",
-   "tears",
-   "terror",
-   "worst",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Last year it was the site of Australia\u2019s worst terror attack. This year Bondi beach saw tears, laughter \u2013 and defiance"
- },
- {
-  "tokens": [
    "copycats",
    "done",
    "meet",
@@ -6040,171 +4254,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-14T01:39:35.958456+00:00",
   "headline": "Done obsessing over Spotify Wrapped? Meet the copycats"
- },
- {
-  "tokens": [
-   "banning",
-   "jenrick",
-   "meghan",
-   "policy",
-   "reform",
-   "robert"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Banning Meghan from UK is not Reform policy, says Robert Jenrick"
- },
- {
-  "tokens": [
-   "blockade",
-   "cost",
-   "iran",
-   "pay",
-   "sanctions",
-   "sovereignty"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Iran\u2019s FM: Blockade and sanctions are cost to pay for our sovereignty"
- },
- {
-  "tokens": [
-   "army",
-   "attends",
-   "day",
-   "kyiv",
-   "ukraine",
-   "zelenskyy"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Zelenskyy attends Ukraine\u2019s Army Day in Kyiv"
- },
- {
-  "tokens": [
-   "2028",
-   "aoc",
-   "avoids",
-   "brewing",
-   "challenge",
-   "retirement",
-   "schumer",
-   "sen"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "\u2018Sen. AOC\u2019: Schumer retirement avoids a brewing 2028 challenge"
- },
- {
-  "tokens": [
-   "cross",
-   "don",
-   "james",
-   "know",
-   "name",
-   "probably",
-   "rip",
-   "russell",
-   "work",
-   "you"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "RIP James Russell. You probably don\u2019t know his name but you know his work: Cross"
- },
- {
-  "tokens": [
-   "cured",
-   "duckling",
-   "hakurei",
-   "pickled",
-   "recipe",
-   "salmon",
-   "steelhead",
-   "torched",
-   "turnips",
-   "ugly",
-   "vinaigrette"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Recipe: Ugly Duckling cured and torched steelhead salmon with pickled hakurei turnips and \u2018XO\u2019 vinaigrette"
- },
- {
-  "tokens": [
-   "'good",
-   "200",
-   "avoid",
-   "families",
-   "habits",
-   "happy",
-   "intentions",
-   "kids",
-   "parenting",
-   "pressure'",
-   "raise",
-   "turn",
-   "worked"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "I\u2019ve worked with over 200 families\u2014to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'"
- },
- {
-  "tokens": [
-   "'23",
-   "big",
-   "called",
-   "change",
-   "it's",
-   "marks",
-   "stocks"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "It's called '23/5' -- and it marks a big change for stocks in the US"
- },
- {
-  "tokens": [
-   "chance",
-   "deserves",
-   "fighter",
-   "isis",
-   "life",
-   "rebuilds",
-   "second",
-   "supporters"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance"
- },
- {
-  "tokens": [
-   "approach",
-   "data",
-   "driven",
-   "formula",
-   "inside",
-   "max",
-   "much",
-   "verstappen's"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1"
- },
- {
-  "tokens": [
-   "crime",
-   "genocide",
-   "mugabe",
-   "secret",
-   "true"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Mugabe\u2019s Secret Genocide | True Crime Reports"
  },
  {
   "tokens": [
@@ -6225,22 +4274,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-07T23:41:04.184835+00:00",
   "headline": "Pakistan accuses Indian spy agency of planning attack at Canadian-backed mine"
- },
- {
-  "tokens": [
-   "deals",
-   "house",
-   "interfere",
-   "machado",
-   "oil",
-   "scoop",
-   "venezuela's",
-   "warns",
-   "white"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals"
  },
  {
   "tokens": [
@@ -6267,207 +4300,6 @@
  },
  {
   "tokens": [
-   "baidoa",
-   "battle",
-   "city",
-   "control",
-   "fighting",
-   "flares",
-   "somalia",
-   "southern"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Fighting flares in battle for control of Somalia\u2019s southern city of Baidoa"
- },
- {
-  "tokens": [
-   "bills",
-   "college",
-   "coming",
-   "due",
-   "first",
-   "grads",
-   "loan",
-   "prepare",
-   "recent",
-   "steps",
-   "student"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare"
- },
- {
-  "tokens": [
-   "2027",
-   "cup",
-   "fifa",
-   "qualified",
-   "teams",
-   "women",
-   "world"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Which teams have qualified for the FIFA Women\u2019s World Cup 2027?"
- },
- {
-  "tokens": [
-   "begin",
-   "closer",
-   "continuous",
-   "equity",
-   "ever",
-   "exchanges",
-   "market",
-   "moving",
-   "stock",
-   "trading"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market"
- },
- {
-  "tokens": [
-   "demand",
-   "oversight",
-   "protesters"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "UK protesters demand more AI oversight"
- },
- {
-  "tokens": [
-   "csis",
-   "disrespect",
-   "employees",
-   "harassment",
-   "ombudsperson",
-   "open",
-   "reported"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "CSIS employees reported open disrespect, harassment to ombudsperson"
- },
- {
-  "tokens": [
-   "breaks",
-   "chinese",
-   "fire",
-   "killing",
-   "traffic",
-   "tunnel"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Fire breaks out in Chinese traffic tunnel, killing 26"
- },
- {
-  "tokens": [
-   "exclusive",
-   "nsa's",
-   "scramble",
-   "secret",
-   "slow"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Exclusive: The NSA's secret scramble to slow down AI"
- },
- {
-  "tokens": [
-   "behind",
-   "curtain",
-   "ducks",
-   "lame",
-   "two"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Behind the Curtain: Two lame ducks"
- },
- {
-  "tokens": [
-   "envoy",
-   "former",
-   "involved",
-   "yemen"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Former envoy to Yemen says US should be more involved"
- },
- {
-  "tokens": [
-   "2028",
-   "cards",
-   "play",
-   "run",
-   "vance"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "How Vance will play his cards in the run-up to 2028"
- },
- {
-  "tokens": [
-   "200b",
-   "ai's",
-   "cry",
-   "crypto",
-   "encryption",
-   "fears",
-   "growing",
-   "problem",
-   "rout",
-   "spark",
-   "strikes",
-   "wolf"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout"
- },
- {
-  "tokens": [
-   "2027",
-   "change",
-   "investors",
-   "know",
-   "need",
-   "opportunity",
-   "rules",
-   "tax",
-   "wealthy",
-   "zone"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know"
- },
- {
-  "tokens": [
-   "capricho",
-   "del",
-   "first",
-   "madrid",
-   "opens",
-   "palacio",
-   "public",
-   "rescue",
-   "ruin",
-   "time"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Madrid\u2019s Palacio del Capricho opens to public for first time after rescue from ruin"
- },
- {
-  "tokens": [
    "byelections",
    "federal",
    "head",
@@ -6482,222 +4314,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-07T23:41:04.184835+00:00",
   "headline": "Quebec voters head to the polls in 3  federal byelections Monday. Here\u2019s what\u2019s at stake"
- },
- {
-  "tokens": [
-   "banner",
-   "championship",
-   "montr",
-   "pwhl",
-   "raise",
-   "victoire"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Montr\u00e9al Victoire raise PWHL championship banner"
- },
- {
-  "tokens": [
-   "brought",
-   "fire",
-   "friendly",
-   "hormuz",
-   "iran"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "What brought down the US F-16 over Hormuz: Iran or friendly fire?"
- },
- {
-  "tokens": [
-   "austen",
-   "bookstore",
-   "draw",
-   "events",
-   "jane",
-   "landscaping",
-   "old",
-   "readers",
-   "started",
-   "themed",
-   "thousands",
-   "trailer",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer\u2014now her events draw thousands of readers"
- },
- {
-  "tokens": [
-   "british",
-   "businessman",
-   "dubai",
-   "imprisonment",
-   "released",
-   "years"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "British businessman released after 18 years\u2019 imprisonment in Dubai"
- },
- {
-  "tokens": [
-   "europe",
-   "greek",
-   "pay",
-   "right",
-   "security",
-   "tell",
-   "trump"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Greek PM: \u2018Trump was right\u2019 to tell Europe to pay for own security"
- },
- {
-  "tokens": [
-   "contain",
-   "drc",
-   "ebola",
-   "impossible",
-   "making",
-   "nearly",
-   "violence",
-   "warns"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "WHO warns violence in DRC making it \u2018nearly impossible\u2019 to contain Ebola"
- },
- {
-  "tokens": [
-   "back",
-   "christmas",
-   "close",
-   "etsy",
-   "key",
-   "period",
-   "policy",
-   "sellers",
-   "shops",
-   "stab"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "\u2018Stab in the back\u2019: Sellers close shops on Etsy in key Christmas period over new AI policy"
- },
- {
-  "tokens": [
-   "died",
-   "father",
-   "uncredited"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The uncredited father of the CD has died"
- },
- {
-  "tokens": [
-   "attacks",
-   "cove",
-   "cover",
-   "hormuz",
-   "iran",
-   "oman",
-   "ships",
-   "smugglers",
-   "using"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?"
- },
- {
-  "tokens": [
-   "brazil",
-   "ccxp",
-   "drops",
-   "prime",
-   "rising",
-   "trailer",
-   "video",
-   "vought"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Prime Video drops Vought Rising trailer at CCXP Brazil"
- },
- {
-  "tokens": [
-   "ambassador",
-   "genocide",
-   "icj",
-   "myanmar",
-   "ousted",
-   "prosecution",
-   "ruling",
-   "undermines"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "UK prosecution of ousted Myanmar ambassador \u2018undermines\u2019 ICJ genocide ruling"
- },
- {
-  "tokens": [
-   "full",
-   "glucksmann",
-   "holds",
-   "major",
-   "paris",
-   "rally",
-   "rapha",
-   "replay",
-   "speech"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Replay: Rapha\u00ebl Glucksmann holds major rally in Paris, full speech"
- },
- {
-  "tokens": [
-   "advent",
-   "calendar",
-   "craze",
-   "holiday",
-   "media",
-   "shopping",
-   "social",
-   "takes"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Advent calendar craze takes over social media, holiday shopping"
- },
- {
-  "tokens": [
-   "demonetizing",
-   "music",
-   "youtube"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "YouTube is demonetizing AI music"
- },
- {
-  "tokens": [
-   "experts",
-   "israel",
-   "miliband",
-   "palestinian",
-   "pro",
-   "sanctions",
-   "warn",
-   "work"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "UK\u2019s Israel sanctions will not work, pro-Palestinian experts warn Ed Miliband"
  },
  {
   "tokens": [
@@ -6717,225 +4333,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-07T23:41:04.184835+00:00",
   "headline": "Incumbent Gambian President Barrow secures third term after marble count"
- },
- {
-  "tokens": [
-   "anthropic",
-   "attacks",
-   "cryptography",
-   "efforts",
-   "openai",
-   "prevent",
-   "speeding",
-   "they"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks"
- },
- {
-  "tokens": [
-   "gas",
-   "issues",
-   "linked",
-   "reproduction",
-   "scientists",
-   "tear"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Some scientists have linked tear gas to reproduction issues"
- },
- {
-  "tokens": [
-   "drone",
-   "east",
-   "faisaliah",
-   "landmark",
-   "live",
-   "middle",
-   "riyadh",
-   "struck",
-   "tower"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "\ud83d\udd34 Middle East live: Riyadh landmark Faisaliah Tower struck by drone"
- },
- {
-  "tokens": [
-   "devided",
-   "end",
-   "israel",
-   "netanyahu's",
-   "opposition",
-   "parties",
-   "rule"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Israel : Opposition parties devided over how to end Netanyahu's rule"
- },
- {
-  "tokens": [
-   "chief",
-   "cia",
-   "consider",
-   "deal",
-   "end",
-   "least",
-   "peace",
-   "putin",
-   "ukraine",
-   "unlikely",
-   "until",
-   "winter"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief"
- },
- {
-  "tokens": [
-   "already",
-   "calls",
-   "labelling",
-   "marine",
-   "pen",
-   "rules"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Marine Le Pen calls for AI labelling rules, which the EU already has"
- },
- {
-  "tokens": [
-   "big",
-   "candidate",
-   "centre",
-   "first",
-   "glucksmann",
-   "left",
-   "paris",
-   "rally"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "First big rally for centre-left candidate Glucksmann in Paris"
- },
- {
-  "tokens": [
-   "attacks",
-   "central",
-   "during",
-   "killed",
-   "nigeria",
-   "north",
-   "scores",
-   "spate",
-   "violent"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Scores killed in north-central Nigeria during spate of violent attacks"
- },
- {
-  "tokens": [
-   "big",
-   "coming",
-   "grilling",
-   "huang's",
-   "jensen",
-   "preview",
-   "senate",
-   "tech"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming"
- },
- {
-  "tokens": [
-   "flawed",
-   "framework",
-   "fun",
-   "laptop",
-   "linux",
-   "still"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Framework\u2019s Laptop 12 is still flawed but it\u2019s more fun with Linux"
- },
- {
-  "tokens": [
-   "app",
-   "many",
-   "recaps",
-   "yearly"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "There are too many yearly app recaps"
- },
- {
-  "tokens": [
-   "commandos",
-   "drones",
-   "escape",
-   "goats",
-   "india",
-   "prompts",
-   "search",
-   "tiger",
-   "using",
-   "zoo"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Tiger\u2019s zoo escape in India prompts search using drones, commandos \u2026 and goats"
- },
- {
-  "tokens": [
-   "'no",
-   "blockading",
-   "europe",
-   "exclave",
-   "french",
-   "intention'",
-   "kaliningrad",
-   "russia's"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says"
- },
- {
-  "tokens": [
-   "healthcare",
-   "improve",
-   "nurse",
-   "power",
-   "practitioners",
-   "unlock"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "To improve healthcare, unlock the power of nurse practitioners"
- },
- {
-  "tokens": [
-   "despite",
-   "divide",
-   "dramas",
-   "fans",
-   "india",
-   "pakistani",
-   "winning"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The Pakistani dramas winning fans in India \u2013 despite the divide"
  },
  {
   "tokens": [
@@ -6960,64 +4357,6 @@
  },
  {
   "tokens": [
-   "clinics",
-   "cyberattacks",
-   "data",
-   "drugmakers",
-   "ivf",
-   "patient",
-   "put",
-   "risk",
-   "sensitive"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk"
- },
- {
-  "tokens": [
-   "changing",
-   "engineering",
-   "grunt",
-   "help",
-   "shortage",
-   "skills",
-   "solve",
-   "work"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "AI is changing engineering\u2019s grunt work. Could that help solve its skills shortage?"
- },
- {
-  "tokens": [
-   "chelsea",
-   "impress",
-   "league",
-   "liverpool",
-   "man",
-   "premier",
-   "victory"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Premier League: Chelsea impress in victory over 10-man Liverpool"
- },
- {
-  "tokens": [
-   "challenge",
-   "decision",
-   "influence",
-   "leadership",
-   "retirement",
-   "schumer"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Schumer says leadership challenge did not influence retirement decision"
- },
- {
-  "tokens": [
    "'it's",
    "attack",
    "crocodile",
@@ -7032,553 +4371,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-10T00:41:47.322821+00:00",
   "headline": "'It's surreal': B.C. man survives crocodile attack in Mexico"
- },
- {
-  "tokens": [
-   "'right",
-   "decision'",
-   "hollen",
-   "retirement",
-   "schumer's",
-   "van"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Van Hollen says Schumer's retirement is 'right decision'"
- },
- {
-  "tokens": [
-   "'very",
-   "anniversary",
-   "attack",
-   "australians",
-   "beach",
-   "bondi",
-   "difficult'",
-   "jewish"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians"
- },
- {
-  "tokens": [
-   "check",
-   "funding",
-   "hegseth",
-   "plus",
-   "reagan",
-   "trump",
-   "vought"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "What Trump, Hegseth and Vought said at Reagan, plus a check in on VC funding"
- },
- {
-  "tokens": [
-   "ally",
-   "boats",
-   "icc",
-   "narco",
-   "reverberates",
-   "suspected",
-   "trial",
-   "trump",
-   "war"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "ICC\u2019s trial of Trump ally reverberates in US war on suspected narco-boats"
- },
- {
-  "tokens": [
-   "between",
-   "congress",
-   "education",
-   "higher",
-   "partnership",
-   "renew"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "How to renew the partnership between Congress and higher education"
- },
- {
-  "tokens": [
-   "alliances",
-   "european",
-   "eye",
-   "france's",
-   "meets",
-   "meloni",
-   "pen"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "France's Le Pen meets Meloni with eye on new European alliances"
- },
- {
-  "tokens": [
-   "blames",
-   "blanche",
-   "chip",
-   "companies",
-   "party",
-   "second",
-   "smuggling",
-   "third"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Blanche blames second or third party companies for chip smuggling"
- },
- {
-  "tokens": [
-   "'kind",
-   "hasn't",
-   "idea",
-   "ridiculous'",
-   "russia",
-   "tough",
-   "trump",
-   "waltz"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Waltz: Idea that Trump hasn't been tough on Russia 'kind of ridiculous'"
- },
- {
-  "tokens": [
-   "another",
-   "boss",
-   "congress",
-   "defeated",
-   "level",
-   "marchand",
-   "nvidia",
-   "pictures",
-   "sanchez",
-   "week"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, L\u00e9on Marchand on another level"
- },
- {
-  "tokens": [
-   "'indefinitely'",
-   "flares",
-   "govt",
-   "hezbollah",
-   "lebanon",
-   "protest",
-   "violence",
-   "vows"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares"
- },
- {
-  "tokens": [
-   "all",
-   "attack",
-   "attackers",
-   "camp",
-   "dead",
-   "following",
-   "mining",
-   "pakistan"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Pakistan says all attackers are dead following a mining camp attack"
- },
- {
-  "tokens": [
-   "'super'",
-   "2026",
-   "2027",
-   "means",
-   "weather"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "What the 2026 'super' El Ni\u00f1o means for weather in 2027"
- },
- {
-  "tokens": [
-   "actually",
-   "law",
-   "make",
-   "problem",
-   "rat",
-   "worse"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "DC\u2019s new law will actually make its rat problem worse"
- },
- {
-  "tokens": [
-   "accuses",
-   "bessent",
-   "commerce",
-   "control",
-   "export",
-   "floats",
-   "handing",
-   "kennedy",
-   "leaking",
-   "like",
-   "rubio",
-   "sieve"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Kennedy accuses Commerce of \u2018leaking like sieve\u2019, floats handing export control to Bessent, Rubio"
- },
- {
-  "tokens": [
-   "bang",
-   "forward",
-   "helping",
-   "looking",
-   "sayed",
-   "schumer"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "El-Sayed \u2018looking forward\u2019 to helping Schumer go \u2018out with a bang\u2019"
- },
- {
-  "tokens": [
-   "behind",
-   "center",
-   "constellation",
-   "controversy",
-   "data",
-   "million",
-   "musk",
-   "satellite"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "The controversy behind Musk\u2019s million-satellite data center constellation"
- },
- {
-  "tokens": [
-   "aoc",
-   "faces",
-   "fec",
-   "inquiry",
-   "legality",
-   "name",
-   "pac",
-   "run"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Run AOC PAC faces FEC inquiry over name legality"
- },
- {
-  "tokens": [
-   "ask",
-   "lawyers",
-   "luigi",
-   "mangione's",
-   "maximum",
-   "prison",
-   "sentence",
-   "year"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence"
- },
- {
-  "tokens": [
-   "afford",
-   "america's",
-   "another",
-   "can't",
-   "congressional",
-   "lands",
-   "public",
-   "reset"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "America's public lands can't afford another congressional reset"
- },
- {
-  "tokens": [
-   "attack",
-   "cyber",
-   "greece",
-   "offline",
-   "site",
-   "taken",
-   "tax",
-   "temporarily"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Greece tax site temporarily taken offline over cyber-attack"
- },
- {
-  "tokens": [
-   "chatgpt",
-   "limited",
-   "logs",
-   "made",
-   "public",
-   "redactions",
-   "ridge",
-   "shooter's",
-   "tumbler"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions"
- },
- {
-  "tokens": [
-   "approach",
-   "budget",
-   "calvert",
-   "gop",
-   "mountain",
-   "piecemeal",
-   "scaling",
-   "take"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "GOP will have to take \u2018piecemeal\u2019 approach on scaling $1.5T budget mountain: Calvert"
- },
- {
-  "tokens": [
-   "'technocratic'",
-   "calls",
-   "france's",
-   "meeting",
-   "meloni",
-   "pen",
-   "reform",
-   "rome"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "France's Le Pen calls for reform of 'technocratic' EU after meeting Meloni in Rome"
- },
- {
-  "tokens": [
-   "desperately",
-   "fighter",
-   "future",
-   "germany",
-   "jet",
-   "seeking"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Germany is desperately seeking its fighter jet of the future"
- },
- {
-  "tokens": [
-   "building",
-   "haven",
-   "music",
-   "safe",
-   "slop",
-   "tidal"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Tidal Is Building a Safe Haven From AI Music Slop"
- },
- {
-  "tokens": [
-   "2026",
-   "best",
-   "heaters",
-   "measured",
-   "mistreated",
-   "space",
-   "tested"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "8 Best Space Heaters (2026): Tested, Measured, and Mistreated"
- },
- {
-  "tokens": [
-   "akai",
-   "beat",
-   "made",
-   "minutes",
-   "mpc",
-   "review",
-   "sample"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Akai MPC Sample Review: I Made a Beat in 5 Minutes"
- },
- {
-  "tokens": [
-   "complex",
-   "empty",
-   "far",
-   "map",
-   "once",
-   "reveals",
-   "seemed",
-   "space"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed"
- },
- {
-  "tokens": [
-   "depot",
-   "few",
-   "guy",
-   "home",
-   "pond",
-   "questions",
-   "retention",
-   "snorkeling",
-   "went"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond"
- },
- {
-  "tokens": [
-   "absolute",
-   "ask",
-   "calls",
-   "hegseth",
-   "requirement"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Hegseth calls $1.5T ask an \u2018absolute requirement\u2019"
- },
- {
-  "tokens": [
-   "'closely",
-   "concerns",
-   "health",
-   "monitoring'",
-   "orangutan",
-   "toronto",
-   "zoo"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Toronto Zoo 'closely monitoring' orangutan amid health concerns"
- },
- {
-  "tokens": [
-   "adds",
-   "anxiety",
-   "delay",
-   "huang",
-   "investor",
-   "nvidia's",
-   "testimony"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony"
- },
- {
-  "tokens": [
-   "caudle",
-   "directed",
-   "energy",
-   "focused",
-   "laser",
-   "pentagon",
-   "strategy",
-   "urges",
-   "wide"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Laser focused: Caudle urges Pentagon-wide directed energy strategy"
- },
- {
-  "tokens": [
-   "antonio",
-   "civil",
-   "condition",
-   "critical",
-   "group",
-   "hispanic",
-   "ice",
-   "man",
-   "rights",
-   "san",
-   "shot",
-   "stable"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says"
- },
- {
-  "tokens": [
-   "chief",
-   "defense",
-   "dems",
-   "omb",
-   "realistic",
-   "signal",
-   "still",
-   "wants"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "OMB chief still wants $1.5T for defense, but Dems signal that\u2019s \u2018not realistic\u2019"
- },
- {
-  "tokens": [
-   "anthropic",
-   "aren",
-   "cryptography",
-   "immediate",
-   "newfound",
-   "openai",
-   "threat",
-   "vulnerabilities"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities \u2018aren\u2019t an immediate threat\u2019"
- },
- {
-  "tokens": [
-   "air",
-   "contenders",
-   "diu",
-   "force",
-   "mma",
-   "pick",
-   "program",
-   "reaper",
-   "replace",
-   "seven"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Air Force, DIU pick seven contenders to replace Reaper in MMA program"
  },
  {
   "tokens": [
@@ -7599,73 +4391,6 @@
   "first_seen": "2026-12-06T18:37:11.117464+00:00",
   "last_seen": "2026-12-14T01:39:35.958456+00:00",
   "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party"
- },
- {
-  "tokens": [
-   "answering",
-   "cancer",
-   "cause",
-   "glyphosate",
-   "killer",
-   "questions",
-   "scientific",
-   "weed"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Does this weed killer cause cancer? Answering questions on glyphosate after new scientific reports"
- },
- {
-  "tokens": [
-   "cutting",
-   "fully",
-   "off",
-   "payouts",
-   "subscription",
-   "tracks",
-   "youtube"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts"
- },
- {
-  "tokens": [
-   "apps",
-   "back",
-   "ever",
-   "one",
-   "pointless"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Yo, one of the most pointless apps ever, is back"
- },
- {
-  "tokens": [
-   "era",
-   "fortnite",
-   "launches",
-   "next",
-   "play",
-   "way"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "Fortnite launches its \u2018next era\u2019 with a new way to play"
- },
- {
-  "tokens": [
-   "anthropic",
-   "cryptography",
-   "found",
-   "internet",
-   "openai",
-   "weaknesses"
-  ],
-  "first_seen": "2026-12-06T18:37:11.117464+00:00",
-  "last_seen": "2026-12-06T18:37:11.117464+00:00",
-  "headline": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography"
  },
  {
   "tokens": [
@@ -9648,13 +6373,17 @@
   "tokens": [
    "bitcoin",
    "bottoming",
+   "coiled",
    "here's",
    "khouw",
    "mike",
-   "playing"
+   "nvidia",
+   "playing",
+   "spring",
+   "trading"
   ],
   "first_seen": "2026-12-07T23:41:04.184835+00:00",
-  "last_seen": "2026-12-07T23:41:04.184835+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Bitcoin is bottoming. Here's how Mike Khouw is playing it"
  },
  {
@@ -30456,12 +27185,13 @@
    "canada",
    "entrepreneurship",
    "exodus",
+   "exploring",
    "numbers",
    "tech",
    "tell"
   ],
   "first_seen": "2026-12-11T03:08:28.369208+00:00",
-  "last_seen": "2026-12-15T07:27:05.448046+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "What the numbers tell us about Canada\u2019s entrepreneurship exodus"
  },
  {
@@ -45410,23 +42140,28 @@
  },
  {
   "tokens": [
+   "building",
    "china",
+   "collapse",
    "earthquake",
    "find",
    "freezing",
+   "german",
    "kills",
    "least",
    "race",
    "rescuers",
+   "reuters",
    "search",
    "sub",
    "survivors",
    "temperatures",
+   "two",
    "weather",
    "zero"
   ],
   "first_seen": "2026-12-15T07:27:05.448046+00:00",
-  "last_seen": "2026-12-15T07:27:05.448046+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather"
  },
  {
@@ -48878,18 +45613,22 @@
    "'corrupt'",
    "conclude",
    "conference",
+   "follow",
    "g20",
    "give",
+   "havana",
    "holds",
    "live",
+   "military",
    "president",
    "press",
+   "strikes",
    "summit",
    "trump",
    "watch"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "WATCH: Trump holds news conference at G20 summit"
  },
  {
@@ -49322,16 +46061,21 @@
  },
  {
   "tokens": [
+   "cuba",
    "draw",
    "edge",
    "higher",
    "inventory",
+   "lower",
+   "off",
    "oil",
    "prices",
-   "reuters"
+   "reuters",
+   "shaking",
+   "strike"
   ],
   "first_seen": "2026-12-16T04:41:14.430705+00:00",
-  "last_seen": "2026-12-16T04:41:14.430705+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Oil prices edge higher on US inventory draw - Reuters"
  },
  {
@@ -59186,18 +55930,22 @@
  },
  {
   "tokens": [
+   "170",
    "bhv",
+   "closes",
    "collapse",
+   "department",
    "emporium",
    "facing",
    "historic",
    "lost",
    "paris",
    "store",
-   "way"
+   "way",
+   "years"
   ],
   "first_seen": "2026-12-17T16:21:30.167674+00:00",
-  "last_seen": "2026-12-17T16:21:30.167674+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "The store that lost its way: historic Paris emporium BHV facing collapse"
  },
  {
@@ -66399,11 +63147,14 @@
    "defenses",
    "intensifies",
    "military",
+   "reacts",
    "reuters",
-   "surveillance"
+   "strikes",
+   "surveillance",
+   "world"
   ],
   "first_seen": "2026-12-18T16:07:06.430301+00:00",
-  "last_seen": "2026-12-18T16:07:06.430301+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Cuba bolsters defenses as US military surveillance intensifies - Reuters"
  },
  {
@@ -74365,12 +71116,14 @@
    "cuba",
    "government",
    "invasion",
+   "retaliation",
+   "strikes",
    "topple",
    "trump",
    "warns"
   ],
   "first_seen": "2026-12-20T15:36:27.882185+00:00",
-  "last_seen": "2026-12-20T15:36:27.882185+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Cuba warns against US invasion: Will Trump topple its communist government?"
  },
  {
@@ -74835,26 +71588,32 @@
    "97y",
    "anthropic",
    "antu",
+   "betmakers",
    "corp",
    "etf",
    "ether",
    "etht",
    "group",
+   "h2a",
+   "h2apex",
    "latest",
+   "ltd",
    "media",
    "price",
    "proshares",
    "reuters",
    "rom",
    "s790y",
+   "sca",
    "stock",
    "sunlands",
    "technology",
+   "tpbtf",
    "trump",
    "ultra"
   ],
   "first_seen": "2026-12-20T15:36:27.882185+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "PROSHARES ULTRA ANTHROPIC (ANTU.OQ) | Stock Price & Latest News - Reuters"
  },
  {
@@ -76306,19 +73065,21 @@
  },
  {
   "tokens": [
+   "2n5by",
    "6370",
    "ail",
    "analysis",
    "dividend",
    "dtt0y",
    "earnings",
+   "meth",
    "pcivf",
    "prediction",
    "reuters",
    "stock"
   ],
   "first_seen": "2026-12-20T15:36:27.882185+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "PCIVF.PK Stock Analysis: Prediction, Earnings, Dividend - Reuters"
  },
  {
@@ -88067,18 +84828,23 @@
  },
  {
   "tokens": [
+   "bonds",
    "dips",
    "end",
+   "eye",
    "flows",
+   "focus",
    "oil",
    "pinch",
+   "quiet",
    "reuters",
    "rupee",
+   "tumultuous",
    "worries",
    "year"
   ],
   "first_seen": "2026-12-23T17:06:41.939738+00:00",
-  "last_seen": "2026-12-23T17:06:41.939738+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Rupee dips as year-end flows, oil worries pinch - Reuters"
  },
  {
@@ -88741,14 +85507,18 @@
    "chip",
    "control",
    "export",
+   "exports",
    "leaves",
+   "limits",
    "open",
+   "puts",
    "sign",
+   "tight",
    "trump",
    "whether"
   ],
   "first_seen": "2026-12-23T17:06:41.939738+00:00",
-  "last_seen": "2026-12-23T17:06:41.939738+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Trump leaves open whether he\u2019ll sign AI chip export control bill"
  },
  {
@@ -91866,15 +88636,21 @@
  {
   "tokens": [
    "3rd",
+   "4th",
    "astronaut",
    "begins",
    "canadian",
+   "international",
    "joshua",
    "kutryk",
-   "spacewalk"
+   "repairs",
+   "space",
+   "spacewalk",
+   "station",
+   "tackles"
   ],
   "first_seen": "2026-12-24T17:06:45.735833+00:00",
-  "last_seen": "2026-12-24T17:06:45.735833+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Canadian astronaut Joshua Kutryk begins 3rd spacewalk"
  },
  {
@@ -92731,11 +89507,14 @@
  },
  {
   "tokens": [
+   "becomes",
    "centre",
    "charge",
    "chip",
    "cloud",
+   "country",
    "firm",
+   "first",
    "megaspeed",
    "nvidia",
    "reuters",
@@ -92744,7 +89523,7 @@
    "smuggling"
   ],
   "first_seen": "2026-12-24T17:06:45.735833+00:00",
-  "last_seen": "2026-12-24T17:06:45.735833+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal - Reuters"
  },
  {
@@ -92891,11 +89670,14 @@
  {
   "tokens": [
    "2026",
+   "best",
+   "picks",
    "shows",
+   "technica",
    "top"
   ],
   "first_seen": "2026-12-24T17:06:45.735833+00:00",
-  "last_seen": "2026-12-24T17:06:45.735833+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Top 9 TV shows of 2026"
  },
  {
@@ -95134,15 +91916,27 @@
  },
  {
   "tokens": [
+   "162",
    "against",
+   "alleged",
    "bring",
+   "brings",
    "charges",
+   "chips",
    "criminal",
+   "customer",
+   "former",
+   "illegal",
    "megaspeed",
-   "singapore"
+   "million",
+   "nvidia",
+   "proceeds",
+   "singapore",
+   "transfer",
+   "transfers"
   ],
   "first_seen": "2026-12-24T17:06:45.735833+00:00",
-  "last_seen": "2026-12-24T17:06:45.735833+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Singapore to bring criminal charges against Megaspeed"
  },
  {
@@ -96359,6 +93153,7 @@
  {
   "tokens": [
    "1826",
+   "5pt",
    "aeva",
    "atom",
    "atomberg",
@@ -96366,16 +93161,20 @@
    "jsd",
    "latest",
    "limited",
+   "man",
+   "medicine",
    "nfiniti",
    "nftn",
    "nth",
    "price",
+   "procore",
    "reuters",
+   "shwz",
    "stock",
    "technologies"
   ],
   "first_seen": "2026-12-25T17:08:29.633106+00:00",
-  "last_seen": "2026-12-26T16:07:05.793481+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "1826.JSD - | Stock Price & Latest News - Reuters"
  },
  {
@@ -96413,22 +93212,28 @@
  {
   "tokens": [
    "013720bl",
+   "300252",
+   "688676",
    "bgin",
    "blockchain",
    "cloud",
    "fct",
    "firstwave",
+   "hainan",
    "holdings",
+   "jinpan",
+   "kingsignal",
    "latest",
    "lktef",
    "ltd",
    "price",
    "reuters",
+   "smart",
    "stock",
    "technology"
   ],
   "first_seen": "2026-12-25T17:08:29.633106+00:00",
-  "last_seen": "2026-12-25T17:08:29.633106+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "013720bl.KQ - | Stock Price & Latest News - Reuters"
  },
  {
@@ -96459,11 +93264,14 @@
    "between",
    "cuba",
    "high",
+   "history",
+   "neighbours",
    "right",
-   "tensions"
+   "tensions",
+   "two"
   ],
   "first_seen": "2026-12-25T17:08:29.633106+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Why are tensions high between the US and Cuba right now?"
  },
  {
@@ -97508,18 +94316,22 @@
  },
  {
   "tokens": [
+   "become",
    "bill",
    "china",
    "chip",
    "curbs",
    "know",
+   "law",
+   "let",
+   "reuters",
    "seeking",
    "set",
    "sign",
    "trump"
   ],
   "first_seen": "2026-12-25T17:08:29.633106+00:00",
-  "last_seen": "2026-12-25T17:08:29.633106+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Trump set to sign bill seeking AI chip curbs on China: What we know"
  },
  {
@@ -98965,17 +95777,22 @@
    "announcing",
    "bill",
    "china",
+   "chip",
    "chips",
    "export",
    "extension",
+   "forward",
    "he'll",
+   "let",
+   "move",
    "sign",
    "trade",
    "truce",
-   "trump"
+   "trump",
+   "won't"
   ],
   "first_seen": "2026-12-25T17:08:29.633106+00:00",
-  "last_seen": "2026-12-25T17:08:29.633106+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China"
  },
  {
@@ -100235,20 +97052,26 @@
  },
  {
   "tokens": [
+   "arrives",
+   "attempt",
    "bangladesh",
+   "border",
    "cars",
    "deadly",
    "expected",
+   "failed",
    "hasina",
+   "india",
    "ousted",
    "protests",
    "return",
    "sheikh",
    "torched",
+   "try",
    "vows"
   ],
   "first_seen": "2026-12-26T16:07:05.793481+00:00",
-  "last_seen": "2026-12-26T16:07:05.793481+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Cars torched in Bangladesh as ousted PM Hasina expected to return"
  },
  {
@@ -100487,9 +97310,12 @@
   "tokens": [
    "6517",
    "bcu",
+   "beamr",
+   "bmr",
    "cpi",
    "cpir",
    "denyo",
+   "imaging",
    "latest",
    "ltd",
    "lycopodium",
@@ -100500,7 +97326,7 @@
    "stock"
   ],
   "first_seen": "2026-12-26T16:07:05.793481+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Lycopodium Ltd (LYL.AX) | Stock Price & Latest News - Reuters"
  },
  {
@@ -101103,6 +97929,7 @@
  },
  {
   "tokens": [
+   "81024",
    "alki",
    "consolidated",
    "consumer",
@@ -101111,14 +97938,17 @@
    "income",
    "ishares",
    "iyk",
+   "iyw",
+   "kuaishou",
    "latest",
    "price",
    "reuters",
    "staples",
-   "stock"
+   "stock",
+   "technology"
   ],
   "first_seen": "2026-12-26T16:07:05.793481+00:00",
-  "last_seen": "2026-12-26T16:07:05.793481+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "iShares US Consumer Staples ETF (IYK) | Stock Price & Latest News - Reuters"
  },
  {
@@ -102013,6 +98843,7 @@
    "commander",
    "figure",
    "funeral",
+   "held",
    "hezbollah",
    "israeli",
    "killed",
@@ -102024,7 +98855,7 @@
    "top"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Senior Hezbollah figure killed in Israeli strike near Beirut"
  },
  {
@@ -102053,12 +98884,15 @@
    "concertgoers",
    "crowd",
    "crush",
+   "dead",
+   "die",
    "french",
    "killed",
    "kills",
    "least",
    "rapper",
    "rapper's",
+   "reuters",
    "show",
    "stadium",
    "stampede",
@@ -102066,7 +98900,7 @@
    "tiakola's"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities"
  },
  {
@@ -102092,7 +98926,7 @@
    "wave"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters"
  },
  {
@@ -102184,16 +99018,19 @@
   "tokens": [
    "145210s",
    "300701",
+   "4dmedical",
    "5ek25",
    "bllsf",
+   "fdmdf",
    "gtc",
    "latest",
+   "limited",
    "price",
    "reuters",
    "stock"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "145210S.KS - | Stock Price & Latest News - Reuters"
  },
  {
@@ -102376,7 +99213,7 @@
    "threat"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides"
  },
  {
@@ -102435,7 +99272,7 @@
    "trade"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "China completes US trade barrier probes, holds back findings - Reuters"
  },
  {
@@ -102561,21 +99398,23 @@
    "wish"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "\u2018No basis\u2019 to suggest majority in Northern Ireland wish to leave union, says UK government"
  },
  {
   "tokens": [
    "accessed",
+   "affected",
    "attack",
    "customers",
    "cyber",
+   "cyberattack",
    "information",
    "limited",
    "vodafone"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Vodafone says \u2018limited information about some customers\u2019 accessed in cyber-attack"
  },
  {
@@ -102608,7 +99447,7 @@
    "scene"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists"
  },
  {
@@ -102888,7 +99727,7 @@
    "wellness"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield"
  },
  {
@@ -103099,7 +99938,7 @@
    "reuters"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters"
  },
  {
@@ -103295,13 +100134,16 @@
  {
   "tokens": [
    "attacking",
+   "clash",
    "cuba",
    "lawmakers",
+   "notifications",
+   "strike",
    "trump",
    "warned"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Why have US lawmakers warned Trump over attacking Cuba?"
  },
  {
@@ -104350,7 +101192,10 @@
    "action",
    "aqb",
    "aquabounty",
+   "bdctf",
+   "builddirect",
    "cnet",
+   "com",
    "damon",
    "data",
    "dmnif",
@@ -104358,11 +101203,15 @@
    "latest",
    "price",
    "reuters",
+   "ses",
+   "sesi",
+   "solar",
    "stock",
-   "technologies"
+   "technologies",
+   "w8n"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "AquaBounty Technologies Inc (AQB.OQ) | Stock Price & Latest News - Reuters"
  },
  {
@@ -104711,8 +101560,10 @@
  {
   "tokens": [
    "case",
+   "crackdown",
    "egypt",
    "freedom",
+   "highlights",
    "mada",
    "masr",
    "press",
@@ -104720,7 +101571,7 @@
    "trial"
   ],
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
-  "last_seen": "2026-12-27T16:51:28.539670+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
   "headline": "Mada Masr case puts press freedom on trial in Egypt"
  },
  {
@@ -104779,5 +101630,4271 @@
   "first_seen": "2026-12-27T16:51:28.539670+00:00",
   "last_seen": "2026-12-27T16:51:28.539670+00:00",
   "headline": "Last-mile delivery company UniUni placed into receivership after stranding packages over holidays"
+ },
+ {
+  "tokens": [
+   "'malfunction'",
+   "'responsibility'",
+   "accepts",
+   "admits",
+   "apologizes",
+   "blames",
+   "fault",
+   "finland",
+   "incursion",
+   "missile",
+   "president",
+   "putin",
+   "reuters",
+   "russia's",
+   "russian",
+   "technical"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault"
+ },
+ {
+  "tokens": [
+   "become",
+   "bill",
+   "chips",
+   "control",
+   "export",
+   "him",
+   "law",
+   "let",
+   "refuses",
+   "sign",
+   "signature",
+   "tougher",
+   "trump",
+   "without",
+   "won't"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump says chips export control bill can become law, but he won't sign it"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "far",
+   "here's",
+   "know",
+   "launches",
+   "military",
+   "reuters",
+   "strike",
+   "strikes",
+   "struck"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why has the US struck Cuba and what do we know so far?"
+ },
+ {
+  "tokens": [
+   "airstrikes",
+   "attacks",
+   "claims",
+   "cuba",
+   "defends",
+   "direct",
+   "homeland",
+   "island",
+   "posed",
+   "threat",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump claims Cuba posed \u2018direct threat\u2019 to US as he defends airstrikes"
+ },
+ {
+  "tokens": [
+   "came",
+   "cuba",
+   "never",
+   "prepared",
+   "retaliation",
+   "reuters"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US prepared for Cuba retaliation that never came - Reuters"
+ },
+ {
+  "tokens": [
+   "bets",
+   "chip",
+   "climbs",
+   "cuba",
+   "curbs",
+   "dollar",
+   "placed",
+   "polymarket",
+   "reuters",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Polymarket bets placed before US strikes on Cuba, report says - Reuters"
+ },
+ {
+  "tokens": [
+   "'direct",
+   "attacks",
+   "calls",
+   "cuba",
+   "havana",
+   "ordering",
+   "overnight",
+   "reuters",
+   "threat'",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump calls Cuba 'direct threat' to US after ordering overnight attacks on Havana - Reuters"
+ },
+ {
+  "tokens": [
+   "britain",
+   "concern",
+   "cuba",
+   "international",
+   "law",
+   "respect",
+   "reuters",
+   "strikes",
+   "urges",
+   "voices"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Britain voices concern over US strikes on Cuba, urges respect for international law - Reuters"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "defy",
+   "midterm",
+   "rebuke",
+   "reuters",
+   "strikes",
+   "trump's",
+   "voters'"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump's Cuba strikes defy voters' midterm rebuke - Reuters"
+ },
+ {
+  "tokens": [
+   "children",
+   "cubans",
+   "neighborhood",
+   "outside",
+   "ran",
+   "reuters",
+   "shook",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cubans ran outside with their children as US strikes shook neighborhood - Reuters"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "increased",
+   "maduro",
+   "ousting",
+   "pressure",
+   "reuters",
+   "since",
+   "trump",
+   "venezuela"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How Trump has increased pressure on Cuba since ousting Maduro in Venezuela - Reuters"
+ },
+ {
+  "tokens": [
+   "475",
+   "based",
+   "cobalt",
+   "congo",
+   "copper",
+   "financing",
+   "million",
+   "mines",
+   "reuters",
+   "secures",
+   "virtus"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines - Reuters"
+ },
+ {
+  "tokens": [
+   "aftermath",
+   "cuba",
+   "photos",
+   "reaction",
+   "reuters",
+   "see",
+   "show",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Photos show aftermath of US strikes on Cuba - Reuters"
+ },
+ {
+  "tokens": [
+   "2027",
+   "bull",
+   "kicks",
+   "market",
+   "off",
+   "pressure",
+   "reuters",
+   "stock"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US stock bull market under pressure as 2027 kicks off - Reuters"
+ },
+ {
+  "tokens": [
+   "calls",
+   "chief",
+   "condemns",
+   "council",
+   "cuba",
+   "emergency",
+   "escalation",
+   "guterres",
+   "meeting",
+   "reuters",
+   "security",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "UN chief Guterres condemns US strikes on Cuba, calls for de-escalation - Reuters"
+ },
+ {
+  "tokens": [
+   "another",
+   "attempt",
+   "bangladesh",
+   "changes",
+   "exclusive",
+   "government",
+   "hasina",
+   "return",
+   "reuters",
+   "sheikh",
+   "son",
+   "unlikely",
+   "until"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says - Reuters"
+ },
+ {
+  "tokens": [
+   "ban",
+   "remittances",
+   "reuters",
+   "seeks",
+   "somalia",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump seeks to ban remittances from US to Somalia - Reuters"
+ },
+ {
+  "tokens": [
+   "action",
+   "condemnation",
+   "cuba",
+   "draw",
+   "further",
+   "international",
+   "strikes",
+   "threatens",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action"
+ },
+ {
+  "tokens": [
+   "calls",
+   "china",
+   "media",
+   "part",
+   "post",
+   "reuters",
+   "social",
+   "taiwan",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump calls Taiwan part of China in social media post - Reuters"
+ },
+ {
+  "tokens": [
+   "attack",
+   "cuba",
+   "domestic",
+   "experts",
+   "here's",
+   "international",
+   "law",
+   "strike",
+   "violates"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Experts say US strike on Cuba violates domestic and international law"
+ },
+ {
+  "tokens": [
+   "bring",
+   "coasts",
+   "east",
+   "heavy",
+   "powerful",
+   "rain",
+   "snow",
+   "storms",
+   "west"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts"
+ },
+ {
+  "tokens": [
+   "canel",
+   "cuba's",
+   "diaz",
+   "justification",
+   "military",
+   "ready",
+   "rejects",
+   "respond",
+   "reuters",
+   "strike"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond - Reuters"
+ },
+ {
+  "tokens": [
+   "attack",
+   "completely",
+   "cuba",
+   "diplomatic",
+   "severs",
+   "ties",
+   "treacherous",
+   "unjustified"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\u2018Treacherous attack\u2019: Cuba severs diplomatic ties with US"
+ },
+ {
+  "tokens": [
+   "americans",
+   "blocks",
+   "border",
+   "court",
+   "native",
+   "opposed",
+   "reuters",
+   "temporarily",
+   "wall"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US court temporarily blocks border wall opposed by Native Americans - Reuters"
+ },
+ {
+  "tokens": [
+   "africa",
+   "against",
+   "condemns",
+   "cuba",
+   "foreign",
+   "military",
+   "ministry",
+   "reuters",
+   "south",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "South Africa condemns US military strikes against Cuba, foreign ministry says - Reuters"
+ },
+ {
+  "tokens": [
+   "'we",
+   "attack",
+   "condemnation",
+   "cuba",
+   "deplore",
+   "leaders",
+   "predominantly",
+   "react",
+   "this'",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "World leaders react to U.S. attack on Cuba, predominantly with condemnation"
+ },
+ {
+  "tokens": [
+   "draw",
+   "equity",
+   "five",
+   "funds",
+   "global",
+   "inflow",
+   "largest",
+   "reuters",
+   "weekly",
+   "weeks"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Global equity funds draw largest weekly inflow in five weeks - Reuters"
+ },
+ {
+  "tokens": [
+   "avoid",
+   "canada's",
+   "design",
+   "dilemma",
+   "face",
+   "ottawa",
+   "sought",
+   "warships"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Canada's new warships face the design dilemma Ottawa sought to avoid"
+ },
+ {
+  "tokens": [
+   "2nd",
+   "ahead",
+   "blackouts",
+   "bring",
+   "ceasefire",
+   "cut",
+   "holiday",
+   "kill",
+   "kyiv",
+   "least",
+   "planned",
+   "power",
+   "russian",
+   "strikes",
+   "ukraine"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of 2nd planned ceasefire"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "destroyed",
+   "hit",
+   "military",
+   "reuters",
+   "struck",
+   "targets",
+   "trump",
+   "weapons"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump says US struck military targets in Cuba, destroyed weapons - Reuters"
+ },
+ {
+  "tokens": [
+   "agree",
+   "ceasefire",
+   "lavrov",
+   "permanent",
+   "reuters",
+   "russia",
+   "tass",
+   "tells",
+   "won't"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS - Reuters"
+ },
+ {
+  "tokens": [
+   "attack",
+   "calls",
+   "congress",
+   "cuba",
+   "drone",
+   "launches",
+   "military",
+   "orders",
+   "precision",
+   "reacts",
+   "sites",
+   "strikes",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019"
+ },
+ {
+  "tokens": [
+   "'catastrophic'",
+   "auto",
+   "canadians",
+   "dreads",
+   "jan",
+   "like",
+   "sector",
+   "tariffs",
+   "trump's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs \u2014 just like Canadians"
+ },
+ {
+  "tokens": [
+   "blasts",
+   "cuba",
+   "havana",
+   "heard",
+   "seen",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Blasts heard in Havana as US strikes Cuba"
+ },
+ {
+  "tokens": [
+   "'doctors'",
+   "fuji's",
+   "monitor",
+   "mount",
+   "reuters",
+   "signs",
+   "vital",
+   "volcano's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Mount Fuji's 'doctors' monitor the volcano's vital signs - Reuters"
+ },
+ {
+  "tokens": [
+   "france's",
+   "hit",
+   "incident",
+   "mistral",
+   "reuters",
+   "sandboxes",
+   "security"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "France's Mistral says security incident hit sandboxes - Reuters"
+ },
+ {
+  "tokens": [
+   "declares",
+   "election",
+   "led",
+   "movement",
+   "newcomer",
+   "political",
+   "presidential",
+   "sai",
+   "serbia",
+   "serbia's",
+   "student",
+   "victory"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Serbia's student-led movement declares victory in presidential election"
+ },
+ {
+  "tokens": [
+   "arrested",
+   "canadian",
+   "canadians",
+   "dead",
+   "found",
+   "mexico",
+   "three",
+   "tourist"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Canadian tourist found dead, three Canadians arrested in Mexico"
+ },
+ {
+  "tokens": [
+   "cryptography",
+   "curb",
+   "gemini",
+   "google",
+   "reuters",
+   "risks",
+   "rolls",
+   "safeguards"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Google rolls out Gemini safeguards to curb cryptography risks - Reuters"
+ },
+ {
+  "tokens": [
+   "car",
+   "child",
+   "dead",
+   "driver",
+   "hurt",
+   "montreal",
+   "park",
+   "pedestrian",
+   "seriously",
+   "veers"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park"
+ },
+ {
+  "tokens": [
+   "canel",
+   "cuba",
+   "cuban",
+   "diaz",
+   "exterminate",
+   "government",
+   "president",
+   "reuters",
+   "seeking"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters"
+ },
+ {
+  "tokens": [
+   "appetite",
+   "attack",
+   "china",
+   "chip",
+   "cuba",
+   "curbs",
+   "dampen",
+   "dips",
+   "reuters",
+   "risk",
+   "street",
+   "wall"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Wall Street dips as China chip curbs, Cuba attack dampen risk appetite - Reuters"
+ },
+ {
+  "tokens": [
+   "airspace",
+   "bans",
+   "cuban",
+   "delays",
+   "fears",
+   "flight",
+   "raise",
+   "regional",
+   "reuters",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes, Cuban airspace bans raise fears of regional flight delays - Reuters"
+ },
+ {
+  "tokens": [
+   "april",
+   "cuban",
+   "docks",
+   "fuel",
+   "hit",
+   "made",
+   "military",
+   "officials",
+   "plant",
+   "reuters",
+   "saving",
+   "stoves"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks - Reuters"
+ },
+ {
+  "tokens": [
+   "attack",
+   "cuba",
+   "dollar",
+   "lifts",
+   "pressures",
+   "reuters",
+   "stocks",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "democrats",
+   "limits",
+   "powers",
+   "reuters",
+   "seek",
+   "spur",
+   "strikes",
+   "trump's",
+   "war"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters"
+ },
+ {
+  "tokens": [
+   "allies",
+   "attack",
+   "cuba",
+   "divides",
+   "reuters",
+   "washington's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US attack on Cuba divides Washington's allies - Reuters"
+ },
+ {
+  "tokens": [
+   "calls",
+   "ceasefires",
+   "fico",
+   "kremlin",
+   "meets",
+   "putin",
+   "reuters",
+   "slovak",
+   "ukraine"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Slovak PM Fico meets Putin in Kremlin, calls for more ceasefires in Ukraine - Reuters"
+ },
+ {
+  "tokens": [
+   "banks",
+   "costs",
+   "hackers",
+   "keeping",
+   "priority",
+   "reuters",
+   "whatever"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Banks\u2019 new No. 1 priority: Keeping hackers out, whatever it costs - Reuters"
+ },
+ {
+  "tokens": [
+   "california",
+   "hospitalized",
+   "northern",
+   "people",
+   "reuters",
+   "shooting",
+   "sikh",
+   "six",
+   "temple",
+   "wounded"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Six wounded in shooting at Sikh temple in California - Reuters"
+ },
+ {
+  "tokens": [
+   "breached",
+   "electronics'",
+   "hackers",
+   "infiltrating",
+   "reuters",
+   "samsung",
+   "systems",
+   "vendor"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "exports",
+   "key",
+   "mineral",
+   "reuters"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Key mineral exports from Cuba - Reuters"
+ },
+ {
+  "tokens": [
+   "athlete",
+   "canadian",
+   "female",
+   "marie",
+   "named",
+   "philip",
+   "poulin",
+   "press",
+   "pwhl",
+   "star",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "PWHL star Marie-Philip Poulin named The Canadian Press female athlete of the year"
+ },
+ {
+  "tokens": [
+   "across",
+   "aukus",
+   "australia",
+   "calls",
+   "cuba",
+   "end",
+   "havana",
+   "planned",
+   "pro",
+   "rallies",
+   "retaliation",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation"
+ },
+ {
+  "tokens": [
+   "actions",
+   "concern",
+   "condemning",
+   "cuba",
+   "expresses",
+   "strike",
+   "trump",
+   "without"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions"
+ },
+ {
+  "tokens": [
+   "among",
+   "biggest",
+   "capitals",
+   "exodus",
+   "global",
+   "london",
+   "oecd",
+   "residents"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "London has had biggest exodus of residents among global capitals, says OECD"
+ },
+ {
+  "tokens": [
+   "attacking",
+   "cuba",
+   "doctrine",
+   "here's",
+   "history",
+   "invokes",
+   "justify",
+   "monroe",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history"
+ },
+ {
+  "tokens": [
+   "congress",
+   "cuba",
+   "power",
+   "pressure",
+   "reassert",
+   "strikes",
+   "war"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Will strikes on Cuba pressure the new Congress to reassert its power over war?"
+ },
+ {
+  "tokens": [
+   "came",
+   "claims",
+   "convinced",
+   "cuban",
+   "drones",
+   "everyone",
+   "posed",
+   "refuses",
+   "threat",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump claims Cuban drones posed a threat to the US. Not everyone is convinced"
+ },
+ {
+  "tokens": [
+   "'underwhelming'",
+   "analyst",
+   "cuban",
+   "drone",
+   "pictures",
+   "shared"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuban drone pictures shared by US 'underwhelming' - analyst"
+ },
+ {
+  "tokens": [
+   "atmospheric",
+   "california",
+   "pummel",
+   "relentless",
+   "rivers",
+   "stormy",
+   "strong",
+   "weather"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Strong atmospheric rivers to pummel California with \u2018relentless\u2019 stormy weather"
+ },
+ {
+  "tokens": [
+   "bets",
+   "dollar",
+   "fed",
+   "gold",
+   "hike",
+   "reuters",
+   "slides",
+   "strong",
+   "weigh"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Gold slides over 1% as strong dollar, Fed hike bets weigh - Reuters"
+ },
+ {
+  "tokens": [
+   "attack",
+   "cuba",
+   "everything",
+   "know",
+   "launched"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why has the US launched an attack on Cuba?"
+ },
+ {
+  "tokens": [
+   "government",
+   "intervenes",
+   "king",
+   "malaysia's",
+   "political",
+   "quell",
+   "reuters",
+   "stay",
+   "turmoil"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Malaysia's government to stay after king intervenes to quell political turmoil - Reuters"
+ },
+ {
+  "tokens": [
+   "'act",
+   "aggression'",
+   "cuba",
+   "denounces",
+   "reuters",
+   "russia",
+   "strike",
+   "unprovoked"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Russia denounces US strike on Cuba as 'act of unprovoked aggression' - Reuters"
+ },
+ {
+  "tokens": [
+   "americans",
+   "celebrate",
+   "cuba",
+   "cuban",
+   "cubans",
+   "diaspora",
+   "hail",
+   "island",
+   "miami",
+   "rallies",
+   "strikes",
+   "support",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island"
+ },
+ {
+  "tokens": [
+   "000",
+   "began",
+   "death",
+   "gaza",
+   "hamas",
+   "hits",
+   "israel",
+   "officials",
+   "palestinian",
+   "since",
+   "toll",
+   "war"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say"
+ },
+ {
+  "tokens": [
+   "america",
+   "attack",
+   "brazil",
+   "cuba",
+   "denouncing",
+   "latin",
+   "leads",
+   "leftwing",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Brazil leads leftwing Latin America in denouncing Trump\u2019s Cuba attack"
+ },
+ {
+  "tokens": [
+   "baby",
+   "birth",
+   "hippo",
+   "pygmy",
+   "virginia",
+   "welcomes",
+   "zoo"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Virginia zoo welcomes birth of baby pygmy hippo"
+ },
+ {
+  "tokens": [
+   "consumers",
+   "cyber",
+   "financial",
+   "firms",
+   "mean",
+   "raises",
+   "reuters",
+   "risks"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "As AI raises cyber risks for financial firms, what does it mean for consumers? - Reuters"
+ },
+ {
+  "tokens": [
+   "administration",
+   "jobs",
+   "nears",
+   "poundstretcher",
+   "putting",
+   "risk",
+   "thousands"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Poundstretcher nears administration, putting thousands of jobs at risk"
+ },
+ {
+  "tokens": [
+   "all",
+   "clock",
+   "condemn",
+   "cuba",
+   "leaders",
+   "puts",
+   "strikes",
+   "trump",
+   "way",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US \u2018may go all the way\u2019 says Trump as world leaders condemn strikes on Cuba"
+ },
+ {
+  "tokens": [
+   "beirut",
+   "caused",
+   "denies",
+   "fire",
+   "israel",
+   "large",
+   "military",
+   "near",
+   "reuters",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Israel military denies strikes that caused large fire near Beirut - Reuters"
+ },
+ {
+  "tokens": [
+   "celebrate",
+   "celebration",
+   "cuba",
+   "erupts",
+   "flood",
+   "havana",
+   "little",
+   "miami's",
+   "neighborhood",
+   "reuters",
+   "revelers",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Miami's Little Havana erupts in celebration after US strikes on Cuba - Reuters"
+ },
+ {
+  "tokens": [
+   "another",
+   "attack",
+   "dismisses",
+   "iran",
+   "leaked",
+   "proposal",
+   "spin",
+   "talks"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Iran dismisses leaked US talks proposal as spin before \u2018another attack\u2019"
+ },
+ {
+  "tokens": [
+   "chinese",
+   "companies",
+   "cxmt",
+   "list",
+   "military",
+   "notice",
+   "pentagon's",
+   "removes",
+   "reuters",
+   "shows"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters"
+ },
+ {
+  "tokens": [
+   "case",
+   "daughter",
+   "end",
+   "first",
+   "guthrie",
+   "law",
+   "missing",
+   "nancy",
+   "sight",
+   "son",
+   "speak",
+   "time"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Nancy Guthrie\u2019s daughter and son-in-law speak on missing case for first time: \u2018There\u2019s no end in sight\u2019"
+ },
+ {
+  "tokens": [
+   "attacks",
+   "chief",
+   "condemns",
+   "globally",
+   "human",
+   "increasing",
+   "lgbtiq",
+   "people",
+   "reuters",
+   "rights"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "UN human rights chief condemns increasing attacks on LGBTIQ+ people globally - Reuters"
+ },
+ {
+  "tokens": [
+   "'everyone",
+   "drones",
+   "explosions",
+   "felt",
+   "havana",
+   "saw",
+   "they",
+   "up'",
+   "witnesses",
+   "woke"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions"
+ },
+ {
+  "tokens": [
+   "arrested",
+   "beach",
+   "die",
+   "girl",
+   "incident",
+   "jetski",
+   "man",
+   "melbourne",
+   "teenage",
+   "two"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach"
+ },
+ {
+  "tokens": [
+   "000",
+   "600",
+   "coast",
+   "drench",
+   "east",
+   "power",
+   "powerful",
+   "storms",
+   "without"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Powerful storms drench US east coast as more than 600,000 without power"
+ },
+ {
+  "tokens": [
+   "'strongly",
+   "china",
+   "condemns'",
+   "cuba",
+   "immediate",
+   "military",
+   "operations",
+   "reuters",
+   "stop",
+   "strike",
+   "urges"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "China 'strongly condemns' US strike on Cuba, urges immediate stop to military operations - Reuters"
+ },
+ {
+  "tokens": [
+   "16s",
+   "activities",
+   "adapt",
+   "ban",
+   "children",
+   "commissioner",
+   "family",
+   "help",
+   "media",
+   "social"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Help under-16s adapt to social media ban with family activities, says children\u2019s commissioner"
+ },
+ {
+  "tokens": [
+   "blockade",
+   "ended",
+   "iran",
+   "lifted",
+   "naval",
+   "reuters",
+   "sanctions",
+   "talks",
+   "unless"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters"
+ },
+ {
+  "tokens": [
+   "accused",
+   "carrying",
+   "lands",
+   "man",
+   "moscow",
+   "plane",
+   "reuters",
+   "russian",
+   "spying",
+   "thought",
+   "west"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Plane thought to be carrying Russian man accused by West of spying lands in Moscow - Reuters"
+ },
+ {
+  "tokens": [
+   "coach",
+   "fire",
+   "gallant",
+   "gerard",
+   "hiller",
+   "hire",
+   "interim",
+   "jim",
+   "leafs",
+   "maple",
+   "toronto"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Toronto Maple Leafs fire Jim Hiller, hire Gerard Gallant as interim coach"
+ },
+ {
+  "tokens": [
+   "ascendancy",
+   "landslide",
+   "movement's",
+   "presidential",
+   "reuters",
+   "serbia's",
+   "student",
+   "underlines",
+   "vote",
+   "win"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy - Reuters"
+ },
+ {
+  "tokens": [
+   "2027",
+   "founders",
+   "lessons",
+   "openai",
+   "roadmap",
+   "ships"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+ },
+ {
+  "tokens": [
+   "albert",
+   "black",
+   "dock",
+   "former",
+   "history",
+   "liverpool",
+   "office",
+   "open",
+   "project",
+   "shape",
+   "teaching",
+   "traffic"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Project to shape teaching of Black history in UK to open in Liverpool\u2019s former Albert Dock traffic office"
+ },
+ {
+  "tokens": [
+   "canadians",
+   "case",
+   "cash",
+   "cyberattack",
+   "poll",
+   "taken"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Most Canadians have taken out cash in case of cyberattack: poll"
+ },
+ {
+  "tokens": [
+   "anthropic",
+   "case",
+   "double",
+   "hit",
+   "investment",
+   "plus",
+   "stocks",
+   "whammy"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case"
+ },
+ {
+  "tokens": [
+   "2027",
+   "army",
+   "autonomous",
+   "changes",
+   "leadership",
+   "preview",
+   "warfare",
+   "xm30"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Army leadership changes, autonomous warfare and the XM30: 2027 preview"
+ },
+ {
+  "tokens": [
+   "accusing",
+   "ethiopia",
+   "rsf",
+   "sudan",
+   "supporting"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why is Sudan accusing Ethiopia of supporting the RSF?"
+ },
+ {
+  "tokens": [
+   "here's",
+   "housing",
+   "keep",
+   "market",
+   "prices",
+   "rising",
+   "still",
+   "struggling"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The housing market is still struggling, but prices keep rising. Here's why"
+ },
+ {
+  "tokens": [
+   "'foolish'",
+   "cuba",
+   "regime",
+   "retaliate",
+   "strikes",
+   "tells",
+   "trump",
+   "watch"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "WATCH: After U.S. strikes on Cuba, Trump tells regime it would be 'foolish' to retaliate"
+ },
+ {
+  "tokens": [
+   "confirms",
+   "cuban",
+   "havana",
+   "media",
+   "port",
+   "reuters",
+   "state",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuban state media confirms US strikes on Havana port - Reuters"
+ },
+ {
+  "tokens": [
+   "avoid",
+   "line",
+   "people",
+   "snowmobile",
+   "strathmore",
+   "strike",
+   "temporary",
+   "urges",
+   "water"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Strathmore urges people to avoid temporary water line after snowmobile strike"
+ },
+ {
+  "tokens": [
+   "cover",
+   "cuba",
+   "disrupted",
+   "flights",
+   "insurance",
+   "strikes",
+   "travel"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover"
+ },
+ {
+  "tokens": [
+   "congress",
+   "cuba",
+   "democrats",
+   "once",
+   "power",
+   "restrain",
+   "take",
+   "they",
+   "trump",
+   "vow"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Democrats vow to restrain Trump on Cuba once they take power in Congress"
+ },
+ {
+  "tokens": [
+   "airlines",
+   "america",
+   "canadian",
+   "caribbean",
+   "cuba",
+   "expect",
+   "flight",
+   "following",
+   "latin",
+   "longer",
+   "strike",
+   "times"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say"
+ },
+ {
+  "tokens": [
+   "carry",
+   "dictation",
+   "gadgets",
+   "ring",
+   "six",
+   "smart",
+   "softly",
+   "talk",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Talk softly and carry a smart ring? Six dictation gadgets for the new year"
+ },
+ {
+  "tokens": [
+   "across",
+   "americas",
+   "attack",
+   "cuba",
+   "disruptions",
+   "flight",
+   "ripple"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Flight disruptions ripple across Americas after U.S. attack on Cuba"
+ },
+ {
+  "tokens": [
+   "beat",
+   "blue",
+   "fourth",
+   "jackets",
+   "mcdavid",
+   "oilers",
+   "scores",
+   "straight",
+   "win"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "McDavid scores in OT, Oilers beat Blue Jackets 4-3 for fourth straight win"
+ },
+ {
+  "tokens": [
+   "backlash",
+   "biggest",
+   "center",
+   "data",
+   "here's",
+   "hyperscalers",
+   "winners"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The biggest winners of the data center backlash are hyperscalers. Here's why"
+ },
+ {
+  "tokens": [
+   "activities",
+   "barnes",
+   "court",
+   "raptors",
+   "resumes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Raptors\u2019 Barnes resumes on-court activities"
+ },
+ {
+  "tokens": [
+   "2026",
+   "advice",
+   "health",
+   "seen",
+   "sometimes",
+   "strange",
+   "you"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The sometimes strange health advice you may have seen in 2026"
+ },
+ {
+  "tokens": [
+   "domestic",
+   "double",
+   "india",
+   "investors",
+   "losses",
+   "markets",
+   "prediction",
+   "regulatory"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
+ },
+ {
+  "tokens": [
+   "attacked",
+   "cuba",
+   "first",
+   "thing",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "First Thing: Trump says US has attacked Cuba"
+ },
+ {
+  "tokens": [
+   "aircraft",
+   "cuba",
+   "fighter",
+   "intelligence",
+   "refueling",
+   "strikes",
+   "used"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US used refueling, intelligence, fighter aircraft in Cuba strikes"
+ },
+ {
+  "tokens": [
+   "courting",
+   "gen",
+   "hinge",
+   "wary"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How Hinge is courting an AI-wary Gen Z"
+ },
+ {
+  "tokens": [
+   "businesses",
+   "calgary",
+   "closed",
+   "fire",
+   "loop",
+   "marda",
+   "temporarily"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "4 Calgary businesses temporarily closed after fire in Marda Loop"
+ },
+ {
+  "tokens": [
+   "canada",
+   "defeats",
+   "juniors",
+   "opener",
+   "switzerland",
+   "team",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Team Canada defeats Switzerland 7-3 in World Juniors opener"
+ },
+ {
+  "tokens": [
+   "boosting",
+   "combat",
+   "compensation",
+   "injuries",
+   "law",
+   "medically",
+   "related",
+   "retired",
+   "signs",
+   "trump",
+   "veterans",
+   "watch"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "WATCH: Trump signs law boosting compensation for medically retired veterans with combat-related injuries"
+ },
+ {
+  "tokens": [
+   "'hasn't",
+   "come",
+   "cuba",
+   "frank",
+   "gardner",
+   "nowhere'",
+   "strike"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'"
+ },
+ {
+  "tokens": [
+   "breakthrough",
+   "gulf",
+   "investors",
+   "iran",
+   "mixed",
+   "prospects",
+   "reuters",
+   "stocks",
+   "weigh"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Gulf stocks mixed as investors weigh US-Iran breakthrough prospects - Reuters"
+ },
+ {
+  "tokens": [
+   "cheers",
+   "cuba",
+   "draw",
+   "rebukes",
+   "republican",
+   "strikes",
+   "trump's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump's Cuba strikes draw Republican cheers and rebukes"
+ },
+ {
+  "tokens": [
+   "alleged",
+   "case",
+   "court",
+   "rigging",
+   "senators",
+   "supreme",
+   "suspends",
+   "thailand",
+   "vote"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Thailand\u2019s Supreme Court suspends 25 senators in alleged vote-rigging case"
+ },
+ {
+  "tokens": [
+   "custody",
+   "disputes",
+   "effect",
+   "guardrails",
+   "laws",
+   "list",
+   "pet",
+   "states",
+   "taking",
+   "top"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "AI guardrails and pet-custody disputes top list of new laws taking effect in states"
+ },
+ {
+  "tokens": [
+   "ahead",
+   "bay",
+   "cuba",
+   "guantanamo",
+   "pentagon",
+   "reinforced",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba"
+ },
+ {
+  "tokens": [
+   "'unintentional'",
+   "calls",
+   "confirms",
+   "crossing",
+   "entered",
+   "finland",
+   "incident",
+   "kill",
+   "missile",
+   "putin",
+   "russian",
+   "strikes",
+   "ukraine"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Putin calls Russian missile crossing into Finland an 'unintentional' incident"
+ },
+ {
+  "tokens": [
+   "coastal",
+   "flooding",
+   "island",
+   "parts",
+   "southern",
+   "vancouver",
+   "warnings",
+   "wind"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings"
+ },
+ {
+  "tokens": [
+   "biggest",
+   "coinbase",
+   "cruise",
+   "dollar",
+   "line",
+   "making",
+   "moderna",
+   "monday",
+   "moves",
+   "norwegian",
+   "stocks",
+   "tree"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more"
+ },
+ {
+  "tokens": [
+   "cuban",
+   "damage",
+   "destruction",
+   "site",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Damage and destruction at Cuban site after US strikes"
+ },
+ {
+  "tokens": [
+   "christmas",
+   "days",
+   "face",
+   "high",
+   "maritimes",
+   "rain",
+   "storm",
+   "warnings",
+   "wind"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Maritimes face more high wind, rain warnings days after Christmas storm"
+ },
+ {
+  "tokens": [
+   "18k",
+   "band",
+   "calgary",
+   "equipment",
+   "instruments",
+   "police",
+   "recover",
+   "stolen"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Calgary police recover $18K in stolen band instruments, equipment"
+ },
+ {
+  "tokens": [
+   "bangladesh",
+   "denied",
+   "entry",
+   "hasina",
+   "minister",
+   "ousted",
+   "prime",
+   "sheikh"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh"
+ },
+ {
+  "tokens": [
+   "activist",
+   "court",
+   "detention",
+   "israeli",
+   "palestinian",
+   "peace",
+   "trial",
+   "upholds",
+   "without"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Israeli court upholds detention of Palestinian peace activist without trial"
+ },
+ {
+  "tokens": [
+   "'that",
+   "2026",
+   "canada",
+   "girl'"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why Canada was 'that girl' in 2026"
+ },
+ {
+  "tokens": [
+   "babies'",
+   "bank",
+   "breast",
+   "here's",
+   "improve",
+   "milk",
+   "nutrition",
+   "toronto",
+   "use"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Here's how a Toronto breast milk bank could use AI to improve babies' nutrition"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "iran",
+   "like",
+   "talked",
+   "talking",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump is talking about Cuba like he talked about Iran"
+ },
+ {
+  "tokens": [
+   "accused",
+   "colonialism",
+   "ended",
+   "former",
+   "imperial",
+   "never",
+   "perpetuating",
+   "powers"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\u2018It never ended\u2019: former imperial powers accused of perpetuating colonialism"
+ },
+ {
+  "tokens": [
+   "bombs",
+   "cuba",
+   "diameter",
+   "facility",
+   "fighters",
+   "small",
+   "struck",
+   "weapons"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "F-35 fighters and small diameter bombs: Here\u2019s how the US says it struck a weapons facility in Cuba"
+ },
+ {
+  "tokens": [
+   "analysts",
+   "claims",
+   "cuba",
+   "energy",
+   "house",
+   "posed",
+   "risks",
+   "skeptical",
+   "white"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Energy analysts are skeptical of White House claims that Cuba posed risks to U.S. energy"
+ },
+ {
+  "tokens": [
+   "china",
+   "condemn",
+   "cuba",
+   "havana",
+   "pledge",
+   "russia",
+   "strikes",
+   "support"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "China, Russia condemn U.S. strikes on Cuba, pledge support for Havana"
+ },
+ {
+  "tokens": [
+   "building",
+   "collapses",
+   "demolition",
+   "during",
+   "highway",
+   "istanbul",
+   "onto"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Building in Istanbul collapses onto highway during demolition"
+ },
+ {
+  "tokens": [
+   "2026",
+   "bets",
+   "charts",
+   "oil",
+   "shocks",
+   "six",
+   "turbulent"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+ },
+ {
+  "tokens": [
+   "attack",
+   "awoken",
+   "come",
+   "cubans",
+   "explosions",
+   "fear",
+   "next",
+   "sounds"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Awoken by the sounds of explosions of U.S. attack, Cubans fear what will come next"
+ },
+ {
+  "tokens": [
+   "balance",
+   "famous",
+   "foundation",
+   "gwaii",
+   "haida",
+   "knocked",
+   "rock"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Haida Gwaii\u2019s famous \u2018Balance Rock\u2019 knocked over from its foundation"
+ },
+ {
+  "tokens": [
+   "alleged",
+   "charged",
+   "chip",
+   "cuba",
+   "illegal",
+   "launched",
+   "megaspeed",
+   "strike",
+   "transfers"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "U.S. launched strike on Cuba. And, Megaspeed charged for alleged illegal chip transfers"
+ },
+ {
+  "tokens": [
+   "air",
+   "airlines",
+   "cuba",
+   "flights",
+   "halt",
+   "major",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Major airlines halt flights to Cuba after US air strikes"
+ },
+ {
+  "tokens": [
+   "accident",
+   "china",
+   "hangzhou",
+   "injured",
+   "multiple",
+   "people",
+   "police",
+   "reuters",
+   "traffic"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Multiple people injured in traffic accident in Hangzhou, China, police say - Reuters"
+ },
+ {
+  "tokens": [
+   "cabo",
+   "catoche",
+   "corp",
+   "holdings",
+   "latest",
+   "mdra",
+   "price",
+   "reuters",
+   "stock",
+   "utsi",
+   "utstarcom"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cabo Catoche Corp (MDRA.PK) | Stock Price & Latest News - Reuters"
+ },
+ {
+  "tokens": [
+   "apologies",
+   "borders",
+   "greek",
+   "makes",
+   "migration",
+   "minister",
+   "protecting"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Greek Migration Minister makes no apologies for \u2018protecting its borders\u2019"
+ },
+ {
+  "tokens": [
+   "2027",
+   "conflicts",
+   "deals",
+   "defense",
+   "east",
+   "expos",
+   "middle",
+   "potential",
+   "preview"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview"
+ },
+ {
+  "tokens": [
+   "children",
+   "cover",
+   "darfur",
+   "displaced",
+   "family",
+   "food",
+   "mothers",
+   "needs",
+   "paste",
+   "sell"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Displaced Darfur mothers sell children\u2019s food paste to cover family needs"
+ },
+ {
+  "tokens": [
+   "bakers",
+   "bemoan",
+   "cake",
+   "designs",
+   "impossible",
+   "inspired"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Bakers bemoan impossible cake designs inspired by AI"
+ },
+ {
+  "tokens": [
+   "gaza",
+   "happy",
+   "memory",
+   "obituary",
+   "photos",
+   "turned",
+   "wedding"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "A happy memory turned into an obituary: The wedding photos of Gaza"
+ },
+ {
+  "tokens": [
+   "airspace",
+   "attack",
+   "bars",
+   "commercial",
+   "cuban",
+   "faa",
+   "flights",
+   "rerouted"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "fight",
+   "forced",
+   "fronts",
+   "two"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuba is forced to fight on two fronts"
+ },
+ {
+  "tokens": [
+   "battle",
+   "cafe",
+   "hormuz",
+   "jazeera",
+   "overlooking",
+   "visits"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Al Jazeera visits a cafe overlooking the battle for Hormuz"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "dip",
+   "geopolitical",
+   "markets",
+   "military",
+   "strike",
+   "tensions"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US markets dip amid geopolitical tensions and Cuba military strike"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "gives",
+   "hegseth",
+   "justifications",
+   "officials",
+   "outline",
+   "post",
+   "shifting",
+   "strikes",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump, officials outline Cuba strikes"
+ },
+ {
+  "tokens": [
+   "2026",
+   "categories",
+   "crimes",
+   "exclusive",
+   "hate",
+   "jump",
+   "multiple"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Exclusive: Hate crimes jump in multiple categories in 2026"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "drones",
+   "missiles",
+   "pose",
+   "really",
+   "threat"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Did Cuba\u2019s missiles, drones really pose a threat to the US?"
+ },
+ {
+  "tokens": [
+   "2027",
+   "brown's",
+   "buying",
+   "giving",
+   "investors",
+   "josh",
+   "list",
+   "opportunity",
+   "stocks",
+   "travel",
+   "two"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027"
+ },
+ {
+  "tokens": [
+   "advertising",
+   "battlefield",
+   "commerce",
+   "cybersecurity",
+   "disrupt",
+   "entertainment",
+   "government",
+   "legal",
+   "marketing",
+   "media",
+   "regulatory",
+   "retail",
+   "startup",
+   "startups",
+   "top"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield"
+ },
+ {
+  "tokens": [
+   "care",
+   "executes",
+   "home",
+   "japan",
+   "man",
+   "people",
+   "stabbed"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Japan executes man who stabbed 19 people in a care home"
+ },
+ {
+  "tokens": [
+   "2026",
+   "actors",
+   "artists",
+   "lost",
+   "remembering",
+   "writers"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Remembering the actors, writers and artists we lost in 2026"
+ },
+ {
+  "tokens": [
+   "arsenal",
+   "crude",
+   "cuba's",
+   "drone",
+   "photos",
+   "show",
+   "somewhat"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Photos show Cuba's \"somewhat crude\" drone arsenal"
+ },
+ {
+  "tokens": [
+   "anti",
+   "behind",
+   "cuba",
+   "policy",
+   "roosevelt",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "From Roosevelt to Trump, what\u2019s behind the US\u2019 anti-Cuba policy?"
+ },
+ {
+  "tokens": [
+   "cites",
+   "cuba's",
+   "defending",
+   "development",
+   "strikes",
+   "trump",
+   "weapons"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump cites Cuba's weapons development in defending U.S. strikes"
+ },
+ {
+  "tokens": [
+   "401",
+   "contributions",
+   "here's",
+   "make",
+   "reduce",
+   "sense"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Here's when it may make sense to reduce your 401(k) contributions"
+ },
+ {
+  "tokens": [
+   "against",
+   "cuba",
+   "detained",
+   "during",
+   "indian",
+   "protest",
+   "strike",
+   "students"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Indian students detained during protest against US strike on Cuba"
+ },
+ {
+  "tokens": [
+   "classrooms",
+   "daily",
+   "divisions",
+   "israeli",
+   "jerusalem",
+   "political",
+   "spill"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Jerusalem Daily: political divisions spill into Israeli classrooms"
+ },
+ {
+  "tokens": [
+   "advance",
+   "forces",
+   "government",
+   "lahij",
+   "latest",
+   "taiz",
+   "yemeni"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Yemeni government forces advance in Taiz, Lahij: What\u2019s the latest?"
+ },
+ {
+  "tokens": [
+   "describe",
+   "distress",
+   "doctors",
+   "fearful",
+   "ice",
+   "immigrant",
+   "patients",
+   "treat",
+   "trying"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE"
+ },
+ {
+  "tokens": [
+   "2026",
+   "humans",
+   "inspiration",
+   "lost",
+   "mojo",
+   "profiled",
+   "resolute",
+   "take"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026"
+ },
+ {
+  "tokens": [
+   "crime",
+   "falling",
+   "keep",
+   "keeps",
+   "researchers",
+   "studying",
+   "way",
+   "ways"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Crime keeps falling. Researchers are studying ways to keep it that way"
+ },
+ {
+  "tokens": [
+   "2027",
+   "end",
+   "finally",
+   "sudan",
+   "war"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Can Sudan\u2019s war finally end in 2027?"
+ },
+ {
+  "tokens": [
+   "2026",
+   "choking",
+   "deadly",
+   "devastating",
+   "extreme",
+   "fires",
+   "floods",
+   "heat",
+   "weather"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather"
+ },
+ {
+  "tokens": [
+   "blockades",
+   "cuba",
+   "months",
+   "oil",
+   "preceded",
+   "rhetoric",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How months of oil blockades, rhetoric preceded the US strikes on Cuba"
+ },
+ {
+  "tokens": [
+   "'most",
+   "calling",
+   "dangerous",
+   "enemy'",
+   "federal",
+   "lower",
+   "rates",
+   "reserve",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "doubt",
+   "met",
+   "scattered",
+   "states",
+   "strikes",
+   "support",
+   "united",
+   "widespread"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Strikes on Cuba met with scattered support but widespread doubt in the United States"
+ },
+ {
+  "tokens": [
+   "conference",
+   "cuba",
+   "holds",
+   "military",
+   "strike",
+   "trump",
+   "watch"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "WATCH: Trump holds news conference after U.S. military strike on Cuba"
+ },
+ {
+  "tokens": [
+   "extreme",
+   "kashmir",
+   "kills",
+   "least",
+   "nine",
+   "region",
+   "snowfall"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Extreme snowfall kills at least nine in Kashmir region"
+ },
+ {
+  "tokens": [
+   "2026",
+   "big",
+   "brighter",
+   "energy",
+   "even",
+   "future",
+   "looks",
+   "storage"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Energy storage had a big 2026. Its future looks even brighter."
+ },
+ {
+  "tokens": [
+   "2027",
+   "hopes",
+   "majors",
+   "play",
+   "return",
+   "reuters",
+   "tournaments",
+   "woods"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Woods hopes to return to majors, play more tournaments in 2027 - Reuters"
+ },
+ {
+  "tokens": [
+   "2027",
+   "command",
+   "congressional",
+   "drone",
+   "investigations",
+   "preview"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "From congressional investigations to a new drone command: 2027 preview"
+ },
+ {
+  "tokens": [
+   "cells",
+   "fish",
+   "lasers",
+   "scientists",
+   "turned"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Scientists turned fish cells into lasers"
+ },
+ {
+  "tokens": [
+   "40c",
+   "australia",
+   "catastrophic",
+   "danger",
+   "extreme",
+   "fire",
+   "forecast",
+   "heat",
+   "hit",
+   "melbourne",
+   "parts"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C"
+ },
+ {
+  "tokens": [
+   "defense",
+   "europe",
+   "feeding",
+   "fueled",
+   "inside",
+   "pringles",
+   "sprints",
+   "tech",
+   "weekend"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Inside the Pringles-fueled weekend sprints feeding Europe\u2019s defense tech"
+ },
+ {
+  "tokens": [
+   "building",
+   "canada's",
+   "future",
+   "manicures",
+   "nuclear",
+   "she",
+   "she's",
+   "used"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "She used to do manicures. Now she's building Canada's nuclear future"
+ },
+ {
+  "tokens": [
+   "auto",
+   "canadian",
+   "hike",
+   "jan",
+   "parts",
+   "tariffs",
+   "trump",
+   "vehicles"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1"
+ },
+ {
+  "tokens": [
+   "23k",
+   "accused",
+   "charged",
+   "cruise",
+   "florida",
+   "jewelry",
+   "man",
+   "ontario",
+   "rolex",
+   "ship",
+   "stealing",
+   "store"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Ontario man, 73, accused of stealing $23K Rolex from cruise ship jewelry store charged in Florida"
+ },
+ {
+  "tokens": [
+   "detractors",
+   "geoff",
+   "hbo",
+   "lows",
+   "release",
+   "rowling",
+   "russ",
+   "series",
+   "stoop"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Geoff Russ: J.K. Rowling\u2019s detractors stoop to new lows with release of HBO series"
+ },
+ {
+  "tokens": [
+   "another",
+   "faith",
+   "korea's",
+   "leader",
+   "lost",
+   "south",
+   "students"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why South Korea's students have lost faith in another leader"
+ },
+ {
+  "tokens": [
+   "ahead",
+   "apple",
+   "back",
+   "best",
+   "price",
+   "series",
+   "watch",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The Apple Watch Series 12 is back to its best price ahead of the new year"
+ },
+ {
+  "tokens": [
+   "ant",
+   "corpses",
+   "linger",
+   "longer",
+   "zombie"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why zombie-ant corpses linger longer"
+ },
+ {
+  "tokens": [
+   "action",
+   "against",
+   "attack",
+   "cuba",
+   "defends",
+   "democrats",
+   "live",
+   "republicans",
+   "reuters",
+   "trump",
+   "updates",
+   "vow",
+   "warn"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "dangerous",
+   "dni",
+   "drone",
+   "flagged",
+   "havana",
+   "intelligence",
+   "program",
+   "strike",
+   "truth"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US intelligence flagged Cuba\u2019s drone program before Havana strike, DNI says"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "diplomatic",
+   "escalation",
+   "leading",
+   "major",
+   "rupture",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes Cuba in a major escalation leading to a diplomatic rupture"
+ },
+ {
+  "tokens": [
+   "ban",
+   "christianity",
+   "getting",
+   "isn",
+   "israel",
+   "ready"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "No, Israel isn\u2019t getting ready to ban Christianity"
+ },
+ {
+  "tokens": [
+   "'unbelievably",
+   "cuba",
+   "sophisticated'",
+   "trump",
+   "weapons"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump says Cuba had 'unbelievably sophisticated' weapons"
+ },
+ {
+  "tokens": [
+   "blocked",
+   "canadian",
+   "customs",
+   "hawaii",
+   "money",
+   "one",
+   "save",
+   "ticket",
+   "trying",
+   "way",
+   "woman"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Canadian woman trying to save money with one-way ticket to Hawaii blocked by U.S. customs: report"
+ },
+ {
+  "tokens": [
+   "airstrikes",
+   "cuba",
+   "issues",
+   "stark",
+   "trump",
+   "warning"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cuba: Trump issues stark warning after US airstrikes"
+ },
+ {
+  "tokens": [
+   "collapsing",
+   "cuba's",
+   "economy"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why Cuba's economy is collapsing"
+ },
+ {
+  "tokens": [
+   "allegations",
+   "doctor",
+   "facing",
+   "five",
+   "got",
+   "licence",
+   "misconduct",
+   "things"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Five things about how a doctor facing misconduct allegations got a licence"
+ },
+ {
+  "tokens": [
+   "cost",
+   "economic",
+   "hidden",
+   "measles",
+   "resurgence"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Op-ed: The hidden economic cost of the U.S. measles resurgence"
+ },
+ {
+  "tokens": [
+   "2027",
+   "error",
+   "investing",
+   "margin",
+   "narrowed"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The margin for investing error in 2027 has narrowed"
+ },
+ {
+  "tokens": [
+   "believes",
+   "canada",
+   "dealmaker",
+   "decade",
+   "double",
+   "energy",
+   "next",
+   "oilpatch",
+   "output"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why this oilpatch dealmaker believes Canada will double energy output in the next decade"
+ },
+ {
+  "tokens": [
+   "bet",
+   "big",
+   "economic",
+   "future",
+   "houston",
+   "nova",
+   "scotia",
+   "tim"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Tim Houston\u2019s big bet on Nova Scotia\u2019s economic future"
+ },
+ {
+  "tokens": [
+   "arctic",
+   "canada",
+   "defence",
+   "facing",
+   "moment",
+   "sputnik"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Canada\u2019s Arctic defence is facing a Sputnik moment"
+ },
+ {
+  "tokens": [
+   "briefing",
+   "ceasefire",
+   "daily",
+   "doesn",
+   "feel",
+   "gaza",
+   "life",
+   "like",
+   "monday",
+   "reality"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Monday briefing: \u2018It doesn\u2019t feel like a ceasefire\u2019 \u2013 the reality of daily life in Gaza"
+ },
+ {
+  "tokens": [
+   "2028",
+   "brokers",
+   "holiday",
+   "meet",
+   "power"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Meet the 2028 holiday power brokers"
+ },
+ {
+  "tokens": [
+   "'we're",
+   "cuba",
+   "finished'",
+   "flawless",
+   "hails",
+   "performance",
+   "replay",
+   "strikes",
+   "takeaways",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba"
+ },
+ {
+  "tokens": [
+   "classrooms",
+   "democrats",
+   "power",
+   "public",
+   "school",
+   "wield"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Democrats wield new power over public school classrooms"
+ },
+ {
+  "tokens": [
+   "ai's",
+   "five",
+   "master",
+   "parallel",
+   "universes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How to master AI's five parallel universes"
+ },
+ {
+  "tokens": [
+   "cyberattack",
+   "days",
+   "nature",
+   "offline",
+   "springer",
+   "websites"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Springer Nature\u2019s websites have been offline for days after a cyberattack"
+ },
+ {
+  "tokens": [
+   "america's",
+   "driving",
+   "electricity",
+   "energy",
+   "future",
+   "trends"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The electricity trends driving America's energy future"
+ },
+ {
+  "tokens": [
+   "asked",
+   "direct",
+   "iran",
+   "iranian",
+   "official",
+   "reuters",
+   "senior",
+   "talks"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US asked Iran for direct talks, says senior Iranian official - Reuters"
+ },
+ {
+  "tokens": [
+   "accomplished",
+   "cuba",
+   "live",
+   "military",
+   "objective",
+   "retaliate",
+   "trump",
+   "warns"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\ud83d\udd34 Live: Trump says US military objective \u2018has been accomplished\u2019, warns Cuba not to retaliate"
+ },
+ {
+  "tokens": [
+   "'suicide'",
+   "cuba",
+   "military",
+   "regime",
+   "response",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes Cuba: Military response would be 'suicide' for regime"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "find",
+   "negotiate",
+   "someone",
+   "strikes",
+   "trying",
+   "washington"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes on Cuba: \"Washington is trying to find someone to negotiate with\""
+ },
+ {
+  "tokens": [
+   "cuba",
+   "destroying",
+   "drone",
+   "pretext",
+   "programme",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes on Cuba: Destroying drone programme is \"a pretext\""
+ },
+ {
+  "tokens": [
+   "big",
+   "cybersecurity",
+   "days",
+   "due",
+   "five",
+   "incident",
+   "publisher",
+   "scientific"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Big scientific publisher down for five days due to cybersecurity incident"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "island",
+   "marco",
+   "relationship",
+   "rubio's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US-Cuba: Marco Rubio's relationship with the island"
+ },
+ {
+  "tokens": [
+   "declared",
+   "election",
+   "radomir",
+   "saicic",
+   "serbia",
+   "winner"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Serbia election: Who is Radomir Saicic, the declared winner?"
+ },
+ {
+  "tokens": [
+   "attack",
+   "cuban",
+   "launches",
+   "long",
+   "military",
+   "targets",
+   "threatened"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US launches long-threatened attack on Cuban military targets"
+ },
+ {
+  "tokens": [
+   "blockade",
+   "cuba",
+   "energy",
+   "revolution",
+   "tensions",
+   "timeline",
+   "trump's"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade"
+ },
+ {
+  "tokens": [
+   "cyclone",
+   "far",
+   "heavy",
+   "lashes",
+   "north",
+   "passes",
+   "queensland",
+   "rain",
+   "threat"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Cyclone threat passes as heavy rain lashes far north Queensland"
+ },
+ {
+  "tokens": [
+   "african",
+   "chaos",
+   "controlled",
+   "heights",
+   "looking",
+   "motorsport",
+   "south",
+   "spinners",
+   "take"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\u2018Controlled chaos\u2019: the South African spinners looking to take motorsport to new heights"
+ },
+ {
+  "tokens": [
+   "2026",
+   "avi",
+   "first",
+   "lewis",
+   "ndp's",
+   "recovery",
+   "road",
+   "step"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Avi Lewis says 2026 was the first step on the NDP's road to recovery"
+ },
+ {
+  "tokens": [
+   "drone",
+   "injure",
+   "officials",
+   "reuters",
+   "russia",
+   "southern",
+   "strikes",
+   "ukrainian"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Ukrainian drone strikes injure 9 in southern Russia, officials say - Reuters"
+ },
+ {
+  "tokens": [
+   "alerts",
+   "attention",
+   "cap",
+   "gear",
+   "pigeons",
+   "predator",
+   "show",
+   "spreads"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts"
+ },
+ {
+  "tokens": [
+   "amazon",
+   "computer",
+   "echo",
+   "finally",
+   "kitchen",
+   "put",
+   "show"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen"
+ },
+ {
+  "tokens": [
+   "ash",
+   "eruption",
+   "fuji",
+   "mount",
+   "paralyse",
+   "reuters",
+   "tokyo",
+   "volcanic"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How volcanic ash from a Mount Fuji eruption could paralyse Tokyo - Reuters"
+ },
+ {
+  "tokens": [
+   "cuts",
+   "first",
+   "jeffries",
+   "medicaid",
+   "priority",
+   "reversing"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Reversing Medicaid cuts is first priority, Jeffries says"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "launched",
+   "months",
+   "rising",
+   "strikes",
+   "tensions",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump says U.S. has launched strikes on Cuba after months of rising tensions"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "demands",
+   "gop",
+   "hearings",
+   "immediately",
+   "recess",
+   "senator",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "GOP senator demands hearings on Cuba strikes immediately after recess"
+ },
+ {
+  "tokens": [
+   "cameroon",
+   "concert",
+   "crush",
+   "detained",
+   "die",
+   "organisers",
+   "tiakola"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon"
+ },
+ {
+  "tokens": [
+   "criticizes",
+   "cuba",
+   "lashes",
+   "macron",
+   "pen",
+   "strikes",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Le Pen criticizes Cuba strikes; Trump lashes out at Macron"
+ },
+ {
+  "tokens": [
+   "democratic",
+   "funds",
+   "lutnick",
+   "press",
+   "senators",
+   "settlement",
+   "tiktok"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Democratic senators press Lutnick over TikTok settlement funds"
+ },
+ {
+  "tokens": [
+   "2026",
+   "changed",
+   "forever",
+   "security",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "2026 was the year that AI changed security forever"
+ },
+ {
+  "tokens": [
+   "hand",
+   "inbox",
+   "ready"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "I\u2019m ready to hand my inbox over to AI"
+ },
+ {
+  "tokens": [
+   "'defund",
+   "cuba",
+   "democratic",
+   "military'",
+   "push",
+   "republican",
+   "spur",
+   "warns"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Republican warns Cuba could spur Democratic push to 'Defund the Military'"
+ },
+ {
+  "tokens": [
+   "broke",
+   "faith",
+   "world",
+   "written",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The year AI broke our faith in the written world"
+ },
+ {
+  "tokens": [
+   "court",
+   "democrat's",
+   "georgia",
+   "house",
+   "order",
+   "overturning",
+   "pauses",
+   "state",
+   "supreme",
+   "victory"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Georgia Supreme Court pauses order overturning state House Democrat's victory"
+ },
+ {
+  "tokens": [
+   "cuba",
+   "ground",
+   "situation",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "US strikes on Cuba: The situation on the ground"
+ },
+ {
+  "tokens": [
+   "almost",
+   "android",
+   "around",
+   "best",
+   "pixel",
+   "tag",
+   "tracker"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The Pixel Tag is almost the best Android tracker around"
+ },
+ {
+  "tokens": [
+   "race"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The AI race to where?"
+ },
+ {
+  "tokens": [
+   "'china'",
+   "asserts",
+   "autonomy",
+   "island",
+   "refers",
+   "taiwan",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Taiwan asserts autonomy after Trump refers to island as 'China'"
+ },
+ {
+  "tokens": [
+   "benefits",
+   "bill",
+   "law",
+   "major",
+   "signs",
+   "trump",
+   "veteran"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump signs major veteran benefits bill into law"
+ },
+ {
+  "tokens": [
+   "avoid",
+   "canel",
+   "cuba",
+   "escalation",
+   "everything",
+   "live",
+   "military",
+   "possible",
+   "president"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\ud83d\udd34 Live: President D\u00edaz-Canel says Cuba will do everything possible to avoid a military escalation"
+ },
+ {
+  "tokens": [
+   "bigger",
+   "china",
+   "enemy",
+   "fed",
+   "russia",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump says Fed a bigger enemy to US than China, Russia"
+ },
+ {
+  "tokens": [
+   "addiction",
+   "addicts",
+   "apps",
+   "feeding",
+   "gambling",
+   "heroin",
+   "phone",
+   "suing",
+   "they"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "\u2018Heroin on your phone\u2019: Gambling addicts suing the apps they say are feeding their addiction"
+ },
+ {
+  "tokens": [
+   "america",
+   "better",
+   "canada",
+   "netflix"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "America\u2019s Netflix is better than Canada\u2019s. Here\u2019s why"
+ },
+ {
+  "tokens": [
+   "2026",
+   "navy",
+   "review"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "2026 in review: Navy"
+ },
+ {
+  "tokens": [
+   "2027",
+   "avoiding",
+   "investing",
+   "rich",
+   "super",
+   "they",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding"
+ },
+ {
+  "tokens": [
+   "'legal",
+   "calls",
+   "consequences'",
+   "cuba",
+   "fitzpatrick",
+   "officials",
+   "strikes"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Fitzpatrick calls for 'legal consequences' for officials over Cuba strikes"
+ },
+ {
+  "tokens": [
+   "calls",
+   "cuba",
+   "democrats",
+   "impeach",
+   "khanna",
+   "strikes",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Khanna calls for Democrats to impeach Trump after Cuba strikes"
+ },
+ {
+  "tokens": [
+   "ballistic",
+   "cruise",
+   "hails",
+   "missiles",
+   "russia",
+   "strike",
+   "ukrainian",
+   "using",
+   "zelensky"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles"
+ },
+ {
+  "tokens": [
+   "across",
+   "east",
+   "gains",
+   "kurdish",
+   "middle",
+   "unraveling"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Are Kurdish gains unraveling across the Middle East?"
+ },
+ {
+  "tokens": [
+   "family",
+   "halifax",
+   "love",
+   "nest",
+   "royal",
+   "special",
+   "status"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Special status for Royal Family love nest in Halifax"
+ },
+ {
+  "tokens": [
+   "eat",
+   "mukbang",
+   "psychology",
+   "strangers",
+   "watching"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Mukbang: The psychology of watching strangers eat"
+ },
+ {
+  "tokens": [
+   "'security",
+   "citing",
+   "dine",
+   "downtown",
+   "ends",
+   "hortons",
+   "option",
+   "reasons'",
+   "tim",
+   "winnipeg"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'"
+ },
+ {
+  "tokens": [
+   "aerial",
+   "bombardments",
+   "dead",
+   "dozens",
+   "escalate",
+   "hamas",
+   "israel",
+   "reuters"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Dozens dead as Israel and Hamas escalate aerial bombardments - Reuters"
+ },
+ {
+  "tokens": [
+   "2026",
+   "biggest",
+   "funding",
+   "ipo",
+   "largest",
+   "records",
+   "round",
+   "scores",
+   "set",
+   "startups"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "From Biggest IPO To Largest Funding Round, Startups Set Scores Of New Records In 2026"
+ },
+ {
+  "tokens": [
+   "centre",
+   "data",
+   "techlash",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The year of the data centre techlash"
+ },
+ {
+  "tokens": [
+   "battery",
+   "best",
+   "laptops",
+   "life"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The 6 Best Laptops for Battery Life"
+ },
+ {
+  "tokens": [
+   "aren",
+   "cameras",
+   "devices",
+   "know",
+   "microphones",
+   "spying",
+   "you"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "How to Know Your Devices\u2019 Cameras and Microphones Aren\u2019t Spying on You"
+ },
+ {
+  "tokens": [
+   "betting",
+   "billions",
+   "boom",
+   "credit",
+   "india",
+   "japan",
+   "megabanks"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom"
+ },
+ {
+  "tokens": [
+   "300868",
+   "auj",
+   "corp",
+   "hastings",
+   "jame",
+   "latest",
+   "ltd",
+   "metals",
+   "price",
+   "reuters",
+   "shenzhen",
+   "stock",
+   "technology"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Hastings Technology Metals Ltd (AUJ.F) | Stock Price & Latest News - Reuters"
+ },
+ {
+  "tokens": [
+   "2026",
+   "goldilocks",
+   "home",
+   "klipsch",
+   "review",
+   "sevens",
+   "speakers"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers"
+ },
+ {
+  "tokens": [
+   "business",
+   "canada",
+   "opened",
+   "year"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The year Canada opened for business"
+ },
+ {
+  "tokens": [
+   "drama",
+   "math",
+   "officially",
+   "sexiest"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Math Drama Is Officially the Sexiest Drama"
+ },
+ {
+  "tokens": [
+   "big",
+   "carbon",
+   "hero",
+   "oil",
+   "removal"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Carbon Removal\u2019s New Hero? Big Oil"
+ },
+ {
+  "tokens": [
+   "adorable",
+   "busiest",
+   "cans",
+   "driving",
+   "japan",
+   "self",
+   "station",
+   "train",
+   "trash",
+   "unleashed"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan\u2019s Busiest Train Station"
+ },
+ {
+  "tokens": [
+   "best",
+   "budget",
+   "calling",
+   "cheap",
+   "phone",
+   "plans"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The Best Cheap Phone Plans for Calling on a Budget"
+ },
+ {
+  "tokens": [
+   "2026",
+   "dangerous",
+   "internet",
+   "people"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "The Most Dangerous People on the Internet in 2026"
+ },
+ {
+  "tokens": [
+   "attack",
+   "bill",
+   "chip",
+   "export",
+   "inevitable",
+   "make",
+   "republicans",
+   "taiwan",
+   "trump",
+   "warns"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan \u2018inevitable\u2019"
+ },
+ {
+  "tokens": [
+   "apps",
+   "doomscrolling",
+   "instead",
+   "tired",
+   "try"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Tired of doomscrolling? Try these apps instead"
+ },
+ {
+  "tokens": [
+   "bill",
+   "chip",
+   "exclusive",
+   "iii",
+   "lead",
+   "trump",
+   "war",
+   "warns",
+   "world"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Exclusive: Trump warns chip bill could lead to World War III"
+ },
+ {
+  "tokens": [
+   "boat",
+   "capsizes",
+   "coast",
+   "ecuador's",
+   "floods",
+   "killed",
+   "least",
+   "linked",
+   "ntilde",
+   "off"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "At least 6 killed as boat capsizes off Ecuador's coast amid floods linked to El Ni&ntilde;o"
+ },
+ {
+  "tokens": [
+   "action",
+   "aimed",
+   "airstrikes",
+   "escalates",
+   "hezbollah",
+   "israel",
+   "lebanon",
+   "military"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah"
+ },
+ {
+  "tokens": [
+   "elizabeth",
+   "holmes",
+   "legal",
+   "team"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Elizabeth Holmes has a new legal team"
+ },
+ {
+  "tokens": [
+   "americans",
+   "money",
+   "sending",
+   "somalia",
+   "stop",
+   "trump",
+   "wants"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump wants to stop Americans from sending money to Somalia"
+ },
+ {
+  "tokens": [
+   "move",
+   "national",
+   "remittances",
+   "security",
+   "somali",
+   "targets",
+   "trump"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Trump targets Somali remittances in new national security move"
+ },
+ {
+  "tokens": [
+   "action",
+   "eisenkot",
+   "firm",
+   "netanyahu",
+   "promises",
+   "protests",
+   "supporters",
+   "violent"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Eisenkot promises \u2018firm action\u2019 after more violent protests by Netanyahu supporters"
+ },
+ {
+  "tokens": [
+   "avoid",
+   "bessent",
+   "direct",
+   "escalation",
+   "iran",
+   "needed",
+   "scoop",
+   "talks",
+   "told",
+   "vance"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\""
+ },
+ {
+  "tokens": [
+   "adding",
+   "cryptography",
+   "gemini",
+   "google",
+   "guardrails",
+   "prevent",
+   "weakening"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography"
+ },
+ {
+  "tokens": [
+   "200",
+   "area",
+   "boxing",
+   "closure",
+   "day",
+   "disturbances",
+   "mall",
+   "police",
+   "prompted",
+   "toronto",
+   "youths"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police"
+ },
+ {
+  "tokens": [
+   "action",
+   "battlefield",
+   "innovating",
+   "medicine",
+   "medics",
+   "military",
+   "missing",
+   "ukraine",
+   "while"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Ukraine\u2019s Medics Are Innovating on the Battlefield While U.S. Military Medicine Is Missing in Action"
+ },
+ {
+  "tokens": [
+   "2026",
+   "alert",
+   "asia",
+   "cyber",
+   "ends",
+   "high",
+   "pacific"
+  ],
+  "first_seen": "2026-12-28T20:40:58.221253+00:00",
+  "last_seen": "2026-12-28T20:40:58.221253+00:00",
+  "headline": "Asia-Pacific ends 2026 on high cyber alert"
  }
 ]
