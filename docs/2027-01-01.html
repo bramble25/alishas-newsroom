@@ -1,0 +1,389 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><link rel='preconnect' href='https://fonts.googleapis.com'><link rel='preconnect' href='https://fonts.gstatic.com' crossorigin><link href='https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap' rel='stylesheet'>
+<title>Brief, 1 January 2027</title>
+<style>
+:root{
+  --paper:#F2F3F4; --ink:#101112; --ink-mid:#5B5F63; --ink-quiet:#8D9296;
+  --rule:#D6D8DA; --placeholder:#E2E4E6; --accent:#C8102E;
+  --col:3;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--paper); color:var(--ink);
+  font-family:Archivo,'Helvetica Neue',Helvetica,Arial,sans-serif;
+  font-size:14px; line-height:1.45; -webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit; text-decoration:none}
+.wrap{max-width:1280px; margin:0 auto; padding:36px 28px 96px}
+
+/* masthead ---------------------------------------------------------------- */
+.mast{display:flex; align-items:flex-start; justify-content:space-between;
+  gap:24px; margin-bottom:44px}
+.mark{font-size:44px; font-weight:800; letter-spacing:-.03em; line-height:.95;
+  margin:0; color:var(--ink)}
+.mast-right{text-align:right; padding-top:6px}
+.mast-date{font-size:11px; font-weight:500; letter-spacing:.06em;
+  color:var(--ink-quiet); margin:0 0 2px}
+.mast-tally{font-size:11px; font-weight:400; color:var(--ink-quiet); margin:0 0 8px}
+nav{display:flex; justify-content:flex-end; align-items:baseline; gap:14px;
+  font-size:11px; font-weight:500; letter-spacing:.06em}
+nav a{color:var(--ink-mid); border-bottom:1px solid var(--rule); padding-bottom:1px}
+nav a:hover{color:var(--ink); border-bottom-color:var(--ink)}
+nav .sp{width:2px}
+
+/* section header ---------------------------------------------------------- */
+.sec{margin-bottom:52px}
+.sec-head{display:flex; align-items:center; gap:12px; margin:0 0 14px}
+.sec-badge{flex:0 0 auto; width:28px; height:28px; border-radius:50%;
+  background:var(--ink); color:var(--paper); display:flex; align-items:center;
+  justify-content:center; font-size:12px; font-weight:700; text-transform:uppercase}
+.sec-title{font-size:34px; font-weight:700; letter-spacing:-.02em; line-height:1;
+  margin:0; text-transform:uppercase}
+.sec-rule{height:1px; background:var(--rule); margin:0 0 0}
+.sec-gist{font-size:12px; color:var(--ink-mid); margin:12px 0 0; max-width:62ch}
+
+/* card grid --------------------------------------------------------------- */
+.grid{display:grid; grid-template-columns:repeat(var(--col),1fr); margin-top:0}
+.card{display:flex; flex-direction:column; padding:22px 20px 24px;
+  border-right:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  min-width:0}
+.card:nth-child(3n){border-right:none}
+.card-hl{font-size:14px; font-weight:600; line-height:1.25; letter-spacing:-.005em;
+  margin:0 0 8px; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical;
+  overflow:hidden; border-bottom:1px solid transparent}
+.card-hl:hover{border-bottom-color:var(--ink)}
+.card-sum{font-size:12px; font-weight:400; line-height:1.4; color:var(--ink-mid);
+  margin:0 0 18px; display:-webkit-box; -webkit-line-clamp:2;
+  -webkit-box-orient:vertical; overflow:hidden}
+.card-meta{display:flex; align-items:flex-end; justify-content:space-between;
+  gap:10px; margin-top:auto; margin-bottom:12px}
+.tags{display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0;
+  font-size:10px; font-weight:500; letter-spacing:.05em; color:var(--ink-quiet);
+  padding-bottom:5px}
+.dot{flex:0 0 auto; width:14px; height:14px; border-radius:50%; background:var(--ink);
+  color:var(--paper); display:flex; align-items:center; justify-content:center;
+  font-size:8px; font-weight:700; text-transform:uppercase}
+.tags .run{color:var(--ink-mid)}
+.tags .gate{color:var(--ink-mid)}
+.card-n{flex:0 0 auto; font-size:32px; font-weight:500; line-height:1;
+  letter-spacing:-.02em; font-variant-numeric:tabular-nums; color:var(--ink-quiet)}
+.card-n.mid{color:var(--ink)}
+.card-n.hot{color:var(--accent)}
+.card-media{position:relative; width:100%; aspect-ratio:4/3;
+  background:var(--placeholder); overflow:hidden}
+.card-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+
+/* by outlet --------------------------------------------------------------- */
+.cols{display:grid; grid-template-columns:repeat(var(--col),1fr)}
+.col{padding:22px 20px 24px; border-right:1px solid var(--rule);
+  border-bottom:1px solid var(--rule); min-width:0}
+.col:nth-child(3n){border-right:none}
+.col h3{font-size:12px; font-weight:700; letter-spacing:.06em; margin:0 0 4px;
+  text-transform:uppercase}
+.col .lede{font-size:11px; color:var(--ink-quiet); margin:0 0 12px; line-height:1.35}
+.col ul{list-style:none; margin:0; padding:0}
+.col li{margin-bottom:10px; font-size:13px; font-weight:500; line-height:1.3}
+.col li a{border-bottom:1px solid transparent}
+.col li a:hover{border-bottom-color:var(--ink)}
+
+/* occasional section ------------------------------------------------------ */
+/* Inverted on purpose. It appears only when a research publisher posts, so it
+   should be impossible to miss and impossible to confuse with a daily block. */
+.sec.occ{background:var(--ink); color:var(--paper); padding:26px 24px 10px;
+  margin-left:-24px; margin-right:-24px}
+.sec.occ .sec-badge{background:var(--paper); color:var(--ink)}
+.sec.occ .sec-title{color:var(--paper)}
+.sec.occ .sec-rule{background:#3A3D40}
+.sec.occ .sec-gist{color:#A8ACB0}
+.occ-list{margin-top:18px}
+.occ-item{display:flex; gap:18px; padding:18px 0; border-bottom:1px solid #3A3D40}
+.occ-item:last-child{border-bottom:none}
+.occ-media{flex:0 0 172px; aspect-ratio:3/2; background:#2A2D30;
+  position:relative; overflow:hidden}
+.occ-media img{position:absolute; inset:0; width:100%; height:100%;
+  object-fit:cover; display:block}
+.occ-body{flex:1; min-width:0}
+.occ-hl{display:block; font-size:17px; font-weight:600; line-height:1.25;
+  letter-spacing:-.01em; margin:0 0 6px; color:var(--paper);
+  border-bottom:1px solid transparent}
+.occ-hl:hover{border-bottom-color:var(--paper)}
+.occ-sum{font-size:13px; line-height:1.45; color:#A8ACB0; margin:0 0 8px;
+  max-width:64ch}
+.occ-meta{font-size:10px; font-weight:500; letter-spacing:.05em; color:#8A8E92;
+  margin:0; display:flex; align-items:center; flex-wrap:wrap}
+.occ-meta .sep{display:inline-block; width:3px; height:3px; border-radius:50%;
+  background:#5A5E62; margin:0 8px}
+.sec.occ a:focus-visible{outline-color:var(--paper)}
+
+footer{margin-top:56px; padding-top:16px; border-top:1px solid var(--rule);
+  font-size:11px; color:var(--ink-quiet); max-width:72ch; line-height:1.5}
+
+a:focus-visible,.card-hl:focus-visible{outline:2px solid var(--accent);
+  outline-offset:2px; border-bottom-color:transparent}
+
+@media (max-width:1023px){
+  :root{--col:2}
+  .card:nth-child(3n),.col:nth-child(3n){border-right:1px solid var(--rule)}
+  .card:nth-child(2n),.col:nth-child(2n){border-right:none}
+  .mark{font-size:36px}
+  .sec-title{font-size:28px}
+}
+@media (max-width:767px){
+  :root{--col:1}
+  .wrap{padding:24px 16px 72px}
+  .mast{flex-direction:column; gap:14px}
+  .mast-right{text-align:left; padding-top:0}
+  nav{justify-content:flex-start}
+  .mark{font-size:34px}
+  .sec-title{font-size:24px}
+  .sec-badge{width:24px; height:24px; font-size:11px}
+  .sec.occ{margin-left:-16px; margin-right:-16px; padding:22px 16px 8px}
+  .occ-item{flex-direction:column; gap:12px}
+  .occ-media{flex:0 0 auto; width:100%; aspect-ratio:16/9}
+  .occ-hl{font-size:16px}
+  .card,.col{padding:20px 0 22px; border-right:none}
+  .card:nth-child(3n),.card:nth-child(2n),
+  .col:nth-child(3n),.col:nth-child(2n){border-right:none}
+  .card-n{font-size:28px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition:none!important; animation:none!important;
+    scroll-behavior:auto!important}
+}
+</style></head><body><div class='wrap'>
+<header class='mast'>
+<h1 class='mark'>Alisha&#x27;s newsroom</h1>
+<div class='mast-right'>
+<p class='mast-date'>Friday, 1 January 2027</p>
+<p class='mast-tally'>307 stories in, 21 shown</p>
+<nav><a href='2026-12-31.html'>previous</a><span class='sp'></span><a href='archive.html'>archive</a></nav>
+</div></header>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>T</span><h2 class='sec-title'>Top stories</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss'>New Year starts in California with more drenching rains and blizzard conditions in mountains</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span><span class='run'>day 2</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC News, NPR, PBS NewsHour'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/8a5932f2-47c1-41f9-a093-3d5569b097f6,1798791602527/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C207%2C4575%2C2573%29%3B' alt='New Year starts in California with more drenching rains and blizzard conditions in mountains' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss'>Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span><span class='run'>day 10</span></span>
+<span class='card-n ' title='3 outlets covering this: BBC News, PBS NewsHour, The Guardian'>3</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg' alt='Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5'>World welcomes 2027 with fireworks and hopes for peace - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 2</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC News, Reuters Technology, Reuters World'>3</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVydEphNWRhVVlsVnFuM2dOb1dhYVRPTVFUbFhLanBuN1VrSTU3cDVuRXcxTklxdlJOZ1VLakFsb2lKWXFWWWdGcU9HSmphS1NCREQ4T2pXTkVkTHNUM1ZDcDJzVTA2YXNhZEtlZWlvQWpsRjNOeGdza0xUMzZqNlo1Sm03bnI1aVFMNFNIREhRQVNtVVpJVlp2a01QMkttSjZJdTl5d2FsUQ?oc=5'>Historic election gains put new faces in power as Congress convenes - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/3/32/Europa_Congres_Ridderzaal_Den_Haag._Overzicht%2C_Bestanddeelnr_902-7379.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='Historic election gains put new faces in power as Congress convenes - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA?oc=5'>Victims of devastating Swiss bar fire gather to remember dead, one year on - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5'>Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span><span class='run'>day 9</span></span>
+<span class='card-n ' title='2 outlets covering this: France 24, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>C</span><h2 class='sec-title'>Canada</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125?cmp=rss'>New year, new tax measures: What to expect in 2027</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: CBC News, CBC Politics, NPR'>3</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/37c18fb1-bda1-4a5d-967e-0c2dbdb04bfc,1797605044706/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C327%2C4891%2C2751%29%3B' alt='New year, new tax measures: What to expect in 2027' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5'>Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss'>Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC News</span><span class='run'>day 8</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC News, PBS NewsHour'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/66e526ac-8d7f-447e-8885-53d11b867473,1798817196828/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C265%2C6000%2C3375%29%3B' alt='Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss'>White House plans tariffs hike on Canadian automobiles, parts to 35%</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CBC Politics</span><span class='run'>day 5</span></span>
+<span class='card-n ' title='2 outlets covering this: CBC Business, CBC Politics'>2</span>
+</div>
+<div class='card-media'><img src='https://i.cbc.ca/ais/d00c48ac-e10c-4b21-bcda-61d78c6636cd,1798759518937/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C312%2C6000%2C3375%29%3B' alt='White House plans tariffs hike on Canadian automobiles, parts to 35%' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>S</span><h2 class='sec-title'>Startups and venture</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss'>Trump raises US auto tariffs on Canada in trade war escalation</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>BBC News</span></span>
+<span class='card-n ' title='3 outlets covering this: Al Jazeera, BBC News, The Guardian'>3</span>
+</div>
+<div class='card-media'><img src='https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg' alt='Trump raises US auto tariffs on Canada in trade war escalation' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5'>US raises tariff on Canadian autos, intensifying trade war - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters World</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine'>Russia violated new year ceasefire killing six people, says Ukraine</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span></span>
+<span class='card-n ' title='1 outlets covering this: The Guardian'>1</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/05fdf4a5d6ac25c008aad996bb23106f12f0af5d/295_30_1243_994/master/1243.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cd52a3db574912521f6e44296850b26d' alt='Russia violated new year ceasefire killing six people, says Ukraine' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move'>Trump boosts tariff on autos from Canada to 35% in latest protectionist move</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>P</span><span>PBS NewsHour</span></span>
+<span class='card-n ' title='1 outlets covering this: PBS NewsHour'>1</span>
+</div>
+<div class='card-media'><img src='https://d3i6fh83elv35t.cloudfront.net/static/2027/01/2027-01-01T024339Z_1796130961_RC2DJPA6M9IZ_RTRMADP_3_USA-TRUMP-1024x683.jpg' alt='Trump boosts tariff on autos from Canada to 35% in latest protectionist move' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website'>Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span><span class='run'>day 12</span></span>
+<span class='card-n ' title='1 outlets covering this: The Guardian'>1</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=05b9bcbbee83ad6ed3c71929f1012efc' alt='Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>Big tech</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html'>Anthropic to audit data practices, vendor ties after privacy incidents</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108556476-1795186493317-gettyimages-2305372520-AFP_D8394NF.jpeg?v=1795186549&amp;w=1920&amp;h=1080' alt='Anthropic to audit data practices, vendor ties after privacy incidents' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html'>FAA strikes deal for potential stake in AI firm Air Space Intelligence</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>C</span><span>CNBC</span></span>
+<span class='card-n ' title='1 outlets covering this: CNBC'>1</span>
+</div>
+<div class='card-media'><img src='https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&amp;w=1920&amp;h=1080' alt='FAA strikes deal for potential stake in AI firm Air Space Intelligence' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>D</span><h2 class='sec-title'>Defense</h2></div><div class='sec-rule'></div>
+<div class='grid'>
+<article class='card'>
+<a class='card-hl' href='https://news.google.com/rss/articles/CBMia0FVX3lxTFBWS00zZ3JNV2ZpU2EyakIxNXFsODZSR2FfVVpoaWhoQ0h5Z2FTTjJfem9DRWh4cGJxeEVqMkYxc3FoeS1UTWJCbG55WWpZM2VvUTR3QTNTX0R2RnVQZ2c2NFVOQkZKYTB0UjBN?oc=5'>General Dynamics Corp (GD.A) | Stock Price &amp; Latest News - Reuters</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>R</span><span>Reuters Technology</span><span class='run'>day 9</span></span>
+<span class='card-n ' title='2 outlets covering this: Reuters Technology, Reuters World'>2</span>
+</div>
+<div class='card-media'><img src='https://upload.wikimedia.org/wikipedia/commons/b/bb/General_Dynamics_Headquarters.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=original' alt='General Dynamics Corp (GD.A) | Stock Price &amp; Latest News - Reuters' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://thehill.com/opinion/national-security/6309265-trump-iran-blockade-costs/'>Iran, Cuba conflicts threaten to create a munitions crisis</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Hill</span></span>
+<span class='card-n ' title='1 outlets covering this: The Hill'>1</span>
+</div>
+<div class='card-media'><img src='https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23107715959399.jpg?w=900' alt='Iran, Cuba conflicts threaten to create a munitions crisis' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview/'>Democrats take the defense budget reins: 2027 preview</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>B</span><span>Breaking Defense</span></span>
+<span class='card-n ' title='1 outlets covering this: Breaking Defense'>1</span>
+</div>
+<div class='card-media'><img src='https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261215_jeffries_pointing_GettyImages-2307376248-e1797360161585.jpg' alt='Democrats take the defense budget reins: 2027 preview' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+<article class='card'>
+<a class='card-hl' href='https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission'>Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show</a>
+<div class='card-meta'>
+<span class='tags'><span class='dot' aria-hidden='true'>T</span><span>The Guardian</span><span class='run'>day 2</span></span>
+<span class='card-n ' title='1 outlets covering this: The Guardian'>1</span>
+</div>
+<div class='card-media'><img src='https://i.guim.co.uk/img/media/ee59681b63a9fb3272ec5c128028cda508db089a/9_0_2626_2101/master/2626.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ef9b69dd77165baf056c0a2f4bb306b3' alt='Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show' loading='lazy' referrerpolicy='no-referrer' onerror="this.style.display='none'"></div>
+</article>
+</div></section>
+<section class='sec'>
+<div class='sec-head'><span class='sec-badge' aria-hidden='true'>B</span><h2 class='sec-title'>By outlet</h2></div><div class='sec-rule'></div><p class='sec-gist'>What each newsroom is running that did not make a block above.</p>
+<div class='cols'>
+<div class='col'><h3>Reuters</h3>
+<ul>
+<li><a href='https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5'>Binance Wallet suspends crypto relay services after security incident - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5'>New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5'>Zelenskiy tells Ukrainians to take pride in wartime accomplishments - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5'>China vows countermeasures over US law banning Chinese cars - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5'>China&#x27;s Xi calls for peaceful Taiwan ties as Trump remarks stir concern - Reuters</a></li>
+<li><a href='https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTWRmWEhGc1ZiQnUtUkpZbmRjVl9Cd2s3MnNUZnBiY1dLM0hTVmVqY2ZlTmxISDBtSkVtQm5IcVl0a2xYcU5Kd24yckJKSjY3SHRrWHBYTk9sMHU2MWQzSFkwRGgtak9xejd2bENRNFAySDdLLTgzTjYySzRzYTE0R0NxOE0yamdBT25GUV94NGtLUGhIRENySkVyZVBPOHFUWVlMRlI0N3p0UQ?oc=5'>Mary Bell, notorious British child killer, has died, BBC reports - Reuters</a></li>
+</ul></div>
+<div class='col'><h3>BBC</h3>
+<ul>
+<li><a href='https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&amp;at_campaign=rss'>Raúl Castro says Cuba will &#x27;overcome obstacles&#x27; as Trump says Castros could leave country</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&amp;at_campaign=rss'>Kashmir villagers tell BBC they dug for avalanche survivors for days</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&amp;at_campaign=rss'>&#x27;Every step we take is a victory&#x27;: One year on from deadly Swiss ski resort fire</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&amp;at_campaign=rss'>In pictures: World rings in new year with spectacular celebrations</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&amp;at_campaign=rss'>&#x27;Nothing imminent&#x27; planned against Iran, Trump says after reports he was weighing strikes</a></li>
+<li><a href='https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&amp;at_campaign=rss'>Actor Kiefer Sutherland facing charges in alleged assault on Uber driver</a></li>
+</ul></div>
+<div class='col'><h3>CBC</h3>
+<ul>
+<li><a href='https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss'>LeBlanc calls U.S. tariff hikes &#x27;not helpful,&#x27; with talks expected to continue over weekend</a></li>
+<li><a href='https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss'>B.C. premier says he supports expanding the use of involuntary care</a></li>
+<li><a href='https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971?cmp=rss'>There&#x27;s a good chance you&#x27;ll fail at your New Year&#x27;s resolutions. Here&#x27;s what to do if that happens</a></li>
+<li><a href='https://www.cbc.ca/news/entertainment/2026-method-fashion-9.7461517?cmp=rss'>Going method: Stars dazzle by dressing the part on the red carpet</a></li>
+<li><a href='https://www.cbc.ca/news/canada/calgary/pacific-link-pipeline-project-is-hiring-9.7477572?cmp=rss'>Pacific Link pipeline ramps up hiring ahead of final approval</a></li>
+<li><a href='https://www.cbc.ca/news/canada/ottawa/royal-ottawa-announces-new-security-measures-following-nurse-s-fatal-stabbing-9.7478823?cmp=rss'>Ottawa mental health centre to expand use of metal detectors, security screening following nurse&#x27;s fatal stabbing</a></li>
+</ul></div>
+<div class='col'><h3>TechCrunch</h3>
+<ul>
+<li><a href='https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/'>Bacterial debris can reset cells&#x27; internal clocks</a></li>
+<li><a href='https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/'>SPACs are back, and robot makers are lining up to use them</a></li>
+<li><a href='https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift'>Anthropic says it ‘unintentionally’ sent chat and location data to a third party</a></li>
+<li><a href='https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/'>Meet the NSA&#x27;s top secret hidden figures: the Queens of Code</a></li>
+<li><a href='https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein'>Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain</a></li>
+<li><a href='https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/'>The government squeezes in one more startup stake before 2027</a></li>
+</ul></div>
+</div></section>
+<footer>The number on each card is how many independent outlets are covering that story. Nothing is ranked by clicks, because no one publishes those.</footer></div></body></html>
